@@ -23,6 +23,7 @@ const PATHS = {
   play: 'M8 5v14l11-7z',
   add: 'M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z',
   remove: 'M19 13H5v-2h14v2z',
+  tip: 'M9 21c0 .55.45 1 1 1h4c.55 0 1-.45 1-1v-1H9v1zm3-19C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7z',
 } as const;
 
 export type IconName = keyof typeof PATHS;

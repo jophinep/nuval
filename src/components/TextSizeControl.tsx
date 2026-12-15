@@ -94,11 +94,11 @@ export function TextSizeControl({ value, onChange, sample, sliderLabel, smallerL
 }
 
 const styles = StyleSheet.create({
-  card: { borderWidth: 2, borderRadius: radius.lg, padding: spacing.md, gap: spacing.md },
-  preview: { borderRadius: radius.md, padding: spacing.md, minHeight: 72, justifyContent: 'center' },
+  card: { borderWidth: 2, borderRadius: radius.lg, padding: spacing.md, gap: spacing.sm },
+  preview: { borderRadius: radius.md, paddingHorizontal: spacing.md, paddingVertical: spacing.sm, justifyContent: 'center' },
   sliderRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   slider: { flex: 1, height: 48 },
   letter: { fontWeight: '700', width: 28, textAlign: 'center' },
-  buttons: { flexDirection: 'row', gap: spacing.md, flexWrap: 'wrap' },
-  grow: { flex: 1, minWidth: 140 },
+  buttons: { flexDirection: 'row', gap: spacing.sm },
+  grow: { flex: 1, paddingHorizontal: spacing.sm },
 });

@@ -155,8 +155,9 @@ Home ──► Lesson ──► item 1 … item N ──► Lesson complete ─�
 Home ──► Settings (Language, Text size slider, Colours: Light / Dark / Same as phone)
 ```
 
-- **Home:** the logo, a Settings button, and the course with "N of M lessons done" and a progress bar. Each lesson card shows its number, title, item count and status: Done, Start here or Start. The single main action, "Start: <next lesson>", is pinned to the bottom.
-- **Lesson:** a progress bar showing "2 of 8". A card holds the picture, the Dutch text in large type, a **Listen** button, the pronunciation guide, the meaning and an optional tip. Each item plays once automatically when it appears. The footer has **Next** (the main action) and **Previous**. The last item's button says **Finish**.
+- **Home:** a pinned header with the logo and Settings. The course title, "N of M lessons done" and a progress bar sit above compact two-line lesson cards: the title, then a status chip (Done, Start here or Start) and the word count. Only the next lesson also shows its intro. The single main action, "Start: <next lesson>", is pinned to the bottom.
+- **Lesson:** a pinned header holds Lessons (back), the lesson title and "2 of 8", with a progress bar under it. The card holds the picture (24% of the screen height, 120–220px, so a whole word fits on a phone without scrolling), the Dutch word, a **Listen** button, then "Say it like this" and "Meaning" side by side. A tip stays folded behind a **Show tip** button. Each item plays once automatically. The footer has **Next** (the main action) and **Previous**; the last item's button says **Finish**.
+- **Settings:** a pinned header with Back and the title. Language and Colours are single rows of side-by-side options (the chosen one is filled and shows a tick), and text size is a slider with a preview and Smaller / Larger buttons.
 - **Complete:** a star and "Well done!". The main action is Next lesson, or Back to lessons after the last lesson, plus Repeat this lesson.
 
 ## 7. Design for older learners

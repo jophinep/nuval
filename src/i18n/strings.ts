@@ -2,7 +2,6 @@ import type { Language } from '../content/types';
 
 const en = {
   appName: 'நுவல் Nuval',
-  tagline: 'Learn Dutch, one step at a time',
   loading: 'Loading…',
   settings: 'Settings',
   language: 'Language',
@@ -18,7 +17,7 @@ const en = {
   back: 'Back',
   lessons: 'Lessons',
   lessonNumber: 'Lesson {n}',
-  itemCount: '{n} words and phrases',
+  itemCount: '{n} words',
   progressSummary: '{done} of {total} lessons done',
   startHere: 'Start here',
   start: 'Start',
@@ -35,6 +34,7 @@ const en = {
   meaning: 'Meaning',
   pronunciation: 'Say it like this',
   tip: 'Tip',
+  showTip: 'Show tip',
   stepOf: '{current} of {total}',
   lessonComplete: 'Well done! Lesson complete.',
   lessonCompleteBody: 'You learned {n} new Dutch words and phrases.',
@@ -48,7 +48,6 @@ export type StringKey = keyof typeof en;
 
 const ta: Record<StringKey, string> = {
   appName: 'நுவல் Nuval',
-  tagline: 'டச்சு மொழியை படிப்படியாகக் கற்போம்',
   loading: 'ஏற்றுகிறது…',
   settings: 'அமைப்புகள்',
   language: 'மொழி',
@@ -64,7 +63,7 @@ const ta: Record<StringKey, string> = {
   back: 'பின்செல்',
   lessons: 'பாடங்கள்',
   lessonNumber: 'பாடம் {n}',
-  itemCount: '{n} சொற்களும் வாக்கியங்களும்',
+  itemCount: '{n} சொற்கள்',
   progressSummary: '{total} பாடங்களில் {done} முடிந்தது',
   startHere: 'இங்கே தொடங்குங்கள்',
   start: 'தொடங்கு',
@@ -81,6 +80,7 @@ const ta: Record<StringKey, string> = {
   meaning: 'பொருள்',
   pronunciation: 'இப்படிச் சொல்லுங்கள்',
   tip: 'குறிப்பு',
+  showTip: 'குறிப்பைக் காட்டு',
   stepOf: '{total}-இல் {current}',
   lessonComplete: 'அருமை! பாடம் முடிந்தது.',
   lessonCompleteBody: 'நீங்கள் {n} புதிய டச்சுச் சொற்களைக் கற்றீர்கள்.',

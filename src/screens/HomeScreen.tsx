@@ -36,6 +36,19 @@ export default function HomeScreen() {
   const nextLesson = allLessons.find((lesson) => !progress[lesson.id]);
   const openLesson = (lesson: Lesson) => router.push(`/lesson/${lesson.id}`);
 
+  const header = (
+    <View style={styles.header}>
+      <Logo compact />
+      <AppButton
+        testID="open-settings"
+        variant="quiet"
+        icon="settings"
+        label={t('settings')}
+        onPress={() => router.push('/settings')}
+      />
+    </View>
+  );
+
   const footer = nextLesson ? (
     <AppButton
       testID="start-next"
@@ -47,19 +60,7 @@ export default function HomeScreen() {
   ) : undefined;
 
   return (
-    <Screen testID="home-screen" footer={footer}>
-      <View style={styles.header}>
-        <Logo compact />
-        <AppButton
-          testID="open-settings"
-          variant="quiet"
-          icon="settings"
-          label={t('settings')}
-          onPress={() => router.push('/settings')}
-        />
-      </View>
-      <Text style={[styles.tagline, { color: colors.textMuted }]}>{t('tagline')}</Text>
-
+    <Screen testID="home-screen" header={header} footer={footer}>
       {courses.map((course) => {
         const done = course.lessons.filter((lesson) => progress[lesson.id]).length;
         const summary = t('progressSummary', { done, total: course.lessons.length });
@@ -68,10 +69,9 @@ export default function HomeScreen() {
             <Text accessibilityRole="header" style={[styles.courseTitle, { color: colors.text }]}>
               {localize(course.title, language)}
             </Text>
-            <Text style={[styles.body, { color: colors.textMuted }]}>{localize(course.description, language)}</Text>
             <View style={styles.progressRow}>
               <ProgressBar current={done} total={course.lessons.length} label={summary} />
-              <Text style={[styles.small, { color: colors.text }]}>{summary}</Text>
+              <Text style={[styles.caption, { color: colors.text }]}>{summary}</Text>
             </View>
             {course.lessons.map((lesson) => (
               <LessonCard
@@ -96,12 +96,15 @@ interface LessonCardProps {
   onPress: () => void;
 }
 
+/** Two lines: the title, then status and size. Only the next lesson also shows its intro. */
 function LessonCard({ lesson, done, isNext, onPress }: LessonCardProps) {
   const { colors } = useTheme();
   const styles = useThemedStyles(makeStyles);
   const { t, language } = useStrings();
   const title = localize(lesson.title, language);
   const status = done ? t('done') : isNext ? t('startHere') : t('start');
+  const highlight = isNext && !done;
+  const chipForeground = highlight ? colors.onAccent : colors.text;
 
   return (
     <Pressable
@@ -113,7 +116,7 @@ function LessonCard({ lesson, done, isNext, onPress }: LessonCardProps) {
         styles.card,
         {
           backgroundColor: colors.surface,
-          borderColor: isNext ? colors.accent : colors.border,
+          borderColor: highlight ? colors.accent : colors.border,
           shadowColor: colors.shadow,
           opacity: pressed ? 0.9 : 1,
         },
@@ -121,23 +124,28 @@ function LessonCard({ lesson, done, isNext, onPress }: LessonCardProps) {
     >
       <View style={[styles.number, { backgroundColor: done ? colors.success : colors.primary }]}>
         {done ? (
-          <Icon name="check" color={colors.surface} size={32} />
+          <Icon name="check" color={colors.surface} size={28} />
         ) : (
           <Text style={[styles.numberText, { color: colors.onPrimary }]}>{lesson.order}</Text>
         )}
       </View>
       <View style={styles.cardText}>
-        <Text style={[styles.small, { color: colors.textMuted }]}>{t('lessonNumber', { n: lesson.order })}</Text>
-        <Text style={[styles.cardTitle, { color: colors.text }]}>{title}</Text>
-        <Text style={[styles.small, { color: colors.textMuted }]}>{t('itemCount', { n: lesson.items.length })}</Text>
-        <View
-          style={[
-            styles.chip,
-            { backgroundColor: done ? colors.surfaceAlt : isNext ? colors.accent : colors.surfaceAlt },
-          ]}
-        >
-          <Icon name={done ? 'check' : 'arrowForward'} size={22} color={isNext && !done ? colors.onAccent : colors.text} />
-          <Text style={[styles.chipText, { color: isNext && !done ? colors.onAccent : colors.text }]}>{status}</Text>
+        <Text style={[styles.cardTitle, { color: colors.text }]} numberOfLines={2}>
+          {title}
+        </Text>
+        {highlight && (
+          <Text style={[styles.caption, { color: colors.textMuted }]} numberOfLines={2}>
+            {localize(lesson.intro, language)}
+          </Text>
+        )}
+        <View style={styles.metaRow}>
+          <View style={[styles.chip, { backgroundColor: highlight ? colors.accent : colors.surfaceAlt }]}>
+            <Icon name={done ? 'check' : 'arrowForward'} size={20} color={chipForeground} />
+            <Text style={[styles.chipText, { color: chipForeground }]}>{status}</Text>
+          </View>
+          <Text style={[styles.caption, { color: colors.textMuted }]}>
+            {t('itemCount', { n: lesson.items.length })}
+          </Text>
         </View>
       </View>
     </Pressable>
@@ -147,38 +155,37 @@ function LessonCard({ lesson, done, isNext, onPress }: LessonCardProps) {
 const makeStyles = (t: TypeScale) =>
   StyleSheet.create({
     loading: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: spacing.lg },
-    header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: spacing.sm },
-    tagline: { ...t.bodyLarge },
-    course: { gap: spacing.md },
+    header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm },
+    course: { gap: spacing.sm },
     courseTitle: { ...t.title, fontWeight: '800' },
-    body: { ...t.body },
-    small: { ...t.caption },
+    caption: { ...t.caption },
     progressRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, flexWrap: 'wrap' },
     card: {
-      minHeight: TAP_TARGET * 2,
+      minHeight: TAP_TARGET + 16,
       borderRadius: radius.lg,
       borderWidth: 2,
-      padding: spacing.md,
+      paddingHorizontal: spacing.md,
+      paddingVertical: spacing.sm,
       flexDirection: 'row',
       gap: spacing.md,
       alignItems: 'center',
-      shadowOpacity: 0.12,
-      shadowRadius: 12,
-      shadowOffset: { width: 0, height: 4 },
-      elevation: 3,
+      shadowOpacity: 0.1,
+      shadowRadius: 8,
+      shadowOffset: { width: 0, height: 3 },
+      elevation: 2,
     },
-    number: { width: 64, height: 64, borderRadius: 32, alignItems: 'center', justifyContent: 'center' },
-    numberText: { ...t.title, fontWeight: '800' },
-    cardText: { flex: 1, gap: spacing.xs, alignItems: 'flex-start' },
+    number: { width: 48, height: 48, borderRadius: 24, alignItems: 'center', justifyContent: 'center' },
+    numberText: { ...t.bodyLarge, fontWeight: '800' },
+    cardText: { flex: 1, gap: spacing.xs },
     cardTitle: { ...t.bodyLarge, fontWeight: '700' },
+    metaRow: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: spacing.sm },
     chip: {
       flexDirection: 'row',
       alignItems: 'center',
       gap: spacing.xs,
       borderRadius: radius.pill,
-      paddingHorizontal: spacing.md,
-      paddingVertical: spacing.xs,
-      marginTop: spacing.xs,
+      paddingHorizontal: spacing.sm,
+      paddingVertical: 2,
     },
     chipText: { ...t.caption, fontWeight: '700' },
     grow: { flex: 1 },

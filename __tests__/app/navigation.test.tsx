@@ -99,7 +99,7 @@ it('first launch in Tamil: pick a language, finish lesson 1, see it marked done'
 it('settings: switch colours and language, then go back', async () => {
   await seedSettings('en', 'light');
   await renderRouter('src/app', { initialUrl: '/' });
-  expect(await screen.findByText('Learn Dutch, one step at a time')).toBeTruthy();
+  expect(await screen.findByText('Beginner (A1)')).toBeTruthy();
 
   await press('open-settings');
   expect(await screen.findByTestId('settings-screen')).toBeTruthy();
@@ -119,7 +119,7 @@ it('settings: switch colours and language, then go back', async () => {
 
   await press('settings-back');
   expect(await screen.findByTestId('home-screen')).toBeTruthy();
-  expect(screen.getByText('டச்சு மொழியை படிப்படியாகக் கற்போம்')).toBeTruthy();
+  expect(screen.getByText('தொடக்க நிலை (A1)')).toBeTruthy();
 });
 
 it('settings: the text size slider previews while dragging and applies on release', async () => {
@@ -131,22 +131,22 @@ it('settings: the text size slider previews while dragging and applies on releas
   expect(await screen.findByTestId('settings-screen')).toBeTruthy();
   const slider = screen.getByTestId('text-size-slider');
   expect(slider.props.accessibilityValue).toEqual({ min: 14, max: 26, now: 17 });
-  expect(sizeOf('Settings')).toBe(typeScale(17).hero.fontSize);
+  expect(sizeOf('Settings')).toBe(typeScale(17).title.fontSize);
   expect(sizeOf(sample)).toBe(17);
 
   // Dragging changes only the preview.
   await fireEvent(slider, 'valueChange', 23.4);
   expect(sizeOf(sample)).toBe(23);
-  expect(sizeOf('Settings')).toBe(typeScale(17).hero.fontSize);
+  expect(sizeOf('Settings')).toBe(typeScale(17).title.fontSize);
 
   // Releasing applies and saves it.
   await fireEvent(slider, 'slidingComplete', 23.4);
-  await waitFor(() => expect(sizeOf('Settings')).toBe(typeScale(23).hero.fontSize));
+  await waitFor(() => expect(sizeOf('Settings')).toBe(typeScale(23).title.fontSize));
   expect((await storedJson(SETTINGS_KEY)).textSize).toBe(23);
 
   await press('settings-back');
-  const tagline = await screen.findByText('Learn Dutch, one step at a time');
-  expect(StyleSheet.flatten(tagline.props.style).fontSize).toBe(typeScale(23).bodyLarge.fontSize);
+  const courseTitle = await screen.findByText('Beginner (A1)');
+  expect(StyleSheet.flatten(courseTitle.props.style).fontSize).toBe(typeScale(23).title.fontSize);
 });
 
 it('settings: Smaller and Larger buttons change text size without dragging', async () => {
@@ -188,7 +188,7 @@ it('the language screen returns to where it was opened from', async () => {
   await testRouter.push('/language');
   expect(screen.getByRole('radio', { name: 'தமிழ், Tamil' }).props.accessibilityState.selected).toBe(true);
   await press('choose-en');
-  expect(await screen.findByText('Learn Dutch, one step at a time')).toBeTruthy();
+  expect(await screen.findByText('Beginner (A1)')).toBeTruthy();
 });
 
 it('English lesson shows the Latin guide and tips, and can be repeated', async () => {
@@ -199,11 +199,15 @@ it('English lesson shows the Latin guide and tips, and can be repeated', async (
   expect(screen.getByText('HAH-loh')).toBeTruthy();
   expect(screen.getByText('ஹ-லோ')).toBeTruthy();
   expect(screen.getByText('Hello')).toBeTruthy();
-  expect(screen.getByTestId('lesson-tip')).toBeTruthy();
-  expect(screen.getByText('Learn to say hello, ask how someone is, and say goodbye in Dutch.')).toBeTruthy();
+  // The tip stays folded until asked for, and folds again on the next word.
+  expect(screen.queryByTestId('lesson-tip')).toBeNull();
+  await press('lesson-show-tip');
+  expect(screen.getByText('You can say this to anyone, at any time of day.')).toBeTruthy();
 
   await press('lesson-next');
   expect(await screen.findByTestId('lesson-item-goedemorgen')).toBeTruthy();
+  expect(screen.queryByTestId('lesson-tip')).toBeNull();
+  expect(screen.getByTestId('lesson-show-tip')).toBeTruthy();
   for (let i = 1; i < ITEMS.length; i++) await press('lesson-next');
   expect(await screen.findByTestId('lesson-complete')).toBeTruthy();
   expect(screen.getByText('You learned 8 new Dutch words and phrases.')).toBeTruthy();
@@ -220,6 +224,9 @@ it('English lesson shows the Latin guide and tips, and can be repeated', async (
 it('the lessons button goes back when there is history', async () => {
   await seedSettings('en');
   await renderRouter('src/app', { initialUrl: '/' });
+  // Home shows the next lesson's intro on its card.
+  expect(await screen.findByText('Learn to say hello, ask how someone is, and say goodbye in Dutch.')).toBeTruthy();
+  expect(screen.getByText('8 words')).toBeTruthy();
   await press(`lesson-card-${LESSON}`);
   expect(await screen.findByTestId('lesson-screen')).toBeTruthy();
   await press('lesson-back');
@@ -238,6 +245,16 @@ it('explains, in Tamil, when the device has no Dutch voice', async () => {
   expect(screen.queryByTestId('lesson-listen')).toBeNull();
   expect(Speech.speak).not.toHaveBeenCalled();
   resetDutchVoiceLookup();
+});
+
+it('fits the picture to short phone screens', async () => {
+  const rn = jest.requireActual('react-native');
+  jest.spyOn(rn, 'useWindowDimensions').mockReturnValue({ width: 360, height: 640, scale: 2, fontScale: 1 });
+  await seedSettings('en');
+  await renderRouter('src/app', { initialUrl: `/lesson/${LESSON}` });
+  const picture = await screen.findByTestId('illustration');
+  // 24% of a 640px-tall screen, so the word, Listen and meaning fit below it.
+  expect(StyleSheet.flatten(picture.props.style)).toEqual(expect.objectContaining({ width: 154, height: 154 }));
 });
 
 it('an unknown lesson shows a friendly message', async () => {

@@ -2,21 +2,19 @@ import { useRouter } from 'expo-router';
 import { StyleSheet, Text, View } from 'react-native';
 
 import { AppButton } from '../components/AppButton';
-import { ChoiceButton } from '../components/ChoiceButton';
-import type { IconName } from '../components/Icon';
 import { Screen } from '../components/Screen';
+import { SegmentedChoice, type SegmentOption } from '../components/SegmentedChoice';
 import { TextSizeControl } from '../components/TextSizeControl';
-import type { StringKey } from '../i18n/strings';
+import type { Language } from '../content/types';
 import { useStrings } from '../hooks/useStrings';
 import { useTheme, useThemedStyles } from '../hooks/useTheme';
 import { useAppState } from '../state/AppState';
 import type { ThemePreference } from '../theme/palette';
 import { spacing, type TypeScale } from '../theme/tokens';
 
-const THEME_OPTIONS: { value: ThemePreference; label: StringKey; icon: IconName }[] = [
-  { value: 'light', label: 'themeLight', icon: 'sun' },
-  { value: 'dark', label: 'themeDark', icon: 'moon' },
-  { value: 'system', label: 'themeSystem', icon: 'phone' },
+const LANGUAGE_OPTIONS: SegmentOption<Language>[] = [
+  { value: 'ta', label: 'தமிழ்', icon: 'language', accessibilityLabel: 'தமிழ், Tamil', testID: 'settings-language-ta' },
+  { value: 'en', label: 'English', icon: 'language', accessibilityLabel: 'English, ஆங்கிலம்', testID: 'settings-language-en' },
 ];
 
 export default function SettingsScreen() {
@@ -28,39 +26,28 @@ export default function SettingsScreen() {
 
   const goBack = () => (router.canGoBack() ? router.back() : router.replace('/'));
 
-  return (
-    <Screen testID="settings-screen">
-      <View style={styles.topBar}>
-        <AppButton testID="settings-back" variant="quiet" icon="arrowBack" label={t('back')} onPress={goBack} />
-      </View>
-      <Text accessibilityRole="header" style={[styles.title, { color: colors.text }]}>
+  const themeOptions: SegmentOption<ThemePreference>[] = [
+    { value: 'light', label: t('themeLight'), icon: 'sun', testID: 'settings-theme-light' },
+    { value: 'dark', label: t('themeDark'), icon: 'moon', testID: 'settings-theme-dark' },
+    { value: 'system', label: t('themeSystem'), icon: 'phone', testID: 'settings-theme-system' },
+  ];
+
+  const header = (
+    <View style={styles.headerRow}>
+      <AppButton testID="settings-back" variant="quiet" icon="arrowBack" label={t('back')} onPress={goBack} />
+      <Text accessibilityRole="header" style={[styles.title, { color: colors.text }]} numberOfLines={1}>
         {t('settings')}
       </Text>
+    </View>
+  );
 
+  return (
+    <Screen testID="settings-screen" header={header}>
       <View style={styles.section}>
         <Text accessibilityRole="header" style={[styles.sectionTitle, { color: colors.text }]}>
           {t('language')}
         </Text>
-        <View accessibilityRole="radiogroup" style={styles.choices}>
-          <ChoiceButton
-            testID="settings-language-ta"
-            label="தமிழ்"
-            sublabel="Tamil"
-            icon="language"
-            selected={settings.language === 'ta'}
-            selectedLabel={t('selected')}
-            onPress={() => setLanguage('ta')}
-          />
-          <ChoiceButton
-            testID="settings-language-en"
-            label="English"
-            sublabel="ஆங்கிலம்"
-            icon="language"
-            selected={settings.language === 'en'}
-            selectedLabel={t('selected')}
-            onPress={() => setLanguage('en')}
-          />
-        </View>
+        <SegmentedChoice options={LANGUAGE_OPTIONS} value={settings.language} onChange={setLanguage} />
       </View>
 
       <View style={styles.section}>
@@ -81,19 +68,7 @@ export default function SettingsScreen() {
         <Text accessibilityRole="header" style={[styles.sectionTitle, { color: colors.text }]}>
           {t('appearance')}
         </Text>
-        <View accessibilityRole="radiogroup" style={styles.choices}>
-          {THEME_OPTIONS.map((option) => (
-            <ChoiceButton
-              key={option.value}
-              testID={`settings-theme-${option.value}`}
-              label={t(option.label)}
-              icon={option.icon}
-              selected={settings.theme === option.value}
-              selectedLabel={t('selected')}
-              onPress={() => setThemePreference(option.value)}
-            />
-          ))}
-        </View>
+        <SegmentedChoice options={themeOptions} value={settings.theme} onChange={setThemePreference} />
       </View>
     </Screen>
   );
@@ -101,9 +76,8 @@ export default function SettingsScreen() {
 
 const makeStyles = (t: TypeScale) =>
   StyleSheet.create({
-    topBar: { flexDirection: 'row' },
-    title: { ...t.hero, fontWeight: '800' },
-    section: { gap: spacing.md },
-    sectionTitle: { ...t.title, fontWeight: '700' },
-    choices: { gap: spacing.md },
+    headerRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+    title: { ...t.title, fontWeight: '800', flexShrink: 1 },
+    section: { gap: spacing.sm },
+    sectionTitle: { ...t.bodyLarge, fontWeight: '700' },
   });
