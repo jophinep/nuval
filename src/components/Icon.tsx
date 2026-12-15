@@ -1,3 +1,4 @@
+import { View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 
 /** 24x24 icon paths. Icons are always shown next to a text label. */
@@ -31,17 +32,22 @@ export interface IconProps {
   size?: number;
 }
 
+/**
+ * Decorative: hidden from screen readers because a text label is always next
+ * to it. The accessibility props live on a View, not the Svg, because
+ * react-native-svg passes Svg props straight to the DOM on web.
+ */
 export function Icon({ name, color, size = 28 }: IconProps) {
   return (
-    <Svg
-      width={size}
-      height={size}
-      viewBox="0 0 24 24"
+    <View
       testID={`icon-${name}`}
-      accessible={false}
-      importantForAccessibility="no"
+      aria-hidden
+      importantForAccessibility="no-hide-descendants"
+      style={{ width: size, height: size }}
     >
-      <Path d={PATHS[name]} fill={color} />
-    </Svg>
+      <Svg width={size} height={size} viewBox="0 0 24 24">
+        <Path d={PATHS[name]} fill={color} />
+      </Svg>
+    </View>
   );
 }

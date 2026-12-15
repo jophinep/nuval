@@ -20,7 +20,18 @@ beforeEach(async () => {
 describe('Icon', () => {
   it.each(ICON_NAMES)('renders %s', async (name) => {
     await render(<Icon name={name} color="#000000" />);
-    expect(screen.getByTestId(`icon-${name}`)).toBeTruthy();
+    expect(screen.getByTestId(`icon-${name}`, { includeHiddenElements: true })).toBeTruthy();
+  });
+
+  it('is hidden from screen readers without passing native-only props to the SVG', async () => {
+    await render(<Icon name="check" color="#000000" />);
+    const wrapper = screen.getByTestId('icon-check', { includeHiddenElements: true });
+    expect(wrapper.props['aria-hidden']).toBe(true);
+    expect(wrapper.props.importantForAccessibility).toBe('no-hide-descendants');
+    // react-native-svg forwards Svg props to the DOM on web, where these are invalid.
+    const svg = wrapper.children[0] as { props: Record<string, unknown> };
+    expect(svg.props.importantForAccessibility).toBeUndefined();
+    expect(svg.props.accessible).toBeUndefined();
   });
 });
 
@@ -31,12 +42,12 @@ describe('AppButton', () => {
     await fireEvent.press(screen.getByRole('button', { name: 'Next' }));
     expect(onPress).toHaveBeenCalledTimes(1);
     expect(screen.getByText('Next')).toBeTruthy();
-    expect(screen.getByTestId('icon-arrowForward')).toBeTruthy();
+    expect(screen.getByTestId('icon-arrowForward', { includeHiddenElements: true })).toBeTruthy();
   });
 
   it('works without an icon', async () => {
     await renderThemed(<AppButton label="OK" onPress={jest.fn()} />);
-    expect(screen.queryByTestId(/^icon-/)).toBeNull();
+    expect(screen.queryByTestId(/^icon-/, { includeHiddenElements: true })).toBeNull();
   });
 });
 
