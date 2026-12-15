@@ -198,6 +198,13 @@ describe('loadContent', () => {
     });
     expect(errors).toMatch(/duplicate lesson id "same-id"/);
   });
+
+  it('rejects ids that Windows cannot use as file names', () => {
+    const lesson = validLesson('a1-01-greetings', [validItem('nul')]);
+    expect(errorsFor({ lessons: { '01-greetings': lesson } })).toMatch(/"nul" cannot be a file name on Windows/);
+    const fine = validLesson('a1-01-greetings', [validItem('nul-zero')]);
+    expect(errorsFor({ lessons: { '01-greetings': fine } })).not.toMatch(/cannot be a file name/);
+  });
 });
 
 describe('renderModule', () => {

@@ -1,0 +1,227 @@
+{
+  "id": "a1-06-numbers-11-20",
+  "title": {
+    "ta": "எண்கள் 11 முதல் 20 வரை",
+    "en": "Numbers 11 to 20"
+  },
+  "intro": {
+    "ta": "பதினொன்றிலிருந்து இருபது வரை எண்ணுவோம்.",
+    "en": "Count from eleven to twenty."
+  },
+  "items": [
+    {
+      "id": "elf",
+      "kind": "word",
+      "dutch": "elf",
+      "meaning": {
+        "ta": "பதினொன்று",
+        "en": "eleven"
+      },
+      "pronunciation": {
+        "ta": "எல்ஃப்",
+        "latin": "elf"
+      },
+      "image": {
+        "file": "elf.svg",
+        "alt": {
+          "ta": "எண் 11, பதினொரு புள்ளிகளுடன்",
+          "en": "The number 11 with 11 dots"
+        }
+      },
+      "audio": "elf.mp3"
+    },
+    {
+      "id": "twaalf",
+      "kind": "word",
+      "dutch": "twaalf",
+      "meaning": {
+        "ta": "பன்னிரண்டு",
+        "en": "twelve"
+      },
+      "pronunciation": {
+        "ta": "ட்வால்ஃப்",
+        "latin": "tvahlf"
+      },
+      "image": {
+        "file": "twaalf.svg",
+        "alt": {
+          "ta": "எண் 12, பன்னிரண்டு புள்ளிகளுடன்",
+          "en": "The number 12 with 12 dots"
+        }
+      },
+      "audio": "twaalf.mp3"
+    },
+    {
+      "id": "dertien",
+      "kind": "word",
+      "dutch": "dertien",
+      "meaning": {
+        "ta": "பதின்மூன்று",
+        "en": "thirteen"
+      },
+      "pronunciation": {
+        "ta": "டெர்டீன்",
+        "latin": "DER-teen"
+      },
+      "tip": {
+        "ta": "கடைசியில் வரும் \"-tien\" என்பது \"பத்து\" சேர்வதைக் குறிக்கும்.",
+        "en": "\"-tien\" at the end is like \"-teen\" in English."
+      },
+      "image": {
+        "file": "dertien.svg",
+        "alt": {
+          "ta": "எண் 13, பதின்மூன்று புள்ளிகளுடன்",
+          "en": "The number 13 with 13 dots"
+        }
+      },
+      "audio": "dertien.mp3"
+    },
+    {
+      "id": "veertien",
+      "kind": "word",
+      "dutch": "veertien",
+      "meaning": {
+        "ta": "பதினான்கு",
+        "en": "fourteen"
+      },
+      "pronunciation": {
+        "ta": "ஃபேர்டீன்",
+        "latin": "VAYR-teen"
+      },
+      "image": {
+        "file": "veertien.svg",
+        "alt": {
+          "ta": "எண் 14, பதினான்கு புள்ளிகளுடன்",
+          "en": "The number 14 with 14 dots"
+        }
+      },
+      "audio": "veertien.mp3"
+    },
+    {
+      "id": "vijftien",
+      "kind": "word",
+      "dutch": "vijftien",
+      "meaning": {
+        "ta": "பதினைந்து",
+        "en": "fifteen"
+      },
+      "pronunciation": {
+        "ta": "ஃபேய்ஃப்டீன்",
+        "latin": "VAYF-teen"
+      },
+      "image": {
+        "file": "vijftien.svg",
+        "alt": {
+          "ta": "எண் 15, பதினைந்து புள்ளிகளுடன்",
+          "en": "The number 15 with 15 dots"
+        }
+      },
+      "audio": "vijftien.mp3"
+    },
+    {
+      "id": "zestien",
+      "kind": "word",
+      "dutch": "zestien",
+      "meaning": {
+        "ta": "பதினாறு",
+        "en": "sixteen"
+      },
+      "pronunciation": {
+        "ta": "ஸெஸ்டீன்",
+        "latin": "ZES-teen"
+      },
+      "image": {
+        "file": "zestien.svg",
+        "alt": {
+          "ta": "எண் 16, பதினாறு புள்ளிகளுடன்",
+          "en": "The number 16 with 16 dots"
+        }
+      },
+      "audio": "zestien.mp3"
+    },
+    {
+      "id": "zeventien",
+      "kind": "word",
+      "dutch": "zeventien",
+      "meaning": {
+        "ta": "பதினேழு",
+        "en": "seventeen"
+      },
+      "pronunciation": {
+        "ta": "ஸேஃபென்டீன்",
+        "latin": "ZAY-vun-teen"
+      },
+      "image": {
+        "file": "zeventien.svg",
+        "alt": {
+          "ta": "எண் 17, பதினேழு புள்ளிகளுடன்",
+          "en": "The number 17 with 17 dots"
+        }
+      },
+      "audio": "zeventien.mp3"
+    },
+    {
+      "id": "achttien",
+      "kind": "word",
+      "dutch": "achttien",
+      "meaning": {
+        "ta": "பதினெட்டு",
+        "en": "eighteen"
+      },
+      "pronunciation": {
+        "ta": "அஃக்டீன்",
+        "latin": "AHKH-teen"
+      },
+      "image": {
+        "file": "achttien.svg",
+        "alt": {
+          "ta": "எண் 18, பதினெட்டு புள்ளிகளுடன்",
+          "en": "The number 18 with 18 dots"
+        }
+      },
+      "audio": "achttien.mp3"
+    },
+    {
+      "id": "negentien",
+      "kind": "word",
+      "dutch": "negentien",
+      "meaning": {
+        "ta": "பத்தொன்பது",
+        "en": "nineteen"
+      },
+      "pronunciation": {
+        "ta": "நேஃகென்டீன்",
+        "latin": "NAY-khun-teen"
+      },
+      "image": {
+        "file": "negentien.svg",
+        "alt": {
+          "ta": "எண் 19, பத்தொன்பது புள்ளிகளுடன்",
+          "en": "The number 19 with 19 dots"
+        }
+      },
+      "audio": "negentien.mp3"
+    },
+    {
+      "id": "twintig",
+      "kind": "word",
+      "dutch": "twintig",
+      "meaning": {
+        "ta": "இருபது",
+        "en": "twenty"
+      },
+      "pronunciation": {
+        "ta": "ட்வின்டிஃக்",
+        "latin": "TVIN-tukh"
+      },
+      "image": {
+        "file": "twintig.svg",
+        "alt": {
+          "ta": "எண் 20, இருபது புள்ளிகளுடன்",
+          "en": "The number 20 with 20 dots"
+        }
+      },
+      "audio": "twintig.mp3"
+    }
+  ]
+}

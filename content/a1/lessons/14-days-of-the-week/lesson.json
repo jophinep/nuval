@@ -1,0 +1,197 @@
+{
+  "id": "a1-14-days-of-the-week",
+  "title": {
+    "ta": "வாரத்தின் நாள்கள்",
+    "en": "Days of the week"
+  },
+  "intro": {
+    "ta": "திங்கள் முதல் ஞாயிறு வரை, வார இறுதியும்.",
+    "en": "Monday to Sunday, and the weekend."
+  },
+  "items": [
+    {
+      "id": "maandag",
+      "kind": "word",
+      "dutch": "maandag",
+      "meaning": {
+        "ta": "திங்கட்கிழமை",
+        "en": "Monday"
+      },
+      "pronunciation": {
+        "ta": "மான்டாஃக்",
+        "latin": "MAHN-dahkh"
+      },
+      "tip": {
+        "ta": "\"maan\" என்றால் நிலா. கிழமைகளின் பெயர்கள் சிறிய எழுத்தில் தொடங்கும்.",
+        "en": "\"maan\" means moon. Days are written with a small letter."
+      },
+      "image": {
+        "file": "maandag.svg",
+        "alt": {
+          "ta": "ஏழு நாள் வாரம், முதல் நாள் குறிக்கப்பட்டுள்ளது",
+          "en": "A week of seven days with the first day marked"
+        }
+      },
+      "audio": "maandag.mp3"
+    },
+    {
+      "id": "dinsdag",
+      "kind": "word",
+      "dutch": "dinsdag",
+      "meaning": {
+        "ta": "செவ்வாய்க்கிழமை",
+        "en": "Tuesday"
+      },
+      "pronunciation": {
+        "ta": "டின்ஸ்டாஃக்",
+        "latin": "DINS-dahkh"
+      },
+      "image": {
+        "file": "dinsdag.svg",
+        "alt": {
+          "ta": "ஏழு நாள் வாரம், இரண்டாவது நாள் குறிக்கப்பட்டுள்ளது",
+          "en": "A week of seven days with the second day marked"
+        }
+      },
+      "audio": "dinsdag.mp3"
+    },
+    {
+      "id": "woensdag",
+      "kind": "word",
+      "dutch": "woensdag",
+      "meaning": {
+        "ta": "புதன்கிழமை",
+        "en": "Wednesday"
+      },
+      "pronunciation": {
+        "ta": "வூன்ஸ்டாஃக்",
+        "latin": "VOONS-dahkh"
+      },
+      "tip": {
+        "ta": "புதன்கிழமை மதியம் பல டச்சுக் குழந்தைகளுக்குப் பள்ளி இல்லை.",
+        "en": "Many Dutch children have the afternoon off on Wednesday."
+      },
+      "image": {
+        "file": "woensdag.svg",
+        "alt": {
+          "ta": "ஏழு நாள் வாரம், மூன்றாவது நாள் குறிக்கப்பட்டுள்ளது",
+          "en": "A week of seven days with the third day marked"
+        }
+      },
+      "audio": "woensdag.mp3"
+    },
+    {
+      "id": "donderdag",
+      "kind": "word",
+      "dutch": "donderdag",
+      "meaning": {
+        "ta": "வியாழக்கிழமை",
+        "en": "Thursday"
+      },
+      "pronunciation": {
+        "ta": "டொன்டெர்டாஃக்",
+        "latin": "DON-der-dahkh"
+      },
+      "image": {
+        "file": "donderdag.svg",
+        "alt": {
+          "ta": "ஏழு நாள் வாரம், நான்காவது நாள் குறிக்கப்பட்டுள்ளது",
+          "en": "A week of seven days with the fourth day marked"
+        }
+      },
+      "audio": "donderdag.mp3"
+    },
+    {
+      "id": "vrijdag",
+      "kind": "word",
+      "dutch": "vrijdag",
+      "meaning": {
+        "ta": "வெள்ளிக்கிழமை",
+        "en": "Friday"
+      },
+      "pronunciation": {
+        "ta": "ஃப்ரேய்டாஃக்",
+        "latin": "VRAY-dahkh"
+      },
+      "image": {
+        "file": "vrijdag.svg",
+        "alt": {
+          "ta": "ஏழு நாள் வாரம், ஐந்தாவது நாள் குறிக்கப்பட்டுள்ளது",
+          "en": "A week of seven days with the fifth day marked"
+        }
+      },
+      "audio": "vrijdag.mp3"
+    },
+    {
+      "id": "zaterdag",
+      "kind": "word",
+      "dutch": "zaterdag",
+      "meaning": {
+        "ta": "சனிக்கிழமை",
+        "en": "Saturday"
+      },
+      "pronunciation": {
+        "ta": "ஸாடெர்டாஃக்",
+        "latin": "ZAH-ter-dahkh"
+      },
+      "tip": {
+        "ta": "சனிக்கிழமை கடைகளுக்கும் சந்தைக்கும் போகும் பெரிய நாள்.",
+        "en": "Saturday is a big shopping and market day."
+      },
+      "image": {
+        "file": "zaterdag.svg",
+        "alt": {
+          "ta": "ஏழு நாள் வாரம், ஆறாவது நாள் குறிக்கப்பட்டுள்ளது",
+          "en": "A week of seven days with the sixth day marked"
+        }
+      },
+      "audio": "zaterdag.mp3"
+    },
+    {
+      "id": "zondag",
+      "kind": "word",
+      "dutch": "zondag",
+      "meaning": {
+        "ta": "ஞாயிற்றுக்கிழமை",
+        "en": "Sunday"
+      },
+      "pronunciation": {
+        "ta": "ஸொன்டாஃக்",
+        "latin": "ZON-dahkh"
+      },
+      "tip": {
+        "ta": "\"zon\" என்றால் சூரியன். ஞாயிறன்று பல கடைகள் தாமதமாகத் திறக்கும் அல்லது மூடியிருக்கும்.",
+        "en": "\"zon\" means sun. Many shops open late or stay closed on Sunday."
+      },
+      "image": {
+        "file": "zondag.svg",
+        "alt": {
+          "ta": "ஏழு நாள் வாரம், ஏழாவது நாள் குறிக்கப்பட்டுள்ளது",
+          "en": "A week of seven days with the seventh day marked"
+        }
+      },
+      "audio": "zondag.mp3"
+    },
+    {
+      "id": "weekend",
+      "kind": "word",
+      "dutch": "het weekend",
+      "meaning": {
+        "ta": "வார இறுதி (சனி, ஞாயிறு)",
+        "en": "the weekend"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் வீகென்ட்",
+        "latin": "ut VEE-kent"
+      },
+      "image": {
+        "file": "weekend.svg",
+        "alt": {
+          "ta": "ஏழு நாள் வாரம், சனியும் ஞாயிறும் குறிக்கப்பட்டுள்ளன",
+          "en": "A week of seven days with Saturday and Sunday marked"
+        }
+      },
+      "audio": "weekend.mp3"
+    }
+  ]
+}

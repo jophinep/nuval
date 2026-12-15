@@ -12,7 +12,7 @@ This document covers the technology choice, the architecture, the lesson data fo
 | Reading lessons: Dutch, meaning, Tamil-script pronunciation | Lesson player shows one item at a time: picture, Dutch, guide, meaning, tip |
 | A picture for every item, with alt text in the chosen language | Validated at build time; inline SVG, under 2 KB each |
 | Audio for every Dutch word and sentence | Bundled recording when present; otherwise a Dutch text-to-speech voice picked explicitly (`nl-NL` preferred, 0.8× speed). It never falls back to an English voice; if the device has no Dutch voice, the lesson explains how to add one |
-| A1: about 10 short lessons | Lesson 1 (Greetings, 8 items) built end to end; lessons 2–10 planned in section 9 |
+| A1: about 10 short lessons | 26 lessons and 236 items covering the everyday A1 topics (section 9) |
 | Progress tracking | Completed lessons saved on the device |
 | Light and dark mode | Light, Dark or Same as phone, in Settings |
 | Adjustable text size | Slider in Settings (body text 14–26px, default 17px) with Smaller / Larger buttons and a live preview; applies to every screen |
@@ -181,32 +181,56 @@ Home ──► Settings (Language, Text size slider, Colours: Light / Dark / Sam
 - **Web (v1):** the bundle is small, with inline SVG and no web fonts or image requests. After the first load the browser serves it from cache, but full offline use on the web needs a service worker (follow-up 1).
 - **Later levels (A2 to B2):** downloadable lesson packs, using the same JSON format zipped with its audio and fetched once over any connection. The data format already supports this because each lesson folder is self-contained.
 
-## 9. The A1 plan (about 10 lessons)
+## 9. The A1 course (26 lessons)
 
-| # | Lesson | Example content |
-|---|---|---|
-| 1 | Greetings ✅ | Hallo, Goedemorgen, Goedemiddag, Goedenavond, Hoe gaat het?, Goed dank je, Dank je wel, Tot ziens |
-| 2 | Introducing yourself | Ik heet…, Ik kom uit India, Ik woon in…, Leuk je te ontmoeten |
-| 3 | Numbers 1–10 | één … tien, with counting pictures |
-| 4 | Numbers 11–100 and prices | elf, twintig, honderd, euro |
-| 5 | Family | moeder, vader, zoon, dochter, kleinkind |
-| 6 | Food and drink | rijst, brood, melk, koffie, thee, water |
-| 7 | At the market | Hoeveel kost het?, Ik wil graag… |
-| 8 | Home | huis, keuken, deur, raam, bed |
-| 9 | Days and time | maandag … zondag, vandaag, morgen |
-| 10 | Everyday phrases | Ja, Nee, Alsjeblieft, Sorry, Ik begrijp het niet |
+Each lesson has 5 to 12 items, so a lesson takes a few minutes. They are ordered so that early lessons give the most useful phrases for daily life in the Netherlands.
+
+| # | Lesson | Items | Example content |
+|---|---|---|---|
+| 1 | Saying hello | 8 | Hallo, Goedemorgen, Hoe gaat het?, Tot ziens |
+| 2 | About me | 8 | Hoe heet je?, Ik heet…, Ik kom uit India, Ik woon in Nederland, Ik spreek Tamil |
+| 3 | Polite words | 9 | Ja, Nee, Alstublieft, Dank u wel, Pardon?, Ik begrijp het niet, Langzaam alstublieft |
+| 4 | Words of love | 8 | Ik hou van je, Ik mis je, Welterusten, Gefeliciteerd!, Een dikke knuffel! |
+| 5 | Numbers 0 to 10 | 11 | nul … tien, with counting dots |
+| 6 | Numbers 11 to 20 | 10 | elf … twintig |
+| 7 | Numbers to 100 | 9 | eenentwintig, dertig … negentig, honderd |
+| 8 | Family | 11 | moeder, vader, zoon, dochter, broer, zus, opa, oma, kleinkind (with de/het) |
+| 9 | The body | 10 | hoofd, oog, oor, neus, mond, tand, hand, arm, buik, voet |
+| 10 | Food | 10 | rijst, brood, ei, vis, kip, groente, soep, kaas, suiker, zout |
+| 11 | Drinks and meals | 10 | water, koffie, thee, melk, ontbijt, lunch, avondeten, Eet smakelijk!, Ik heb honger |
+| 12 | Fruit and vegetables | 9 | appel, banaan, mango, sinaasappel, tomaat, ui, aardappel, wortel |
+| 13 | Colours | 10 | rood, blauw, geel, groen, wit, zwart, oranje, bruin, roze, paars (each with a familiar object) |
+| 14 | Days of the week | 8 | maandag … zondag, het weekend |
+| 15 | Today and tomorrow | 9 | vandaag, morgen, gisteren, nu, ochtend, middag, avond, nacht, week |
+| 16 | Telling the time | 8 | Hoe laat is het?, Het is drie uur, kwart over drie, half vier, kwart voor vier |
+| 17 | Months of the year | 12 | januari … december, each with its season |
+| 18 | At home | 10 | huis, keuken, slaapkamer, badkamer, toilet, deur, raam, tafel, stoel, bed |
+| 19 | Clothes | 10 | jas, broek, jurk, sari, schoenen, sokken, trui, sjaal, muts, handschoenen |
+| 20 | The weather | 9 | zon, regen, wind, sneeuw, wolk, Het is koud, Het regent, paraplu |
+| 21 | Shopping | 10 | winkel, markt, geld, euro, Hoeveel kost het?, duur, goedkoop, Ik wil graag een brood |
+| 22 | Getting around | 10 | bus, trein, fiets, auto, vliegtuig, station, halte, ziekenhuis, apotheek, supermarkt |
+| 23 | Finding the way | 9 | Waar is de wc?, links, rechts, rechtdoor, hier, daar, dichtbij, ver, Ik ben de weg kwijt |
+| 24 | Feelings and health | 9 | blij, verdrietig, moe, ziek, Ik heb dorst, Ik heb pijn, Ik heb hoofdpijn, dokter, medicijn |
+| 25 | Everyday actions | 9 | eten, drinken, slapen, lopen, lezen, koken, werken, bellen, schrijven |
+| 26 | Asking for help | 8 | Help!, Bel 112!, politie, ambulance, Kunt u mij helpen?, Ik spreek geen Nederlands |
+
+**Pictures:** every item has its own small SVG (all under 3.2 KB) in the same flat style as lesson 1: people in sarees and veshtis next to Dutch people, banana leaves and tall Dutch houses, clocks, calendars and everyday objects. Colours, numbers and the time use a clear visual device (a familiar object with a colour bar, counting dots, a marked clock face).
+
+**Tips** explain what trips up a Tamil speaker: the throat "g", "ij" and "ui", "j" said as "y", de and het, "half vier" meaning 3:30, and practical Dutch life (112, the family doctor, bring your own bag).
+
+**Size:** the generated content module is about 540 KB and adds about 53 KB gzipped to the web bundle, which is still fine on slow data.
 
 ## 10. Quality
 
-- **Tests:** 101 tests in 10 suites. They cover the content validator, palette contrast, translations, storage, app state, audio fallback and components. They also run full navigation through the real router: first launch in Tamil to lesson finished to marked done, settings, the English lesson, unknown lessons and dark mode.
-- **Coverage:** 100% of statements, functions and lines, and 96.8% of branches. The 90% threshold is enforced in `package.json`.
+- **Tests:** 363 tests in 11 suites. They cover the content validator, every one of the 236 lesson items (Tamil meaning, pronunciation and alt text present), palette contrast, translations, storage, app state, audio fallback and components. They also run full navigation through the real router: first launch in Tamil to lesson finished, on to lesson 2 and marked done, settings, the English lesson, unknown lessons and dark mode.
+- **Coverage:** 100% of statements, functions and lines, and 96.0% of branches. The 90% threshold is enforced in `package.json`.
 - **Content checks:** `npm run content` runs before `start` and `test`. A test also fails if `src/content/generated/content.ts` is out of date with `content/`.
 
 ## 11. Follow-ups after v1
 
 1. **Recordings:** record a native Dutch speaker for every item into `audio/`. The app already prefers recordings. Text-to-speech depends on the device having a Dutch voice: desktop Chrome ("Google Nederlands") and Edge (Microsoft Dutch voices) usually do; many budget Android phones do not until one is installed. Recordings remove that dependency.
 2. **Web offline:** add a service worker (for example with Workbox) so the web version works offline after the first visit.
-3. **Review the content:** a Tamil speaker should check the pronunciation guides, and a Dutch teacher the phrasing. An illustrator could refine the pictures.
-4. **Lessons 2–10** using the format above.
+3. **Review the content:** all 236 items need a check before real learners use them. A Tamil speaker should review the meanings and the Tamil-script pronunciation guides, a Dutch teacher the Dutch and the tips, and an illustrator could refine the pictures.
+4. **A2 course** in the same format, plus review lessons that mix earlier words.
 5. **Practice:** picture quizzes (tap the matching picture) to reinforce each lesson. Audio stays output-only.
 6. **Fonts:** if some phones show Tamil poorly, bundle a subset of Noto Sans Tamil.

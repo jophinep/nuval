@@ -1,0 +1,197 @@
+{
+  "id": "a1-04-words-of-love",
+  "title": {
+    "ta": "அன்பான சொற்கள்",
+    "en": "Words of love"
+  },
+  "intro": {
+    "ta": "குடும்பத்தினருக்கும் நண்பர்களுக்கும் சொல்லும் அன்பான சொற்கள்.",
+    "en": "Warm words for family and friends."
+  },
+  "items": [
+    {
+      "id": "ik-hou-van-je",
+      "kind": "sentence",
+      "dutch": "Ik hou van je.",
+      "meaning": {
+        "ta": "நான் உன்னை நேசிக்கிறேன்.",
+        "en": "I love you."
+      },
+      "pronunciation": {
+        "ta": "இக் ஹௌ ஃபன் யெ.",
+        "latin": "ik HOW vahn yuh"
+      },
+      "image": {
+        "file": "ik-hou-van-je.svg",
+        "alt": {
+          "ta": "ஒரு அம்மா தன் சிறு மகளை அணைக்கிறார், மேலே இதயங்கள்",
+          "en": "A mother hugs her little girl, with hearts above"
+        }
+      },
+      "audio": "ik-hou-van-je.mp3"
+    },
+    {
+      "id": "ik-mis-je",
+      "kind": "sentence",
+      "dutch": "Ik mis je.",
+      "meaning": {
+        "ta": "உன்னை ரொம்ப நினைக்கிறேன்.",
+        "en": "I miss you."
+      },
+      "pronunciation": {
+        "ta": "இக் மிஸ் யெ.",
+        "latin": "ik MIS yuh"
+      },
+      "image": {
+        "file": "ik-mis-je.svg",
+        "alt": {
+          "ta": "ஒரு பாட்டி தொலைபேசியில் பேரனின் படத்தைப் பார்க்கிறார்",
+          "en": "A grandmother looks at a photo of her grandson on her phone"
+        }
+      },
+      "audio": "ik-mis-je.mp3"
+    },
+    {
+      "id": "welterusten",
+      "kind": "word",
+      "dutch": "Welterusten",
+      "meaning": {
+        "ta": "இனிய இரவு, நன்றாகத் தூங்குங்கள்",
+        "en": "Good night, sleep well"
+      },
+      "pronunciation": {
+        "ta": "வெல்டெருஸ்டென்",
+        "latin": "vel-tuh-RUS-tun"
+      },
+      "tip": {
+        "ta": "தூங்கப் போகும் முன் சொல்லுங்கள்.",
+        "en": "Say this just before going to sleep."
+      },
+      "image": {
+        "file": "welterusten.svg",
+        "alt": {
+          "ta": "நிலா, நட்சத்திரங்களுக்குக் கீழே ஒரு கட்டில்",
+          "en": "A bed under the moon and stars"
+        }
+      },
+      "audio": "welterusten.mp3"
+    },
+    {
+      "id": "gefeliciteerd",
+      "kind": "sentence",
+      "dutch": "Gefeliciteerd!",
+      "meaning": {
+        "ta": "வாழ்த்துகள்! / பிறந்தநாள் வாழ்த்துகள்!",
+        "en": "Congratulations! / Happy birthday!"
+      },
+      "pronunciation": {
+        "ta": "ஃகெஃபெலிசிடேர்ட்!",
+        "latin": "khuh-fay-lee-see-TAYRT"
+      },
+      "tip": {
+        "ta": "டச்சுப் பிறந்தநாளில் குடும்பத்தினர் அனைவருக்கும் வாழ்த்துச் சொல்வார்கள்.",
+        "en": "At a Dutch birthday, people congratulate the whole family too."
+      },
+      "image": {
+        "file": "gefeliciteerd.svg",
+        "alt": {
+          "ta": "மூன்று மெழுகுவர்த்திகளுடன் ஒரு பிறந்தநாள் கேக்",
+          "en": "A birthday cake with three candles"
+        }
+      },
+      "audio": "gefeliciteerd.mp3"
+    },
+    {
+      "id": "fijne-dag",
+      "kind": "sentence",
+      "dutch": "Fijne dag!",
+      "meaning": {
+        "ta": "இனிய நாளாக அமையட்டும்!",
+        "en": "Have a nice day!"
+      },
+      "pronunciation": {
+        "ta": "ஃபேய்னெ டாஃக்!",
+        "latin": "FAY-nuh DAHKH"
+      },
+      "image": {
+        "file": "fijne-dag.svg",
+        "alt": {
+          "ta": "பிரகாசமான சூரியனுக்குக் கீழே சேலை அணிந்த பெண் கை அசைக்கிறார்",
+          "en": "A woman in a saree waves under a bright sun"
+        }
+      },
+      "audio": "fijne-dag.mp3"
+    },
+    {
+      "id": "tot-straks",
+      "kind": "sentence",
+      "dutch": "Tot straks!",
+      "meaning": {
+        "ta": "கொஞ்ச நேரத்தில் பார்க்கலாம்!",
+        "en": "See you soon!"
+      },
+      "pronunciation": {
+        "ta": "டொட் ஸ்ட்ராக்ஸ்!",
+        "latin": "tot STRAHKS"
+      },
+      "tip": {
+        "ta": "இன்றே மீண்டும் சந்திக்கும்போது இதைச் சொல்லுங்கள்.",
+        "en": "Use it when you will see someone again later today."
+      },
+      "image": {
+        "file": "tot-straks.svg",
+        "alt": {
+          "ta": "ஒருவர் கை அசைத்து விடைபெறுகிறார், அருகில் ஒரு சிறிய கடிகாரம்",
+          "en": "A man waves goodbye, next to a small clock"
+        }
+      },
+      "audio": "tot-straks.mp3"
+    },
+    {
+      "id": "tot-morgen",
+      "kind": "sentence",
+      "dutch": "Tot morgen!",
+      "meaning": {
+        "ta": "நாளை பார்க்கலாம்!",
+        "en": "See you tomorrow!"
+      },
+      "pronunciation": {
+        "ta": "டொட் மோர்ஃகென்!",
+        "latin": "tot MOR-khun"
+      },
+      "image": {
+        "file": "tot-morgen.svg",
+        "alt": {
+          "ta": "ஒரு பெண் கை அசைக்கிறார், அருகில் அடுத்த நாளுக்கான நாட்காட்டி",
+          "en": "A woman waves, next to a calendar page for the next day"
+        }
+      },
+      "audio": "tot-morgen.mp3"
+    },
+    {
+      "id": "een-dikke-knuffel",
+      "kind": "sentence",
+      "dutch": "Een dikke knuffel!",
+      "meaning": {
+        "ta": "ஒரு பெரிய அணைப்பு!",
+        "en": "A big hug!"
+      },
+      "pronunciation": {
+        "ta": "என் டிக்கெ க்னுஃபெல்!",
+        "latin": "un DIK-kuh KNUF-ful"
+      },
+      "tip": {
+        "ta": "\"knuffel\" இல் \"k\" ஒலியையும் சொல்லுங்கள்: க்-னுஃபெல்.",
+        "en": "Say the \"k\" in \"knuffel\": k-nuffel."
+      },
+      "image": {
+        "file": "een-dikke-knuffel.svg",
+        "alt": {
+          "ta": "ஒரு பாட்டி தன் பேரனைக் கட்டி அணைக்கிறார்",
+          "en": "A grandmother gives her grandson a big hug"
+        }
+      },
+      "audio": "een-dikke-knuffel.mp3"
+    }
+  ]
+}

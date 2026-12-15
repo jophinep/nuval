@@ -1,0 +1,247 @@
+{
+  "id": "a1-11-drinks-and-meals",
+  "title": {
+    "ta": "பானங்களும் உணவு வேளைகளும்",
+    "en": "Drinks and meals"
+  },
+  "intro": {
+    "ta": "தண்ணீர், டீ, காபி, ஒரு நாளின் உணவு வேளைகள்.",
+    "en": "Water, tea and coffee, and the meals of the day."
+  },
+  "items": [
+    {
+      "id": "water",
+      "kind": "word",
+      "dutch": "het water",
+      "meaning": {
+        "ta": "தண்ணீர்",
+        "en": "water"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் வாடெர்",
+        "latin": "ut VAH-ter"
+      },
+      "tip": {
+        "ta": "நெதர்லாந்தில் குழாய்த் தண்ணீரைக் குடிக்கலாம்.",
+        "en": "Tap water in the Netherlands is safe to drink."
+      },
+      "image": {
+        "file": "water.svg",
+        "alt": {
+          "ta": "ஒரு டம்ளர் தண்ணீர்",
+          "en": "A glass of water"
+        }
+      },
+      "audio": "water.mp3"
+    },
+    {
+      "id": "koffie",
+      "kind": "word",
+      "dutch": "de koffie",
+      "meaning": {
+        "ta": "காபி",
+        "en": "coffee"
+      },
+      "pronunciation": {
+        "ta": "டெ கொஃபி",
+        "latin": "duh KOF-ee"
+      },
+      "tip": {
+        "ta": "டச்சு மக்கள் நிறைய காபி குடிப்பார்கள், பெரும்பாலும் ஒரு பிஸ்கட்டுடன்.",
+        "en": "Dutch people drink a lot of coffee, often with one biscuit."
+      },
+      "image": {
+        "file": "koffie.svg",
+        "alt": {
+          "ta": "எவர்சில்வர் டம்ளரும் டவராவும், ஃபில்டர் காபி",
+          "en": "A steel tumbler and davara of filter coffee"
+        }
+      },
+      "audio": "koffie.mp3"
+    },
+    {
+      "id": "thee",
+      "kind": "word",
+      "dutch": "de thee",
+      "meaning": {
+        "ta": "தேநீர் / டீ",
+        "en": "tea"
+      },
+      "pronunciation": {
+        "ta": "டெ டே",
+        "latin": "duh TAY"
+      },
+      "tip": {
+        "ta": "டச்சில் \"th\" என்பது வெறும் \"ட\" ஒலி.",
+        "en": "\"th\" is just \"t\" in Dutch."
+      },
+      "image": {
+        "file": "thee.svg",
+        "alt": {
+          "ta": "ஆவி பறக்கும் ஒரு கோப்பை டீ",
+          "en": "A cup of tea with steam"
+        }
+      },
+      "audio": "thee.mp3"
+    },
+    {
+      "id": "melk",
+      "kind": "word",
+      "dutch": "de melk",
+      "meaning": {
+        "ta": "பால்",
+        "en": "milk"
+      },
+      "pronunciation": {
+        "ta": "டெ மெல்க்",
+        "latin": "duh MELK"
+      },
+      "image": {
+        "file": "melk.svg",
+        "alt": {
+          "ta": "ஒரு பால் பாட்டிலும் நிறைந்த டம்ளரும்",
+          "en": "A bottle of milk and a full glass"
+        }
+      },
+      "audio": "melk.mp3"
+    },
+    {
+      "id": "sap",
+      "kind": "word",
+      "dutch": "het sap",
+      "meaning": {
+        "ta": "பழச்சாறு",
+        "en": "juice"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ஸப்",
+        "latin": "ut SAHP"
+      },
+      "image": {
+        "file": "sap.svg",
+        "alt": {
+          "ta": "ஆரஞ்சுப் பழத்தின் அருகில் ஒரு டம்ளர் ஆரஞ்சுச் சாறு",
+          "en": "A glass of orange juice next to an orange"
+        }
+      },
+      "audio": "sap.mp3"
+    },
+    {
+      "id": "ontbijt",
+      "kind": "word",
+      "dutch": "het ontbijt",
+      "meaning": {
+        "ta": "காலை உணவு",
+        "en": "breakfast"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ஒன்ட்பேய்ட்",
+        "latin": "ut ont-BAYT"
+      },
+      "image": {
+        "file": "ontbijt.svg",
+        "alt": {
+          "ta": "சன்னலில் காலைச் சூரியன், மேசையில் ரொட்டி, முட்டை, டீ",
+          "en": "Morning sun in the window, bread, an egg and tea on the table"
+        }
+      },
+      "audio": "ontbijt.mp3"
+    },
+    {
+      "id": "lunch",
+      "kind": "word",
+      "dutch": "de lunch",
+      "meaning": {
+        "ta": "மதிய உணவு",
+        "en": "lunch"
+      },
+      "pronunciation": {
+        "ta": "டெ லுன்ஷ்",
+        "latin": "duh LUNSH"
+      },
+      "tip": {
+        "ta": "டச்சு மதிய உணவு பெரும்பாலும் சிறியது: சீஸுடன் ரொட்டி.",
+        "en": "A Dutch lunch is often small: bread with cheese."
+      },
+      "image": {
+        "file": "lunch.svg",
+        "alt": {
+          "ta": "மதியம் தட்டில் சீஸுடன் ரொட்டி",
+          "en": "Bread with cheese on a plate at midday"
+        }
+      },
+      "audio": "lunch.mp3"
+    },
+    {
+      "id": "avondeten",
+      "kind": "word",
+      "dutch": "het avondeten",
+      "meaning": {
+        "ta": "இரவு உணவு",
+        "en": "dinner"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ஆஃபொன்ட்ஏடென்",
+        "latin": "ut AH-vont-ay-tun"
+      },
+      "tip": {
+        "ta": "டச்சுக் குடும்பங்கள் பெரும்பாலும் மாலை ஆறு மணிக்குச் சூடான இரவு உணவு உண்பார்கள்.",
+        "en": "Dutch families often eat a warm dinner at about six o'clock."
+      },
+      "image": {
+        "file": "avondeten.svg",
+        "alt": {
+          "ta": "சன்னலில் நிலா, மேசையில் சூடான உணவுத் தட்டு",
+          "en": "The moon in the window, a warm plate of food on the table"
+        }
+      },
+      "audio": "avondeten.mp3"
+    },
+    {
+      "id": "eet-smakelijk",
+      "kind": "sentence",
+      "dutch": "Eet smakelijk!",
+      "meaning": {
+        "ta": "நன்றாகச் சாப்பிடுங்கள்!",
+        "en": "Enjoy your meal!"
+      },
+      "pronunciation": {
+        "ta": "ஏட் ஸ்மாகெலெக்!",
+        "latin": "ayt SMAH-kuh-luk"
+      },
+      "tip": {
+        "ta": "எல்லோரும் சாப்பிடத் தொடங்கும் முன் சொல்லுங்கள்.",
+        "en": "Say it before everyone starts eating."
+      },
+      "image": {
+        "file": "eet-smakelijk.svg",
+        "alt": {
+          "ta": "சேலை அணிந்த பெண் வாழை இலையில் சோறு பரிமாறுகிறார்",
+          "en": "A woman in a saree serves rice on a banana leaf"
+        }
+      },
+      "audio": "eet-smakelijk.mp3"
+    },
+    {
+      "id": "ik-heb-honger",
+      "kind": "sentence",
+      "dutch": "Ik heb honger.",
+      "meaning": {
+        "ta": "எனக்குப் பசிக்கிறது.",
+        "en": "I am hungry."
+      },
+      "pronunciation": {
+        "ta": "இக் ஹெப் ஹொங்கெர்.",
+        "latin": "ik hep HONG-er"
+      },
+      "image": {
+        "file": "ik-heb-honger.svg",
+        "alt": {
+          "ta": "ஒரு சிறுவன் வயிற்றைப் பிடித்துக்கொண்டு உணவை நினைக்கிறான்",
+          "en": "A boy holds his belly and thinks of a plate of food"
+        }
+      },
+      "audio": "ik-heb-honger.mp3"
+    }
+  ]
+}

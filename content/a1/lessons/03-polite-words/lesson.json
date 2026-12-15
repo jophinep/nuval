@@ -1,0 +1,218 @@
+{
+  "id": "a1-03-polite-words",
+  "title": {
+    "ta": "மரியாதையான சொற்கள்",
+    "en": "Polite words"
+  },
+  "intro": {
+    "ta": "ஆம், இல்லை, தயவுசெய்து, நன்றி, மீண்டும் சொல்லச் சொல்வது எப்படி.",
+    "en": "Yes, no, please, thank you, and how to ask someone to repeat."
+  },
+  "items": [
+    {
+      "id": "ja",
+      "kind": "word",
+      "dutch": "Ja",
+      "meaning": {
+        "ta": "ஆம்",
+        "en": "Yes"
+      },
+      "pronunciation": {
+        "ta": "யா",
+        "latin": "yah"
+      },
+      "tip": {
+        "ta": "\"j\" என்பது \"ய\" ஒலி.",
+        "en": "\"j\" sounds like \"y\"."
+      },
+      "image": {
+        "file": "ja.svg",
+        "alt": {
+          "ta": "சரிக்குறி உள்ள பச்சை வட்டம்",
+          "en": "A green circle with a tick"
+        }
+      },
+      "audio": "ja.mp3"
+    },
+    {
+      "id": "nee",
+      "kind": "word",
+      "dutch": "Nee",
+      "meaning": {
+        "ta": "இல்லை",
+        "en": "No"
+      },
+      "pronunciation": {
+        "ta": "நே",
+        "latin": "nay"
+      },
+      "image": {
+        "file": "nee.svg",
+        "alt": {
+          "ta": "பெருக்கல் குறி உள்ள சிவப்பு வட்டம்",
+          "en": "A red circle with a cross"
+        }
+      },
+      "audio": "nee.mp3"
+    },
+    {
+      "id": "alstublieft",
+      "kind": "word",
+      "dutch": "Alstublieft",
+      "meaning": {
+        "ta": "தயவுசெய்து / இதோ வாங்கிக்கொள்ளுங்கள்",
+        "en": "Please / Here you are"
+      },
+      "pronunciation": {
+        "ta": "அல்ஸ்டூப்ளீஃப்ட்",
+        "latin": "ahls-tuu-BLEEFT"
+      },
+      "tip": {
+        "ta": "நண்பர்களிடமும் குடும்பத்தினரிடமும் \"அல்ஷெப்ளீஃப்ட்\" என்று சொல்லுங்கள்.",
+        "en": "Say \"alsjeblieft\" to friends and family."
+      },
+      "image": {
+        "file": "alstublieft.svg",
+        "alt": {
+          "ta": "சேலை அணிந்த பெண் ஒரு டச்சு மனிதருக்குத் தேநீர் கொடுக்கிறார்",
+          "en": "A woman in a saree hands a cup of tea to a Dutch man"
+        }
+      },
+      "audio": "alstublieft.mp3"
+    },
+    {
+      "id": "dank-u-wel",
+      "kind": "sentence",
+      "dutch": "Dank u wel.",
+      "meaning": {
+        "ta": "மிக்க நன்றி.",
+        "en": "Thank you very much."
+      },
+      "pronunciation": {
+        "ta": "டங்க் யூ வெல்.",
+        "latin": "dahnk uu VEL"
+      },
+      "tip": {
+        "ta": "\"u\" என்பது மரியாதையான \"நீங்கள்\". பெரியவர்களிடமும் புதியவர்களிடமும் சொல்லுங்கள்.",
+        "en": "\"u\" is the polite word for \"you\". Use it with elders and strangers."
+      },
+      "image": {
+        "file": "dank-u-wel.svg",
+        "alt": {
+          "ta": "சேலை அணிந்த பெண் நெஞ்சில் கை வைத்திருக்கிறார், மேலே சிவப்பு இதயம்",
+          "en": "A woman in a saree holds her hands to her heart, a red heart above"
+        }
+      },
+      "audio": "dank-u-wel.mp3"
+    },
+    {
+      "id": "sorry",
+      "kind": "word",
+      "dutch": "Sorry",
+      "meaning": {
+        "ta": "மன்னிக்கவும்",
+        "en": "Sorry"
+      },
+      "pronunciation": {
+        "ta": "ஸொரி",
+        "latin": "SOR-ee"
+      },
+      "image": {
+        "file": "sorry.svg",
+        "alt": {
+          "ta": "தண்ணீர் கொட்டியதால் ஒருவர் வருத்தமாக இருக்கிறார்",
+          "en": "A man looks sad after spilling a glass of water"
+        }
+      },
+      "audio": "sorry.mp3"
+    },
+    {
+      "id": "pardon",
+      "kind": "sentence",
+      "dutch": "Pardon?",
+      "meaning": {
+        "ta": "மன்னிக்கவும், என்ன சொன்னீர்கள்?",
+        "en": "Sorry, what did you say?"
+      },
+      "pronunciation": {
+        "ta": "பர்டொன்?",
+        "latin": "par-DON?"
+      },
+      "image": {
+        "file": "pardon.svg",
+        "alt": {
+          "ta": "நன்றாகக் கேட்க ஒரு தாத்தா காதில் கை வைக்கிறார்",
+          "en": "A grandfather cups his hand to his ear to hear better"
+        }
+      },
+      "audio": "pardon.mp3"
+    },
+    {
+      "id": "ik-begrijp-het-niet",
+      "kind": "sentence",
+      "dutch": "Ik begrijp het niet.",
+      "meaning": {
+        "ta": "எனக்குப் புரியவில்லை.",
+        "en": "I don't understand."
+      },
+      "pronunciation": {
+        "ta": "இக் பெஃக்ரேய்ப் ஹெட் நீட்.",
+        "latin": "ik buh-KHRAYP ut NEET"
+      },
+      "image": {
+        "file": "ik-begrijp-het-niet.svg",
+        "alt": {
+          "ta": "சேலை அணிந்த பெண் தலையைச் சொறிகிறார், சுற்றிலும் கேள்விக்குறிகள்",
+          "en": "A woman in a saree scratches her head with question marks around her"
+        }
+      },
+      "audio": "ik-begrijp-het-niet.mp3"
+    },
+    {
+      "id": "nog-een-keer",
+      "kind": "sentence",
+      "dutch": "Nog een keer, alstublieft.",
+      "meaning": {
+        "ta": "இன்னொரு முறை சொல்லுங்கள்.",
+        "en": "Once more, please."
+      },
+      "pronunciation": {
+        "ta": "நொஃக் என் கேர், அல்ஸ்டூப்ளீஃப்ட்.",
+        "latin": "nokh un KAYR, ahls-tuu-BLEEFT"
+      },
+      "image": {
+        "file": "nog-een-keer.svg",
+        "alt": {
+          "ta": "தொடக்கத்துக்குத் திரும்பும் வட்ட அம்புக்குறி",
+          "en": "A round arrow that goes back to the start"
+        }
+      },
+      "audio": "nog-een-keer.mp3"
+    },
+    {
+      "id": "langzaam",
+      "kind": "sentence",
+      "dutch": "Langzaam, alstublieft.",
+      "meaning": {
+        "ta": "மெதுவாகப் பேசுங்கள்.",
+        "en": "Slowly, please."
+      },
+      "pronunciation": {
+        "ta": "லங்ஸாம், அல்ஸ்டூப்ளீஃப்ட்.",
+        "latin": "LAHNG-zahm, ahls-tuu-BLEEFT"
+      },
+      "tip": {
+        "ta": "மெதுவாகப் பேசச் சொல்லிக் கேளுங்கள். அப்படிக் கேட்பதில் தவறில்லை!",
+        "en": "Ask people to speak slowly. It is fine to ask!"
+      },
+      "image": {
+        "file": "langzaam.svg",
+        "alt": {
+          "ta": "தரையில் மெதுவாக நகரும் நத்தை",
+          "en": "A snail moving slowly along the ground"
+        }
+      },
+      "audio": "langzaam.mp3"
+    }
+  ]
+}

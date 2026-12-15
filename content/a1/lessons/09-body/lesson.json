@@ -1,0 +1,235 @@
+{
+  "id": "a1-09-body",
+  "title": {
+    "ta": "உடல் உறுப்புகள்",
+    "en": "The body"
+  },
+  "intro": {
+    "ta": "உடல் உறுப்புகளின் பெயர்கள். மருத்துவரிடம் பயன்படும்.",
+    "en": "Name the parts of your body. Useful at the doctor."
+  },
+  "items": [
+    {
+      "id": "hoofd",
+      "kind": "word",
+      "dutch": "het hoofd",
+      "meaning": {
+        "ta": "தலை",
+        "en": "the head"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ஹோஃப்ட்",
+        "latin": "ut HOHFT"
+      },
+      "image": {
+        "file": "hoofd.svg",
+        "alt": {
+          "ta": "ஒரு பெண்ணின் தலையைச் சுற்றி ஆரஞ்சு வட்டம்",
+          "en": "A woman with an orange ring around her head"
+        }
+      },
+      "audio": "hoofd.mp3"
+    },
+    {
+      "id": "oog",
+      "kind": "word",
+      "dutch": "het oog",
+      "meaning": {
+        "ta": "கண்",
+        "en": "the eye"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ஓஃக்",
+        "latin": "ut OHKH"
+      },
+      "tip": {
+        "ta": "இரண்டு கண்கள் என்றால் \"de ogen\".",
+        "en": "Two eyes are \"de ogen\"."
+      },
+      "image": {
+        "file": "oog.svg",
+        "alt": {
+          "ta": "ஒரு முகத்தில் ஒரு கண்ணைச் சுற்றி ஆரஞ்சு வட்டம்",
+          "en": "A face with an orange ring around one eye"
+        }
+      },
+      "audio": "oog.mp3"
+    },
+    {
+      "id": "oor",
+      "kind": "word",
+      "dutch": "het oor",
+      "meaning": {
+        "ta": "காது",
+        "en": "the ear"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ஓர்",
+        "latin": "ut OHR"
+      },
+      "image": {
+        "file": "oor.svg",
+        "alt": {
+          "ta": "ஒரு முகத்தில் ஒரு காதைச் சுற்றி ஆரஞ்சு வட்டம்",
+          "en": "A face with an orange ring around one ear"
+        }
+      },
+      "audio": "oor.mp3"
+    },
+    {
+      "id": "neus",
+      "kind": "word",
+      "dutch": "de neus",
+      "meaning": {
+        "ta": "மூக்கு",
+        "en": "the nose"
+      },
+      "pronunciation": {
+        "ta": "டெ நேஸ்",
+        "latin": "duh NUHS"
+      },
+      "image": {
+        "file": "neus.svg",
+        "alt": {
+          "ta": "ஒரு முகத்தில் மூக்கைச் சுற்றி ஆரஞ்சு வட்டம்",
+          "en": "A face with an orange ring around the nose"
+        }
+      },
+      "audio": "neus.mp3"
+    },
+    {
+      "id": "mond",
+      "kind": "word",
+      "dutch": "de mond",
+      "meaning": {
+        "ta": "வாய்",
+        "en": "the mouth"
+      },
+      "pronunciation": {
+        "ta": "டெ மொன்ட்",
+        "latin": "duh MONT"
+      },
+      "image": {
+        "file": "mond.svg",
+        "alt": {
+          "ta": "ஒரு முகத்தில் வாயைச் சுற்றி ஆரஞ்சு வட்டம்",
+          "en": "A face with an orange ring around the mouth"
+        }
+      },
+      "audio": "mond.mp3"
+    },
+    {
+      "id": "tand",
+      "kind": "word",
+      "dutch": "de tand",
+      "meaning": {
+        "ta": "பல்",
+        "en": "the tooth"
+      },
+      "pronunciation": {
+        "ta": "டெ டன்ட்",
+        "latin": "duh TAHNT"
+      },
+      "tip": {
+        "ta": "பல் மருத்துவர் \"de tandarts\".",
+        "en": "The dentist is \"de tandarts\"."
+      },
+      "image": {
+        "file": "tand.svg",
+        "alt": {
+          "ta": "வெள்ளைப் பற்கள் தெரியச் சிரிக்கும் முகம், பற்களைச் சுற்றி ஆரஞ்சு வட்டம்",
+          "en": "A smiling face showing white teeth, with an orange ring around them"
+        }
+      },
+      "audio": "tand.mp3"
+    },
+    {
+      "id": "hand",
+      "kind": "word",
+      "dutch": "de hand",
+      "meaning": {
+        "ta": "கை (உள்ளங்கை)",
+        "en": "the hand"
+      },
+      "pronunciation": {
+        "ta": "டெ ஹன்ட்",
+        "latin": "duh HAHNT"
+      },
+      "image": {
+        "file": "hand.svg",
+        "alt": {
+          "ta": "ஒரு பெண் கைகளை உயர்த்துகிறார், ஒரு கையைச் சுற்றி ஆரஞ்சு வட்டம்",
+          "en": "A woman raises her arms, with an orange ring around one hand"
+        }
+      },
+      "audio": "hand.mp3"
+    },
+    {
+      "id": "arm",
+      "kind": "word",
+      "dutch": "de arm",
+      "meaning": {
+        "ta": "புஜம் (தோள் முதல் மணிக்கட்டு வரை)",
+        "en": "the arm"
+      },
+      "pronunciation": {
+        "ta": "டெ அர்ம்",
+        "latin": "duh ARM"
+      },
+      "image": {
+        "file": "arm.svg",
+        "alt": {
+          "ta": "ஒரு பெண் கைகளை உயர்த்துகிறார், ஒரு புஜத்தைச் சுற்றி ஆரஞ்சு வட்டம்",
+          "en": "A woman raises her arms, with an orange ring around one arm"
+        }
+      },
+      "audio": "arm.mp3"
+    },
+    {
+      "id": "buik",
+      "kind": "word",
+      "dutch": "de buik",
+      "meaning": {
+        "ta": "வயிறு",
+        "en": "the belly"
+      },
+      "pronunciation": {
+        "ta": "டெ பௌக்",
+        "latin": "duh BOWK"
+      },
+      "image": {
+        "file": "buik.svg",
+        "alt": {
+          "ta": "ஒரு பெண்ணின் வயிற்றைச் சுற்றி ஆரஞ்சு வட்டம்",
+          "en": "A woman with an orange ring around her belly"
+        }
+      },
+      "audio": "buik.mp3"
+    },
+    {
+      "id": "voet",
+      "kind": "word",
+      "dutch": "de voet",
+      "meaning": {
+        "ta": "பாதம்",
+        "en": "the foot"
+      },
+      "pronunciation": {
+        "ta": "டெ ஃபூட்",
+        "latin": "duh VOOT"
+      },
+      "tip": {
+        "ta": "\"oe\" என்பது \"ஊ\" ஒலி.",
+        "en": "\"oe\" sounds like \"oo\" in \"food\"."
+      },
+      "image": {
+        "file": "voet.svg",
+        "alt": {
+          "ta": "ஒரு வெறும் பாதம், அதைச் சுற்றி ஆரஞ்சு வட்டம்",
+          "en": "A bare foot with an orange ring around it"
+        }
+      },
+      "audio": "voet.mp3"
+    }
+  ]
+}

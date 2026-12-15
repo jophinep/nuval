@@ -11,8 +11,8 @@ export const courses: Course[] = [
       "en": "Beginner (A1)"
     },
     "description": {
-      "ta": "முதல் டச்சுச் சொற்கள்: வணக்கம், எண்கள், குடும்பம், உணவு.",
-      "en": "Your first Dutch words: greetings, numbers, family and food."
+      "ta": "அன்றாட டச்சு: வணக்கம், எண்கள், குடும்பம், உணவு, நேரம், கடை, பயணம், உடல்நலம், உதவி.",
+      "en": "Everyday Dutch: greetings, numbers, family, food, time, shopping, travel, health and getting help."
     },
     "lessons": [
       {
@@ -228,6 +228,6340 @@ export const courses: Course[] = [
             },
             "audio": {
               "file": "tot-ziens.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-02-about-me",
+        "order": 2,
+        "title": {
+          "ta": "என்னைப் பற்றி",
+          "en": "About me"
+        },
+        "intro": {
+          "ta": "உங்கள் பெயர், ஊர், வசிக்கும் இடம் பற்றிச் சொல்லுங்கள்.",
+          "en": "Say your name, where you come from and where you live."
+        },
+        "items": [
+          {
+            "id": "hoe-heet-je",
+            "kind": "sentence",
+            "dutch": "Hoe heet je?",
+            "meaning": {
+              "ta": "உங்கள் பெயர் என்ன?",
+              "en": "What is your name?"
+            },
+            "pronunciation": {
+              "ta": "ஹூ ஹேட் யெ?",
+              "latin": "hoo HAYT yuh?"
+            },
+            "tip": {
+              "ta": "டச்சு மொழியில் \"j\" என்பது \"ய\" ஒலி.",
+              "en": "In Dutch, \"j\" sounds like the \"y\" in \"yes\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(62 72) scale(0.95)\"><path d=\"M-10 16 L-20 68 L20 68 L10 16 Z\" fill=\"#F26A1B\"/><rect x=\"-9\" y=\"68\" width=\"6\" height=\"18\" fill=\"#F1C27D\"/><rect x=\"3\" y=\"68\" width=\"6\" height=\"18\" fill=\"#F1C27D\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#F1C27D\"/><path d=\"M-12 22 L-18 52\" stroke=\"#F1C27D\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#F1C27D\"/><path d=\"M12 22 L38 20\" stroke=\"#F1C27D\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"20\" r=\"5\" fill=\"#F1C27D\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#F1C27D\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#6D4C41\"/><path d=\"M-16 -2 Q-21 18 -12 26 L-11 2 Z M16 -2 Q21 18 12 26 L11 2 Z\" fill=\"#6D4C41\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(142 72) scale(0.95)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><rect x=\"28\" y=\"14\" width=\"56\" height=\"36\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\"/><path d=\"M46 48.5 L40 64 L56 48.5 Z\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"47\" y=\"46\" width=\"10\" height=\"4\" fill=\"#FFFFFF\"/><text x=\"56\" y=\"42\" font-size=\"28\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#F26A1B\">?</text></svg>",
+              "alt": {
+                "ta": "ஒரு டச்சுப் பெண், சேலை அணிந்த பெண்ணிடம் பெயர் கேட்கிறார்",
+                "en": "A Dutch woman asks a woman in a saree her name"
+              }
+            },
+            "audio": {
+              "file": "hoe-heet-je.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ik-heet-meena",
+            "kind": "sentence",
+            "dutch": "Ik heet Meena.",
+            "meaning": {
+              "ta": "என் பெயர் மீனா.",
+              "en": "My name is Meena."
+            },
+            "pronunciation": {
+              "ta": "இக் ஹேட் மீனா.",
+              "latin": "ik HAYT MEE-nah"
+            },
+            "tip": {
+              "ta": "மீனா என்பதற்குப் பதில் உங்கள் பெயரைச் சொல்லுங்கள்.",
+              "en": "Say your own name instead of Meena."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(100 82) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-3 28\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-3\" cy=\"28\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L3 28\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"3\" cy=\"28\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><rect x=\"108\" y=\"12\" width=\"80\" height=\"36\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\"/><path d=\"M126 46.5 L120 62 L136 46.5 Z\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"127\" y=\"44\" width=\"10\" height=\"4\" fill=\"#FFFFFF\"/><text x=\"148\" y=\"37\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">Meena</text></svg>",
+              "alt": {
+                "ta": "சேலை அணிந்த பெண் தன்னைச் சுட்டிக்காட்டித் தன் பெயரைச் சொல்கிறார்",
+                "en": "A woman in a saree points to herself and says her name"
+              }
+            },
+            "audio": {
+              "file": "ik-heet-meena.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ik-kom-uit-india",
+            "kind": "sentence",
+            "dutch": "Ik kom uit India.",
+            "meaning": {
+              "ta": "நான் இந்தியாவிலிருந்து வருகிறேன்.",
+              "en": "I come from India."
+            },
+            "pronunciation": {
+              "ta": "இக் கொம் ஔட் இந்தியா.",
+              "latin": "ik KOM owt IN-dee-ah"
+            },
+            "tip": {
+              "ta": "\"ui\" என்பது ஏறக்குறைய \"ஔ\" போல ஒலிக்கும்.",
+              "en": "\"ui\" sounds a little like \"ow\" in \"now\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><rect x=\"138\" y=\"40\" width=\"4\" height=\"130\" fill=\"#795548\"/><rect x=\"142\" y=\"40\" width=\"48\" height=\"10.56\" fill=\"#FF9933\"/><rect x=\"142\" y=\"50.56\" width=\"48\" height=\"10.56\" fill=\"#FFFFFF\"/><rect x=\"142\" y=\"61.120000000000005\" width=\"48\" height=\"10.56\" fill=\"#138808\"/><circle cx=\"166\" cy=\"55.84\" r=\"3.96\" fill=\"none\" stroke=\"#000080\" stroke-width=\"1.5\"/><rect x=\"142\" y=\"40\" width=\"48\" height=\"31.68\" fill=\"none\" stroke=\"#9E9E9E\" stroke-width=\"1\"/><g transform=\"translate(78 82) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L38 20\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"20\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "சேலை அணிந்த பெண் இந்தியக் கொடியின் அருகில் நிற்கிறார்",
+                "en": "A woman in a saree stands next to the flag of India"
+              }
+            },
+            "audio": {
+              "file": "ik-kom-uit-india.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ik-woon-in-nederland",
+            "kind": "sentence",
+            "dutch": "Ik woon in Nederland.",
+            "meaning": {
+              "ta": "நான் நெதர்லாந்தில் வசிக்கிறேன்.",
+              "en": "I live in the Netherlands."
+            },
+            "pronunciation": {
+              "ta": "இக் வோன் இன் நேடர்லாண்ட்.",
+              "latin": "ik VOHN in NAY-der-lahnt"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 160 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(70 100) scale(1.1)\"><path d=\"M-24 60 V0 L0 -24 L24 0 V60 Z\" fill=\"#C46B4E\"/><rect x=\"-14\" y=\"6\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"4\" y=\"6\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"-14\" y=\"26\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"4\" y=\"26\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"-6\" y=\"44\" width=\"12\" height=\"16\" fill=\"#5D4037\"/></g><g transform=\"translate(118 104) scale(1)\"><path d=\"M-24 60 V0 L0 -24 L24 0 V60 Z\" fill=\"#8E5A43\"/><rect x=\"-14\" y=\"6\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"4\" y=\"6\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"-14\" y=\"26\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"4\" y=\"26\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"-6\" y=\"44\" width=\"12\" height=\"16\" fill=\"#5D4037\"/></g><rect x=\"158\" y=\"36\" width=\"4\" height=\"126\" fill=\"#795548\"/><rect x=\"162\" y=\"36\" width=\"32\" height=\"7.04\" fill=\"#AE1C28\"/><rect x=\"162\" y=\"43.04\" width=\"32\" height=\"7.04\" fill=\"#FFFFFF\"/><rect x=\"162\" y=\"50.08\" width=\"32\" height=\"7.04\" fill=\"#21468B\"/><rect x=\"162\" y=\"36\" width=\"32\" height=\"21.12\" fill=\"none\" stroke=\"#9E9E9E\" stroke-width=\"1\"/></svg>",
+              "alt": {
+                "ta": "உயரமான டச்சு வீடு, அருகில் நெதர்லாந்துக் கொடி",
+                "en": "A tall Dutch house with the Dutch flag beside it"
+              }
+            },
+            "audio": {
+              "file": "ik-woon-in-nederland.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "waar-kom-je-vandaan",
+            "kind": "sentence",
+            "dutch": "Waar kom je vandaan?",
+            "meaning": {
+              "ta": "நீங்கள் எந்த நாட்டைச் சேர்ந்தவர்?",
+              "en": "Where are you from?"
+            },
+            "pronunciation": {
+              "ta": "வார் கொம் யெ ஃபன்டான்?",
+              "latin": "vahr kom yuh fahn-DAHN?"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><circle cx=\"90\" cy=\"108\" r=\"58\" fill=\"#4FC3F7\"/><path d=\"M55.2 79 q17.4 -11.600000000000001 29 5.800000000000001 q5.800000000000001 23.200000000000003 -11.600000000000001 34.8 q-17.4 -5.800000000000001 -17.4 -40.599999999999994 z M95.8 96.4 q23.200000000000003 -11.600000000000001 34.8 11.600000000000001 q-5.800000000000001 29 -23.200000000000003 34.8 q-17.4 -17.4 -11.600000000000001 -46.400000000000006 z\" fill=\"#66BB6A\"/><circle cx=\"90\" cy=\"108\" r=\"58\" fill=\"none\" stroke=\"#0277BD\" stroke-width=\"3\"/><rect x=\"128\" y=\"18\" width=\"52\" height=\"44\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\"/><path d=\"M146 60.5 L140 76 L156 60.5 Z\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"147\" y=\"58\" width=\"10\" height=\"4\" fill=\"#FFFFFF\"/><text x=\"154\" y=\"51\" font-size=\"32\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#F26A1B\">?</text></svg>",
+              "alt": {
+                "ta": "உலக உருண்டையும் ஒரு பெரிய கேள்விக்குறியும்",
+                "en": "A globe with a big question mark"
+              }
+            },
+            "audio": {
+              "file": "waar-kom-je-vandaan.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ik-spreek-tamil",
+            "kind": "sentence",
+            "dutch": "Ik spreek Tamil.",
+            "meaning": {
+              "ta": "நான் தமிழ் பேசுவேன்.",
+              "en": "I speak Tamil."
+            },
+            "pronunciation": {
+              "ta": "இக் ஸ்ப்ரேக் டமில்.",
+              "latin": "ik SPRAYK TAH-mil"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F8C8D8\"/><g transform=\"translate(70 84) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><rect x=\"98\" y=\"18\" width=\"78\" height=\"58\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\"/><path d=\"M116 74.5 L110 90 L126 74.5 Z\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"117\" y=\"72\" width=\"10\" height=\"4\" fill=\"#FFFFFF\"/><text x=\"137\" y=\"63\" font-size=\"40\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#C2185B\">அ</text></svg>",
+              "alt": {
+                "ta": "சேலை அணிந்த பெண் பேசுகிறார், பேச்சுக் குமிழில் \"அ\" எழுத்து",
+                "en": "A woman in a saree speaks, with the Tamil letter அ in her speech bubble"
+              }
+            },
+            "audio": {
+              "file": "ik-spreek-tamil.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "leuk-je-te-ontmoeten",
+            "kind": "sentence",
+            "dutch": "Leuk je te ontmoeten!",
+            "meaning": {
+              "ta": "உங்களைச் சந்தித்ததில் மகிழ்ச்சி!",
+              "en": "Nice to meet you!"
+            },
+            "pronunciation": {
+              "ta": "லேக் யெ டெ ஒன்ட்மூடென்!",
+              "latin": "LUHK yuh tuh ont-MOO-tun"
+            },
+            "tip": {
+              "ta": "\"eu\" என்பதை உதடுகளைக் குவித்து \"ஏ\" என்று சொல்லுங்கள்.",
+              "en": "\"eu\" is like \"e\" said with round lips."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(64 80) scale(0.95)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L34 32\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"32\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><path d=\"M-9 2 Q-6 -2 -3 2 M3 2 Q6 -2 9 2\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-7 6 Q0 15 7 6 Z\" fill=\"#FFFFFF\" stroke=\"#14262A\" stroke-width=\"1.6\"/></g><g transform=\"translate(136 80) scale(0.95)\"><path d=\"M-10 16 L-20 68 L20 68 L10 16 Z\" fill=\"#F26A1B\"/><rect x=\"-9\" y=\"68\" width=\"6\" height=\"18\" fill=\"#F1C27D\"/><rect x=\"3\" y=\"68\" width=\"6\" height=\"18\" fill=\"#F1C27D\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#F1C27D\"/><path d=\"M-12 22 L-38 20\" stroke=\"#F1C27D\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-38\" cy=\"20\" r=\"5\" fill=\"#F1C27D\"/><path d=\"M12 22 L18 52\" stroke=\"#F1C27D\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#F1C27D\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#F1C27D\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#6D4C41\"/><path d=\"M-16 -2 Q-21 18 -12 26 L-11 2 Z M16 -2 Q21 18 12 26 L11 2 Z\" fill=\"#6D4C41\"/><path d=\"M-9 2 Q-6 -2 -3 2 M3 2 Q6 -2 9 2\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-7 6 Q0 15 7 6 Z\" fill=\"#FFFFFF\" stroke=\"#14262A\" stroke-width=\"1.6\"/></g><path transform=\"translate(100 32) scale(1.3)\" d=\"M0 8 C0 8 -12 0 -12 -6 C-12 -11 -6 -13 -3 -9 L0 -6 L3 -9 C6 -13 12 -11 12 -6 C12 0 0 8 0 8 Z\" fill=\"#E53935\"/></svg>",
+              "alt": {
+                "ta": "சேலை அணிந்த பெண்ணும் டச்சுப் பெண்ணும் புன்னகைக்கிறார்கள்",
+                "en": "A woman in a saree and a Dutch woman smile at each other"
+              }
+            },
+            "audio": {
+              "file": "leuk-je-te-ontmoeten.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ik-ben-oma",
+            "kind": "sentence",
+            "dutch": "Ik ben oma.",
+            "meaning": {
+              "ta": "நான் ஒரு பாட்டி.",
+              "en": "I am a grandmother."
+            },
+            "pronunciation": {
+              "ta": "இக் பென் ஓமா.",
+              "latin": "ik BEN OH-mah"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(80 78) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#7E57C2\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#FFB300\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#5E35B1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L38 20\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"20\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#9E9E9E\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#9E9E9E\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(140 116) scale(0.72)\"><path d=\"M-10 16 L-20 68 L20 68 L10 16 Z\" fill=\"#FFB300\"/><rect x=\"-9\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"3\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><path d=\"M-16 -2 Q-21 18 -12 26 L-11 2 Z M16 -2 Q21 18 12 26 L11 2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "நரைத்த முடியுடன் ஒரு பாட்டி தன் பேத்தியுடன் நிற்கிறார்",
+                "en": "A grandmother with grey hair stands with her granddaughter"
+              }
+            },
+            "audio": {
+              "file": "ik-ben-oma.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-03-polite-words",
+        "order": 3,
+        "title": {
+          "ta": "மரியாதையான சொற்கள்",
+          "en": "Polite words"
+        },
+        "intro": {
+          "ta": "ஆம், இல்லை, தயவுசெய்து, நன்றி, மீண்டும் சொல்லச் சொல்வது எப்படி.",
+          "en": "Yes, no, please, thank you, and how to ask someone to repeat."
+        },
+        "items": [
+          {
+            "id": "ja",
+            "kind": "word",
+            "dutch": "Ja",
+            "meaning": {
+              "ta": "ஆம்",
+              "en": "Yes"
+            },
+            "pronunciation": {
+              "ta": "யா",
+              "latin": "yah"
+            },
+            "tip": {
+              "ta": "\"j\" என்பது \"ய\" ஒலி.",
+              "en": "\"j\" sounds like \"y\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><circle cx=\"100\" cy=\"100\" r=\"62\" fill=\"#2E9E4F\"/><path d=\"M72.1 100 L93.8 121.7 L131 78.3\" stroke=\"#FFFFFF\" stroke-width=\"15.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+              "alt": {
+                "ta": "சரிக்குறி உள்ள பச்சை வட்டம்",
+                "en": "A green circle with a tick"
+              }
+            },
+            "audio": {
+              "file": "ja.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "nee",
+            "kind": "word",
+            "dutch": "Nee",
+            "meaning": {
+              "ta": "இல்லை",
+              "en": "No"
+            },
+            "pronunciation": {
+              "ta": "நே",
+              "latin": "nay"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><circle cx=\"100\" cy=\"100\" r=\"62\" fill=\"#D32F2F\"/><path d=\"M76.44 76.44 L123.56 123.56 M123.56 76.44 L76.44 123.56\" stroke=\"#FFFFFF\" stroke-width=\"15.5\" stroke-linecap=\"round\"/></svg>",
+              "alt": {
+                "ta": "பெருக்கல் குறி உள்ள சிவப்பு வட்டம்",
+                "en": "A red circle with a cross"
+              }
+            },
+            "audio": {
+              "file": "nee.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "alstublieft",
+            "kind": "word",
+            "dutch": "Alstublieft",
+            "meaning": {
+              "ta": "தயவுசெய்து / இதோ வாங்கிக்கொள்ளுங்கள்",
+              "en": "Please / Here you are"
+            },
+            "pronunciation": {
+              "ta": "அல்ஸ்டூப்ளீஃப்ட்",
+              "latin": "ahls-tuu-BLEEFT"
+            },
+            "tip": {
+              "ta": "நண்பர்களிடமும் குடும்பத்தினரிடமும் \"அல்ஷெப்ளீஃப்ட்\" என்று சொல்லுங்கள்.",
+              "en": "Say \"alsjeblieft\" to friends and family."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(62 80) scale(0.95)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L34 32\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"32\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(146 80) scale(0.95)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#2F6FB3\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#33415C\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#F1C27D\"/><path d=\"M-12 22 L-38 20\" stroke=\"#F1C27D\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-38\" cy=\"20\" r=\"5\" fill=\"#F1C27D\"/><path d=\"M12 22 L18 52\" stroke=\"#F1C27D\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#F1C27D\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#F1C27D\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#E6B84F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(104 104) scale(0.36)\"><path d=\"M24 -14 Q42 -14 42 4 Q42 20 22 20\" stroke=\"#B0BEC5\" stroke-width=\"7\" fill=\"none\"/><rect x=\"-28\" y=\"-28\" width=\"54\" height=\"58\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><ellipse cx=\"-1\" cy=\"-22\" rx=\"22\" ry=\"5\" fill=\"#8D6E63\"/></g></svg>",
+              "alt": {
+                "ta": "சேலை அணிந்த பெண் ஒரு டச்சு மனிதருக்குத் தேநீர் கொடுக்கிறார்",
+                "en": "A woman in a saree hands a cup of tea to a Dutch man"
+              }
+            },
+            "audio": {
+              "file": "alstublieft.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "dank-u-wel",
+            "kind": "sentence",
+            "dutch": "Dank u wel.",
+            "meaning": {
+              "ta": "மிக்க நன்றி.",
+              "en": "Thank you very much."
+            },
+            "pronunciation": {
+              "ta": "டங்க் யூ வெல்.",
+              "latin": "dahnk uu VEL"
+            },
+            "tip": {
+              "ta": "\"u\" என்பது மரியாதையான \"நீங்கள்\". பெரியவர்களிடமும் புதியவர்களிடமும் சொல்லுங்கள்.",
+              "en": "\"u\" is the polite word for \"you\". Use it with elders and strangers."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F8C8D8\"/><g transform=\"translate(100 82) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-3 28\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-3\" cy=\"28\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L3 28\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"3\" cy=\"28\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><path d=\"M-9 2 Q-6 -2 -3 2 M3 2 Q6 -2 9 2\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-7 6 Q0 15 7 6 Z\" fill=\"#FFFFFF\" stroke=\"#14262A\" stroke-width=\"1.6\"/></g><path transform=\"translate(146 40) scale(1.6)\" d=\"M0 8 C0 8 -12 0 -12 -6 C-12 -11 -6 -13 -3 -9 L0 -6 L3 -9 C6 -13 12 -11 12 -6 C12 0 0 8 0 8 Z\" fill=\"#E53935\"/></svg>",
+              "alt": {
+                "ta": "சேலை அணிந்த பெண் நெஞ்சில் கை வைத்திருக்கிறார், மேலே சிவப்பு இதயம்",
+                "en": "A woman in a saree holds her hands to her heart, a red heart above"
+              }
+            },
+            "audio": {
+              "file": "dank-u-wel.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "sorry",
+            "kind": "word",
+            "dutch": "Sorry",
+            "meaning": {
+              "ta": "மன்னிக்கவும்",
+              "en": "Sorry"
+            },
+            "pronunciation": {
+              "ta": "ஸொரி",
+              "latin": "SOR-ee"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(84 80) scale(1)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#F5F5F5\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#ECEFF1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-3 28\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-3\" cy=\"28\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L3 28\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"3\" cy=\"28\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 10 Q0 5 6 10\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><ellipse cx=\"150\" cy=\"172\" rx=\"30\" ry=\"6\" fill=\"#4FC3F7\"/><g transform=\"rotate(80 150 150)\"><g transform=\"translate(150 150) scale(0.5)\"><path d=\"M-22 -36 L-16 36 H16 L22 -36 Z\" fill=\"#E3F2FD\" stroke=\"#90A4AE\" stroke-width=\"3\"/><path d=\"M-19 -12 L-15 34 H15 L19 -12 Z\" fill=\"#4FC3F7\"/></g></g></svg>",
+              "alt": {
+                "ta": "தண்ணீர் கொட்டியதால் ஒருவர் வருத்தமாக இருக்கிறார்",
+                "en": "A man looks sad after spilling a glass of water"
+              }
+            },
+            "audio": {
+              "file": "sorry.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "pardon",
+            "kind": "sentence",
+            "dutch": "Pardon?",
+            "meaning": {
+              "ta": "மன்னிக்கவும், என்ன சொன்னீர்கள்?",
+              "en": "Sorry, what did you say?"
+            },
+            "pronunciation": {
+              "ta": "பர்டொன்?",
+              "latin": "par-DON?"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(90 82) scale(1.05)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#FFFFFF\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#E0E0E0\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L17 0\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"17\" cy=\"0\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 0 Q-16 -6 -12 -8 M16 0 Q16 -6 12 -8\" stroke=\"#9E9E9E\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"-6\" cy=\"1\" r=\"4.5\" fill=\"none\" stroke=\"#14262A\" stroke-width=\"1.4\"/><circle cx=\"6\" cy=\"1\" r=\"4.5\" fill=\"none\" stroke=\"#14262A\" stroke-width=\"1.4\"/><path d=\"M-1.5 1 H1.5\" stroke=\"#14262A\" stroke-width=\"1.4\"/><path d=\"M-5 8 H5\" stroke=\"#14262A\" stroke-width=\"2\" stroke-linecap=\"round\"/></g><rect x=\"128\" y=\"18\" width=\"50\" height=\"42\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\"/><path d=\"M146 58.5 L140 74 L156 58.5 Z\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"147\" y=\"56\" width=\"10\" height=\"4\" fill=\"#FFFFFF\"/><text x=\"153\" y=\"50\" font-size=\"30\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#F26A1B\">?</text></svg>",
+              "alt": {
+                "ta": "நன்றாகக் கேட்க ஒரு தாத்தா காதில் கை வைக்கிறார்",
+                "en": "A grandfather cups his hand to his ear to hear better"
+              }
+            },
+            "audio": {
+              "file": "pardon.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ik-begrijp-het-niet",
+            "kind": "sentence",
+            "dutch": "Ik begrijp het niet.",
+            "meaning": {
+              "ta": "எனக்குப் புரியவில்லை.",
+              "en": "I don't understand."
+            },
+            "pronunciation": {
+              "ta": "இக் பெஃக்ரேய்ப் ஹெட் நீட்.",
+              "latin": "ik buh-KHRAYP ut NEET"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(100 84) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-15 -8\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-15\" cy=\"-8\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L15 -8\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"15\" cy=\"-8\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-5 8 H5\" stroke=\"#14262A\" stroke-width=\"2\" stroke-linecap=\"round\"/></g><text x=\"46\" y=\"60\" font-size=\"34\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#F26A1B\">?</text><text x=\"156\" y=\"54\" font-size=\"34\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#F26A1B\">?</text><text x=\"150\" y=\"110\" font-size=\"24\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">?</text></svg>",
+              "alt": {
+                "ta": "சேலை அணிந்த பெண் தலையைச் சொறிகிறார், சுற்றிலும் கேள்விக்குறிகள்",
+                "en": "A woman in a saree scratches her head with question marks around her"
+              }
+            },
+            "audio": {
+              "file": "ik-begrijp-het-niet.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "nog-een-keer",
+            "kind": "sentence",
+            "dutch": "Nog een keer, alstublieft.",
+            "meaning": {
+              "ta": "இன்னொரு முறை சொல்லுங்கள்.",
+              "en": "Once more, please."
+            },
+            "pronunciation": {
+              "ta": "நொஃக் என் கேர், அல்ஸ்டூப்ளீஃப்ட்.",
+              "latin": "nokh un KAYR, ahls-tuu-BLEEFT"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M150 108 A50 50 0 1 1 115 60.5\" stroke=\"#0B5D5E\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M105 43 L132.5 60.5 L102.5 80.5 Z\" fill=\"#0B5D5E\"/></svg>",
+              "alt": {
+                "ta": "தொடக்கத்துக்குத் திரும்பும் வட்ட அம்புக்குறி",
+                "en": "A round arrow that goes back to the start"
+              }
+            },
+            "audio": {
+              "file": "nog-een-keer.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "langzaam",
+            "kind": "sentence",
+            "dutch": "Langzaam, alstublieft.",
+            "meaning": {
+              "ta": "மெதுவாகப் பேசுங்கள்.",
+              "en": "Slowly, please."
+            },
+            "pronunciation": {
+              "ta": "லங்ஸாம், அல்ஸ்டூப்ளீஃப்ட்.",
+              "latin": "LAHNG-zahm, ahls-tuu-BLEEFT"
+            },
+            "tip": {
+              "ta": "மெதுவாகப் பேசச் சொல்லிக் கேளுங்கள். அப்படிக் கேட்பதில் தவறில்லை!",
+              "en": "Ask people to speak slowly. It is fine to ask!"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M0 150 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(96 120) scale(1.05)\"><path d=\"M-60 30 H50 Q66 30 64 14 L58 -6\" stroke=\"#A1887F\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"-6\" cy=\"-6\" r=\"38\" fill=\"#FFB74D\"/><path d=\"M-6 -6 m-26 0 a26 26 0 1 1 26 26 a16 16 0 1 1 -16 -16 a6 6 0 1 1 6 6\" stroke=\"#E65100\" stroke-width=\"4\" fill=\"none\"/><path d=\"M56 -8 L52 -30 M64 -8 L72 -28\" stroke=\"#A1887F\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"-32\" r=\"4\" fill=\"#5D4037\"/><circle cx=\"72\" cy=\"-30\" r=\"4\" fill=\"#5D4037\"/></g></svg>",
+              "alt": {
+                "ta": "தரையில் மெதுவாக நகரும் நத்தை",
+                "en": "A snail moving slowly along the ground"
+              }
+            },
+            "audio": {
+              "file": "langzaam.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-04-words-of-love",
+        "order": 4,
+        "title": {
+          "ta": "அன்பான சொற்கள்",
+          "en": "Words of love"
+        },
+        "intro": {
+          "ta": "குடும்பத்தினருக்கும் நண்பர்களுக்கும் சொல்லும் அன்பான சொற்கள்.",
+          "en": "Warm words for family and friends."
+        },
+        "items": [
+          {
+            "id": "ik-hou-van-je",
+            "kind": "sentence",
+            "dutch": "Ik hou van je.",
+            "meaning": {
+              "ta": "நான் உன்னை நேசிக்கிறேன்.",
+              "en": "I love you."
+            },
+            "pronunciation": {
+              "ta": "இக் ஹௌ ஃபன் யெ.",
+              "latin": "ik HOW vahn yuh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F8C8D8\"/><g transform=\"translate(84 80) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L26 26\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L30 30\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"30\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><path d=\"M-9 2 Q-6 -2 -3 2 M3 2 Q6 -2 9 2\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-7 6 Q0 15 7 6 Z\" fill=\"#FFFFFF\" stroke=\"#14262A\" stroke-width=\"1.6\"/></g><g transform=\"translate(124 116) scale(0.7)\"><path d=\"M-10 16 L-20 68 L20 68 L10 16 Z\" fill=\"#FFB300\"/><rect x=\"-9\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"3\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><path d=\"M-16 -2 Q-21 18 -12 26 L-11 2 Z M16 -2 Q21 18 12 26 L11 2 Z\" fill=\"#2B1B10\"/><path d=\"M-9 2 Q-6 -2 -3 2 M3 2 Q6 -2 9 2\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-7 6 Q0 15 7 6 Z\" fill=\"#FFFFFF\" stroke=\"#14262A\" stroke-width=\"1.6\"/></g><path transform=\"translate(146 36) scale(1.4)\" d=\"M0 8 C0 8 -12 0 -12 -6 C-12 -11 -6 -13 -3 -9 L0 -6 L3 -9 C6 -13 12 -11 12 -6 C12 0 0 8 0 8 Z\" fill=\"#E53935\"/><path transform=\"translate(170 62) scale(0.9)\" d=\"M0 8 C0 8 -12 0 -12 -6 C-12 -11 -6 -13 -3 -9 L0 -6 L3 -9 C6 -13 12 -11 12 -6 C12 0 0 8 0 8 Z\" fill=\"#F06292\"/></svg>",
+              "alt": {
+                "ta": "ஒரு அம்மா தன் சிறு மகளை அணைக்கிறார், மேலே இதயங்கள்",
+                "en": "A mother hugs her little girl, with hearts above"
+              }
+            },
+            "audio": {
+              "file": "ik-hou-van-je.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ik-mis-je",
+            "kind": "sentence",
+            "dutch": "Ik mis je.",
+            "meaning": {
+              "ta": "உன்னை ரொம்ப நினைக்கிறேன்.",
+              "en": "I miss you."
+            },
+            "pronunciation": {
+              "ta": "இக் மிஸ் யெ.",
+              "latin": "ik MIS yuh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(70 80) scale(1)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#7E57C2\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#FFB300\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#5E35B1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L34 32\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"32\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#9E9E9E\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#9E9E9E\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 10 Q0 5 6 10\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M7 4 Q9 9 7 11 Q5 9 7 4 Z\" fill=\"#4FC3F7\"/></g><g transform=\"translate(142 98) scale(0.62)\"><rect x=\"-30\" y=\"-56\" width=\"60\" height=\"112\" rx=\"10\" fill=\"#263238\"/><rect x=\"-24\" y=\"-44\" width=\"48\" height=\"84\" rx=\"4\" fill=\"#E3F2FD\"/><g transform=\"translate(0 -8) scale(0.5)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#43A047\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#1E88E5\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><circle cx=\"0\" cy=\"48\" r=\"4\" fill=\"#90A4AE\"/></g><path transform=\"translate(142 26) scale(1.1)\" d=\"M0 8 C0 8 -12 0 -12 -6 C-12 -11 -6 -13 -3 -9 L0 -6 L3 -9 C6 -13 12 -11 12 -6 C12 0 0 8 0 8 Z\" fill=\"#E53935\"/></svg>",
+              "alt": {
+                "ta": "ஒரு பாட்டி தொலைபேசியில் பேரனின் படத்தைப் பார்க்கிறார்",
+                "en": "A grandmother looks at a photo of her grandson on her phone"
+              }
+            },
+            "audio": {
+              "file": "ik-mis-je.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "welterusten",
+            "kind": "word",
+            "dutch": "Welterusten",
+            "meaning": {
+              "ta": "இனிய இரவு, நன்றாகத் தூங்குங்கள்",
+              "en": "Good night, sleep well"
+            },
+            "pronunciation": {
+              "ta": "வெல்டெருஸ்டென்",
+              "latin": "vel-tuh-RUS-tun"
+            },
+            "tip": {
+              "ta": "தூங்கப் போகும் முன் சொல்லுங்கள்.",
+              "en": "Say this just before going to sleep."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#1E2A4A\"/><path d=\"M150 24 A22 22 0 1 0 172 54.8 A17.6 17.6 0 1 1 150 24 Z\" fill=\"#FFF3C4\"/><circle cx=\"30\" cy=\"30\" r=\"2\" fill=\"#FFF3C4\"/><circle cx=\"62\" cy=\"54\" r=\"2\" fill=\"#FFF3C4\"/><circle cx=\"100\" cy=\"24\" r=\"2\" fill=\"#FFF3C4\"/><circle cx=\"180\" cy=\"96\" r=\"2\" fill=\"#FFF3C4\"/><circle cx=\"40\" cy=\"90\" r=\"2\" fill=\"#FFF3C4\"/><g transform=\"translate(100 140) scale(0.95)\"><rect x=\"-70\" y=\"-36\" width=\"12\" height=\"70\" rx=\"3\" fill=\"#8D6E63\"/><rect x=\"-60\" y=\"-4\" width=\"128\" height=\"26\" rx=\"6\" fill=\"#90CAF9\"/><rect x=\"-58\" y=\"-18\" width=\"34\" height=\"16\" rx=\"8\" fill=\"#FFFFFF\"/><rect x=\"-20\" y=\"-10\" width=\"88\" height=\"14\" rx=\"6\" fill=\"#E57373\"/><rect x=\"-60\" y=\"20\" width=\"128\" height=\"8\" fill=\"#8D6E63\"/><rect x=\"-60\" y=\"26\" width=\"8\" height=\"12\" fill=\"#8D6E63\"/><rect x=\"60\" y=\"26\" width=\"8\" height=\"12\" fill=\"#8D6E63\"/></g><text x=\"118\" y=\"92\" font-size=\"22\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C6BC0\">z</text><text x=\"132\" y=\"76\" font-size=\"28\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C6BC0\">z</text><text x=\"150\" y=\"56\" font-size=\"34\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C6BC0\">z</text></svg>",
+              "alt": {
+                "ta": "நிலா, நட்சத்திரங்களுக்குக் கீழே ஒரு கட்டில்",
+                "en": "A bed under the moon and stars"
+              }
+            },
+            "audio": {
+              "file": "welterusten.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "gefeliciteerd",
+            "kind": "sentence",
+            "dutch": "Gefeliciteerd!",
+            "meaning": {
+              "ta": "வாழ்த்துகள்! / பிறந்தநாள் வாழ்த்துகள்!",
+              "en": "Congratulations! / Happy birthday!"
+            },
+            "pronunciation": {
+              "ta": "ஃகெஃபெலிசிடேர்ட்!",
+              "latin": "khuh-fay-lee-see-TAYRT"
+            },
+            "tip": {
+              "ta": "டச்சுப் பிறந்தநாளில் குடும்பத்தினர் அனைவருக்கும் வாழ்த்துச் சொல்வார்கள்.",
+              "en": "At a Dutch birthday, people congratulate the whole family too."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><g transform=\"translate(100 116) scale(1.1)\"><rect x=\"-54\" y=\"-10\" width=\"108\" height=\"50\" rx=\"8\" fill=\"#F8BBD0\"/><path d=\"M-54 6 Q-40 16 -27 6 Q-14 16 0 6 Q14 16 27 6 Q40 16 54 6\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"-60\" y=\"38\" width=\"120\" height=\"8\" rx=\"4\" fill=\"#B0BEC5\"/><g fill=\"#42A5F5\"><rect x=\"-30\" y=\"-36\" width=\"6\" height=\"26\"/><rect x=\"-3\" y=\"-36\" width=\"6\" height=\"26\"/><rect x=\"24\" y=\"-36\" width=\"6\" height=\"26\"/></g><g fill=\"#FFB300\"><ellipse cx=\"-27\" cy=\"-42\" rx=\"4\" ry=\"7\"/><ellipse cx=\"0\" cy=\"-42\" rx=\"4\" ry=\"7\"/><ellipse cx=\"27\" cy=\"-42\" rx=\"4\" ry=\"7\"/></g></g><path transform=\"translate(36 40) scale(1)\" d=\"M0 8 C0 8 -12 0 -12 -6 C-12 -11 -6 -13 -3 -9 L0 -6 L3 -9 C6 -13 12 -11 12 -6 C12 0 0 8 0 8 Z\" fill=\"#E53935\"/><path transform=\"translate(168 48) scale(0.8)\" d=\"M0 8 C0 8 -12 0 -12 -6 C-12 -11 -6 -13 -3 -9 L0 -6 L3 -9 C6 -13 12 -11 12 -6 C12 0 0 8 0 8 Z\" fill=\"#42A5F5\"/></svg>",
+              "alt": {
+                "ta": "மூன்று மெழுகுவர்த்திகளுடன் ஒரு பிறந்தநாள் கேக்",
+                "en": "A birthday cake with three candles"
+              }
+            },
+            "audio": {
+              "file": "gefeliciteerd.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "fijne-dag",
+            "kind": "sentence",
+            "dutch": "Fijne dag!",
+            "meaning": {
+              "ta": "இனிய நாளாக அமையட்டும்!",
+              "en": "Have a nice day!"
+            },
+            "pronunciation": {
+              "ta": "ஃபேய்னெ டாஃக்!",
+              "latin": "FAY-nuh DAHKH"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><path d=\"M178.0 48.0 L185.0 48.0 M169.8 67.8 L174.7 72.7 M150.0 76.0 L150.0 83.0 M130.2 67.8 L125.3 72.7 M122.0 48.0 L115.0 48.0 M130.2 28.2 L125.3 23.3 M150.0 20.0 L150.0 13.0 M169.8 28.2 L174.7 23.3 \" stroke=\"#FF9800\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"48\" r=\"22\" fill=\"#FFC107\"/><g transform=\"translate(84 84) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L28 -2\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"-2\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><path d=\"M-9 2 Q-6 -2 -3 2 M3 2 Q6 -2 9 2\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-7 6 Q0 15 7 6 Z\" fill=\"#FFFFFF\" stroke=\"#14262A\" stroke-width=\"1.6\"/></g></svg>",
+              "alt": {
+                "ta": "பிரகாசமான சூரியனுக்குக் கீழே சேலை அணிந்த பெண் கை அசைக்கிறார்",
+                "en": "A woman in a saree waves under a bright sun"
+              }
+            },
+            "audio": {
+              "file": "fijne-dag.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "tot-straks",
+            "kind": "sentence",
+            "dutch": "Tot straks!",
+            "meaning": {
+              "ta": "கொஞ்ச நேரத்தில் பார்க்கலாம்!",
+              "en": "See you soon!"
+            },
+            "pronunciation": {
+              "ta": "டொட் ஸ்ட்ராக்ஸ்!",
+              "latin": "tot STRAHKS"
+            },
+            "tip": {
+              "ta": "இன்றே மீண்டும் சந்திக்கும்போது இதைச் சொல்லுங்கள்.",
+              "en": "Use it when you will see someone again later today."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(70 84) scale(1.05)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#F5F5F5\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#ECEFF1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L28 -2\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"-2\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><circle cx=\"148\" cy=\"64\" r=\"32\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"6\"/><path d=\"M148.0 37.8 L148.0 34.6 M161.1 41.3 L162.7 38.5 M170.7 50.9 L173.5 49.3 M174.2 64.0 L177.4 64.0 M170.7 77.1 L173.5 78.7 M161.1 86.7 L162.7 89.5 M148.0 90.2 L148.0 93.4 M134.9 86.7 L133.3 89.5 M125.3 77.1 L122.5 78.7 M121.8 64.0 L118.6 64.0 M125.3 50.9 L122.5 49.3 M134.9 41.3 L133.3 38.5 \" stroke=\"#14262A\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"148.0\" y=\"46.1\" font-size=\"7.68\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">12</text><text x=\"169.1\" y=\"67.2\" font-size=\"7.68\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">3</text><text x=\"148.0\" y=\"88.3\" font-size=\"7.68\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">6</text><text x=\"126.9\" y=\"67.2\" font-size=\"7.68\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">9</text><path d=\"M148 64 L163.4 64.0\" stroke=\"#14262A\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M148 64 L148.0 41.0\" stroke=\"#F26A1B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><circle cx=\"148\" cy=\"64\" r=\"5\" fill=\"#14262A\"/></svg>",
+              "alt": {
+                "ta": "ஒருவர் கை அசைத்து விடைபெறுகிறார், அருகில் ஒரு சிறிய கடிகாரம்",
+                "en": "A man waves goodbye, next to a small clock"
+              }
+            },
+            "audio": {
+              "file": "tot-straks.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "tot-morgen",
+            "kind": "sentence",
+            "dutch": "Tot morgen!",
+            "meaning": {
+              "ta": "நாளை பார்க்கலாம்!",
+              "en": "See you tomorrow!"
+            },
+            "pronunciation": {
+              "ta": "டொட் மோர்ஃகென்!",
+              "latin": "tot MOR-khun"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(64 84) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L28 -2\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"-2\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><rect x=\"112\" y=\"36\" width=\"70\" height=\"76\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M112 48 A12 12 0 0 1 124 36 H170 A12 12 0 0 1 182 48 V66 H112 Z\" fill=\"#F26A1B\"/><circle cx=\"133\" cy=\"42\" r=\"4\" fill=\"#616161\"/><circle cx=\"161\" cy=\"42\" r=\"4\" fill=\"#616161\"/><text x=\"147\" y=\"99.8\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">+1</text></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் கை அசைக்கிறார், அருகில் அடுத்த நாளுக்கான நாட்காட்டி",
+                "en": "A woman waves, next to a calendar page for the next day"
+              }
+            },
+            "audio": {
+              "file": "tot-morgen.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "een-dikke-knuffel",
+            "kind": "sentence",
+            "dutch": "Een dikke knuffel!",
+            "meaning": {
+              "ta": "ஒரு பெரிய அணைப்பு!",
+              "en": "A big hug!"
+            },
+            "pronunciation": {
+              "ta": "என் டிக்கெ க்னுஃபெல்!",
+              "latin": "un DIK-kuh KNUF-ful"
+            },
+            "tip": {
+              "ta": "\"knuffel\" இல் \"k\" ஒலியையும் சொல்லுங்கள்: க்-னுஃபெல்.",
+              "en": "Say the \"k\" in \"knuffel\": k-nuffel."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F8C8D8\"/><g transform=\"translate(86 80) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#7E57C2\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#FFB300\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#5E35B1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L26 26\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L30 30\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"30\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#9E9E9E\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#9E9E9E\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><path d=\"M-9 2 Q-6 -2 -3 2 M3 2 Q6 -2 9 2\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-7 6 Q0 15 7 6 Z\" fill=\"#FFFFFF\" stroke=\"#14262A\" stroke-width=\"1.6\"/></g><g transform=\"translate(124 116) scale(0.7)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#43A047\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#1E88E5\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><path d=\"M-9 2 Q-6 -2 -3 2 M3 2 Q6 -2 9 2\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-7 6 Q0 15 7 6 Z\" fill=\"#FFFFFF\" stroke=\"#14262A\" stroke-width=\"1.6\"/></g><path transform=\"translate(150 36) scale(1.4)\" d=\"M0 8 C0 8 -12 0 -12 -6 C-12 -11 -6 -13 -3 -9 L0 -6 L3 -9 C6 -13 12 -11 12 -6 C12 0 0 8 0 8 Z\" fill=\"#E53935\"/></svg>",
+              "alt": {
+                "ta": "ஒரு பாட்டி தன் பேரனைக் கட்டி அணைக்கிறார்",
+                "en": "A grandmother gives her grandson a big hug"
+              }
+            },
+            "audio": {
+              "file": "een-dikke-knuffel.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-05-numbers-0-10",
+        "order": 5,
+        "title": {
+          "ta": "எண்கள் 0 முதல் 10 வரை",
+          "en": "Numbers 0 to 10"
+        },
+        "intro": {
+          "ta": "பூஜ்ஜியத்திலிருந்து பத்து வரை எண்ணுவோம்.",
+          "en": "Count from zero to ten."
+        },
+        "items": [
+          {
+            "id": "nul-zero",
+            "kind": "word",
+            "dutch": "nul",
+            "meaning": {
+              "ta": "பூஜ்ஜியம்",
+              "en": "zero"
+            },
+            "pronunciation": {
+              "ta": "நுல்",
+              "latin": "nul"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">0</text><circle cx=\"100\" cy=\"140\" r=\"16\" fill=\"none\" stroke=\"#F26A1B\" stroke-width=\"5\" stroke-dasharray=\"6 5\"/></svg>",
+              "alt": {
+                "ta": "எண் 0, கீழே ஒரு வெற்று வட்டம்",
+                "en": "The number 0 above an empty circle"
+              }
+            },
+            "audio": {
+              "file": "nul-zero.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "een",
+            "kind": "word",
+            "dutch": "één",
+            "meaning": {
+              "ta": "ஒன்று",
+              "en": "one"
+            },
+            "pronunciation": {
+              "ta": "ஏன்",
+              "latin": "ayn"
+            },
+            "tip": {
+              "ta": "உச்சரிப்புக் குறிகள் இல்லாத \"een\" என்றால் \"ஒரு\".",
+              "en": "Without the accents, \"een\" means \"a\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">1</text><circle cx=\"100\" cy=\"140\" r=\"8\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 1, ஒரு புள்ளிகளுடன்",
+                "en": "The number 1 with 1 dots"
+              }
+            },
+            "audio": {
+              "file": "een.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "twee",
+            "kind": "word",
+            "dutch": "twee",
+            "meaning": {
+              "ta": "இரண்டு",
+              "en": "two"
+            },
+            "pronunciation": {
+              "ta": "ட்வே",
+              "latin": "tvay"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">2</text><circle cx=\"89\" cy=\"140\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"111\" cy=\"140\" r=\"8\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 2, இரண்டு புள்ளிகளுடன்",
+                "en": "The number 2 with 2 dots"
+              }
+            },
+            "audio": {
+              "file": "twee.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "drie",
+            "kind": "word",
+            "dutch": "drie",
+            "meaning": {
+              "ta": "மூன்று",
+              "en": "three"
+            },
+            "pronunciation": {
+              "ta": "ட்ரீ",
+              "latin": "dree"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">3</text><circle cx=\"78\" cy=\"140\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"100\" cy=\"140\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"122\" cy=\"140\" r=\"8\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 3, மூன்று புள்ளிகளுடன்",
+                "en": "The number 3 with 3 dots"
+              }
+            },
+            "audio": {
+              "file": "drie.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "vier",
+            "kind": "word",
+            "dutch": "vier",
+            "meaning": {
+              "ta": "நான்கு",
+              "en": "four"
+            },
+            "pronunciation": {
+              "ta": "ஃபீர்",
+              "latin": "veer"
+            },
+            "tip": {
+              "ta": "டச்சு \"v\" ஏறக்குறைய \"ஃப\" போல ஒலிக்கும்.",
+              "en": "Dutch \"v\" sounds close to \"f\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">4</text><circle cx=\"67\" cy=\"140\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"89\" cy=\"140\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"111\" cy=\"140\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"133\" cy=\"140\" r=\"8\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 4, நான்கு புள்ளிகளுடன்",
+                "en": "The number 4 with 4 dots"
+              }
+            },
+            "audio": {
+              "file": "vier.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "vijf",
+            "kind": "word",
+            "dutch": "vijf",
+            "meaning": {
+              "ta": "ஐந்து",
+              "en": "five"
+            },
+            "pronunciation": {
+              "ta": "ஃபேய்ஃப்",
+              "latin": "vayf"
+            },
+            "tip": {
+              "ta": "\"ij\" என்பது \"ஏய்\" போல ஒலிக்கும்.",
+              "en": "\"ij\" sounds like \"ay\" in \"day\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">5</text><circle cx=\"56\" cy=\"140\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"78\" cy=\"140\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"100\" cy=\"140\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"122\" cy=\"140\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"144\" cy=\"140\" r=\"8\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 5, ஐந்து புள்ளிகளுடன்",
+                "en": "The number 5 with 5 dots"
+              }
+            },
+            "audio": {
+              "file": "vijf.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "zes",
+            "kind": "word",
+            "dutch": "zes",
+            "meaning": {
+              "ta": "ஆறு",
+              "en": "six"
+            },
+            "pronunciation": {
+              "ta": "ஸெஸ்",
+              "latin": "zes"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">6</text><circle cx=\"56\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"78\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"100\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"122\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"144\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"100\" cy=\"151\" r=\"8\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 6, ஆறு புள்ளிகளுடன்",
+                "en": "The number 6 with 6 dots"
+              }
+            },
+            "audio": {
+              "file": "zes.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "zeven",
+            "kind": "word",
+            "dutch": "zeven",
+            "meaning": {
+              "ta": "ஏழு",
+              "en": "seven"
+            },
+            "pronunciation": {
+              "ta": "ஸேஃபென்",
+              "latin": "ZAY-vun"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">7</text><circle cx=\"56\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"78\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"100\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"122\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"144\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"89\" cy=\"151\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"111\" cy=\"151\" r=\"8\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 7, ஏழு புள்ளிகளுடன்",
+                "en": "The number 7 with 7 dots"
+              }
+            },
+            "audio": {
+              "file": "zeven.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "acht",
+            "kind": "word",
+            "dutch": "acht",
+            "meaning": {
+              "ta": "எட்டு",
+              "en": "eight"
+            },
+            "pronunciation": {
+              "ta": "அஃக்ட்",
+              "latin": "ahkht"
+            },
+            "tip": {
+              "ta": "\"ch\" என்பதும் \"g\" போலத் தொண்டையிலிருந்து வரும் \"ஃக\" ஒலி.",
+              "en": "\"ch\" is the same soft throat sound as \"g\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">8</text><circle cx=\"56\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"78\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"100\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"122\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"144\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"78\" cy=\"151\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"100\" cy=\"151\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"122\" cy=\"151\" r=\"8\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 8, எட்டு புள்ளிகளுடன்",
+                "en": "The number 8 with 8 dots"
+              }
+            },
+            "audio": {
+              "file": "acht.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "negen",
+            "kind": "word",
+            "dutch": "negen",
+            "meaning": {
+              "ta": "ஒன்பது",
+              "en": "nine"
+            },
+            "pronunciation": {
+              "ta": "நேஃகென்",
+              "latin": "NAY-khun"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">9</text><circle cx=\"56\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"78\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"100\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"122\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"144\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"67\" cy=\"151\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"89\" cy=\"151\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"111\" cy=\"151\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"133\" cy=\"151\" r=\"8\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 9, ஒன்பது புள்ளிகளுடன்",
+                "en": "The number 9 with 9 dots"
+              }
+            },
+            "audio": {
+              "file": "negen.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "tien",
+            "kind": "word",
+            "dutch": "tien",
+            "meaning": {
+              "ta": "பத்து",
+              "en": "ten"
+            },
+            "pronunciation": {
+              "ta": "டீன்",
+              "latin": "teen"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">10</text><circle cx=\"56\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"78\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"100\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"122\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"144\" cy=\"129\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"56\" cy=\"151\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"78\" cy=\"151\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"100\" cy=\"151\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"122\" cy=\"151\" r=\"8\" fill=\"#F26A1B\"/><circle cx=\"144\" cy=\"151\" r=\"8\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 10, பத்து புள்ளிகளுடன்",
+                "en": "The number 10 with 10 dots"
+              }
+            },
+            "audio": {
+              "file": "tien.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-06-numbers-11-20",
+        "order": 6,
+        "title": {
+          "ta": "எண்கள் 11 முதல் 20 வரை",
+          "en": "Numbers 11 to 20"
+        },
+        "intro": {
+          "ta": "பதினொன்றிலிருந்து இருபது வரை எண்ணுவோம்.",
+          "en": "Count from eleven to twenty."
+        },
+        "items": [
+          {
+            "id": "elf",
+            "kind": "word",
+            "dutch": "elf",
+            "meaning": {
+              "ta": "பதினொன்று",
+              "en": "eleven"
+            },
+            "pronunciation": {
+              "ta": "எல்ஃப்",
+              "latin": "elf"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">11</text><circle cx=\"32.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"47.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"62.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"77.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"92.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"107.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"122.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"137.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"152.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"167.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"100\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 11, பதினொரு புள்ளிகளுடன்",
+                "en": "The number 11 with 11 dots"
+              }
+            },
+            "audio": {
+              "file": "elf.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "twaalf",
+            "kind": "word",
+            "dutch": "twaalf",
+            "meaning": {
+              "ta": "பன்னிரண்டு",
+              "en": "twelve"
+            },
+            "pronunciation": {
+              "ta": "ட்வால்ஃப்",
+              "latin": "tvahlf"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">12</text><circle cx=\"32.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"47.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"62.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"77.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"92.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"107.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"122.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"137.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"152.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"167.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"92.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"107.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 12, பன்னிரண்டு புள்ளிகளுடன்",
+                "en": "The number 12 with 12 dots"
+              }
+            },
+            "audio": {
+              "file": "twaalf.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "dertien",
+            "kind": "word",
+            "dutch": "dertien",
+            "meaning": {
+              "ta": "பதின்மூன்று",
+              "en": "thirteen"
+            },
+            "pronunciation": {
+              "ta": "டெர்டீன்",
+              "latin": "DER-teen"
+            },
+            "tip": {
+              "ta": "கடைசியில் வரும் \"-tien\" என்பது \"பத்து\" சேர்வதைக் குறிக்கும்.",
+              "en": "\"-tien\" at the end is like \"-teen\" in English."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">13</text><circle cx=\"32.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"47.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"62.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"77.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"92.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"107.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"122.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"137.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"152.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"167.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"85\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"100\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"115\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 13, பதின்மூன்று புள்ளிகளுடன்",
+                "en": "The number 13 with 13 dots"
+              }
+            },
+            "audio": {
+              "file": "dertien.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "veertien",
+            "kind": "word",
+            "dutch": "veertien",
+            "meaning": {
+              "ta": "பதினான்கு",
+              "en": "fourteen"
+            },
+            "pronunciation": {
+              "ta": "ஃபேர்டீன்",
+              "latin": "VAYR-teen"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">14</text><circle cx=\"32.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"47.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"62.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"77.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"92.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"107.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"122.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"137.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"152.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"167.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"77.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"92.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"107.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"122.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 14, பதினான்கு புள்ளிகளுடன்",
+                "en": "The number 14 with 14 dots"
+              }
+            },
+            "audio": {
+              "file": "veertien.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "vijftien",
+            "kind": "word",
+            "dutch": "vijftien",
+            "meaning": {
+              "ta": "பதினைந்து",
+              "en": "fifteen"
+            },
+            "pronunciation": {
+              "ta": "ஃபேய்ஃப்டீன்",
+              "latin": "VAYF-teen"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">15</text><circle cx=\"32.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"47.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"62.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"77.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"92.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"107.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"122.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"137.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"152.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"167.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"70\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"85\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"100\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"115\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"130\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 15, பதினைந்து புள்ளிகளுடன்",
+                "en": "The number 15 with 15 dots"
+              }
+            },
+            "audio": {
+              "file": "vijftien.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "zestien",
+            "kind": "word",
+            "dutch": "zestien",
+            "meaning": {
+              "ta": "பதினாறு",
+              "en": "sixteen"
+            },
+            "pronunciation": {
+              "ta": "ஸெஸ்டீன்",
+              "latin": "ZES-teen"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">16</text><circle cx=\"32.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"47.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"62.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"77.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"92.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"107.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"122.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"137.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"152.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"167.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"62.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"77.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"92.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"107.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"122.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"137.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 16, பதினாறு புள்ளிகளுடன்",
+                "en": "The number 16 with 16 dots"
+              }
+            },
+            "audio": {
+              "file": "zestien.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "zeventien",
+            "kind": "word",
+            "dutch": "zeventien",
+            "meaning": {
+              "ta": "பதினேழு",
+              "en": "seventeen"
+            },
+            "pronunciation": {
+              "ta": "ஸேஃபென்டீன்",
+              "latin": "ZAY-vun-teen"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">17</text><circle cx=\"32.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"47.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"62.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"77.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"92.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"107.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"122.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"137.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"152.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"167.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"55\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"70\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"85\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"100\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"115\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"130\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"145\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 17, பதினேழு புள்ளிகளுடன்",
+                "en": "The number 17 with 17 dots"
+              }
+            },
+            "audio": {
+              "file": "zeventien.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "achttien",
+            "kind": "word",
+            "dutch": "achttien",
+            "meaning": {
+              "ta": "பதினெட்டு",
+              "en": "eighteen"
+            },
+            "pronunciation": {
+              "ta": "அஃக்டீன்",
+              "latin": "AHKH-teen"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">18</text><circle cx=\"32.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"47.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"62.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"77.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"92.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"107.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"122.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"137.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"152.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"167.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"47.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"62.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"77.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"92.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"107.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"122.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"137.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"152.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 18, பதினெட்டு புள்ளிகளுடன்",
+                "en": "The number 18 with 18 dots"
+              }
+            },
+            "audio": {
+              "file": "achttien.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "negentien",
+            "kind": "word",
+            "dutch": "negentien",
+            "meaning": {
+              "ta": "பத்தொன்பது",
+              "en": "nineteen"
+            },
+            "pronunciation": {
+              "ta": "நேஃகென்டீன்",
+              "latin": "NAY-khun-teen"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">19</text><circle cx=\"32.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"47.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"62.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"77.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"92.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"107.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"122.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"137.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"152.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"167.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"40\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"55\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"70\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"85\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"100\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"115\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"130\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"145\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"160\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 19, பத்தொன்பது புள்ளிகளுடன்",
+                "en": "The number 19 with 19 dots"
+              }
+            },
+            "audio": {
+              "file": "negentien.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "twintig",
+            "kind": "word",
+            "dutch": "twintig",
+            "meaning": {
+              "ta": "இருபது",
+              "en": "twenty"
+            },
+            "pronunciation": {
+              "ta": "ட்வின்டிஃக்",
+              "latin": "TVIN-tukh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">20</text><circle cx=\"32.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"47.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"62.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"77.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"92.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"107.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"122.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"137.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"152.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"167.5\" cy=\"138.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"32.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"47.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"62.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"77.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"92.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"107.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"122.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"137.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"152.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/><circle cx=\"167.5\" cy=\"153.5\" r=\"6\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 20, இருபது புள்ளிகளுடன்",
+                "en": "The number 20 with 20 dots"
+              }
+            },
+            "audio": {
+              "file": "twintig.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-07-numbers-to-100",
+        "order": 7,
+        "title": {
+          "ta": "100 வரை எண்கள்",
+          "en": "Numbers to 100"
+        },
+        "intro": {
+          "ta": "முப்பது முதல் நூறு வரை பத்துகள்.",
+          "en": "Tens from thirty to one hundred."
+        },
+        "items": [
+          {
+            "id": "eenentwintig",
+            "kind": "word",
+            "dutch": "eenentwintig",
+            "meaning": {
+              "ta": "இருபத்தொன்று",
+              "en": "twenty-one"
+            },
+            "pronunciation": {
+              "ta": "ஏனென்ட்வின்டிஃக்",
+              "latin": "AYN-un-TVIN-tukh"
+            },
+            "tip": {
+              "ta": "டச்சில் ஒன்றை முதலில் சொல்வார்கள்: \"ஒன்றும்-இருபதும்\".",
+              "en": "Dutch says the ones first: \"one-and-twenty\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">21</text><rect x=\"75\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"91\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><circle cx=\"113\" cy=\"162\" r=\"6\" fill=\"#2E9E4F\"/></svg>",
+              "alt": {
+                "ta": "எண் 21, பத்துப் பத்தாகக் கோடுகளுடன்",
+                "en": "The number 21, shown with bars of ten"
+              }
+            },
+            "audio": {
+              "file": "eenentwintig.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "dertig",
+            "kind": "word",
+            "dutch": "dertig",
+            "meaning": {
+              "ta": "முப்பது",
+              "en": "thirty"
+            },
+            "pronunciation": {
+              "ta": "டெர்டிஃக்",
+              "latin": "DER-tukh"
+            },
+            "tip": {
+              "ta": "கடைசியில் வரும் \"-tig\" என்றால் பத்துகள்.",
+              "en": "\"-tig\" at the end means tens."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">30</text><rect x=\"76\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"92\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"108\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 30, பத்துப் பத்தாகக் கோடுகளுடன்",
+                "en": "The number 30, shown with bars of ten"
+              }
+            },
+            "audio": {
+              "file": "dertig.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "veertig",
+            "kind": "word",
+            "dutch": "veertig",
+            "meaning": {
+              "ta": "நாற்பது",
+              "en": "forty"
+            },
+            "pronunciation": {
+              "ta": "ஃபேர்டிஃக்",
+              "latin": "VAYR-tukh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">40</text><rect x=\"68\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"84\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"100\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"116\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 40, பத்துப் பத்தாகக் கோடுகளுடன்",
+                "en": "The number 40, shown with bars of ten"
+              }
+            },
+            "audio": {
+              "file": "veertig.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "vijftig",
+            "kind": "word",
+            "dutch": "vijftig",
+            "meaning": {
+              "ta": "ஐம்பது",
+              "en": "fifty"
+            },
+            "pronunciation": {
+              "ta": "ஃபேய்ஃப்டிஃக்",
+              "latin": "VAYF-tukh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">50</text><rect x=\"60\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"76\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"92\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"108\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"124\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 50, பத்துப் பத்தாகக் கோடுகளுடன்",
+                "en": "The number 50, shown with bars of ten"
+              }
+            },
+            "audio": {
+              "file": "vijftig.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "zestig",
+            "kind": "word",
+            "dutch": "zestig",
+            "meaning": {
+              "ta": "அறுபது",
+              "en": "sixty"
+            },
+            "pronunciation": {
+              "ta": "ஸெஸ்டிஃக்",
+              "latin": "ZES-tukh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">60</text><rect x=\"52\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"68\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"84\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"100\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"116\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"132\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 60, பத்துப் பத்தாகக் கோடுகளுடன்",
+                "en": "The number 60, shown with bars of ten"
+              }
+            },
+            "audio": {
+              "file": "zestig.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "zeventig",
+            "kind": "word",
+            "dutch": "zeventig",
+            "meaning": {
+              "ta": "எழுபது",
+              "en": "seventy"
+            },
+            "pronunciation": {
+              "ta": "ஸேஃபென்டிஃக்",
+              "latin": "ZAY-vun-tukh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">70</text><rect x=\"44\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"60\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"76\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"92\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"108\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"124\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"140\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 70, பத்துப் பத்தாகக் கோடுகளுடன்",
+                "en": "The number 70, shown with bars of ten"
+              }
+            },
+            "audio": {
+              "file": "zeventig.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "tachtig",
+            "kind": "word",
+            "dutch": "tachtig",
+            "meaning": {
+              "ta": "எண்பது",
+              "en": "eighty"
+            },
+            "pronunciation": {
+              "ta": "டஃக்டிஃக்",
+              "latin": "TAHKH-tukh"
+            },
+            "tip": {
+              "ta": "இது \"t\" யில் தொடங்கும்: tachtig.",
+              "en": "It starts with \"t\": tachtig, not \"achtig\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">80</text><rect x=\"36\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"52\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"68\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"84\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"100\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"116\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"132\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"148\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 80, பத்துப் பத்தாகக் கோடுகளுடன்",
+                "en": "The number 80, shown with bars of ten"
+              }
+            },
+            "audio": {
+              "file": "tachtig.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "negentig",
+            "kind": "word",
+            "dutch": "negentig",
+            "meaning": {
+              "ta": "தொண்ணூறு",
+              "en": "ninety"
+            },
+            "pronunciation": {
+              "ta": "நேஃகென்டிஃக்",
+              "latin": "NAY-khun-tukh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">90</text><rect x=\"28\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"44\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"60\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"76\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"92\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"108\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"124\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"140\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"156\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 90, பத்துப் பத்தாகக் கோடுகளுடன்",
+                "en": "The number 90, shown with bars of ten"
+              }
+            },
+            "audio": {
+              "file": "negentig.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "honderd",
+            "kind": "word",
+            "dutch": "honderd",
+            "meaning": {
+              "ta": "நூறு",
+              "en": "one hundred"
+            },
+            "pronunciation": {
+              "ta": "ஹொன்டெர்ட்",
+              "latin": "HON-dert"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><text x=\"100\" y=\"86\" font-size=\"64\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">100</text><rect x=\"20\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"36\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"52\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"68\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"84\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"100\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"116\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"132\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"148\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/><rect x=\"164\" y=\"114\" width=\"11\" height=\"54\" rx=\"4\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "எண் 100, கீழே பத்து ஆரஞ்சுக் கோடுகள்",
+                "en": "The number 100 above ten orange bars"
+              }
+            },
+            "audio": {
+              "file": "honderd.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-08-family",
+        "order": 8,
+        "title": {
+          "ta": "குடும்பம்",
+          "en": "Family"
+        },
+        "intro": {
+          "ta": "அம்மா, அப்பா, பிள்ளைகள், தாத்தா பாட்டி.",
+          "en": "Mother, father, children and grandparents."
+        },
+        "items": [
+          {
+            "id": "moeder",
+            "kind": "word",
+            "dutch": "de moeder",
+            "meaning": {
+              "ta": "அம்மா",
+              "en": "the mother"
+            },
+            "pronunciation": {
+              "ta": "டெ மூடெர்",
+              "latin": "duh MOO-der"
+            },
+            "tip": {
+              "ta": "\"de\" என்றால் \"அந்த\". பெரும்பாலான சொற்களுக்கு \"de\" வரும்.",
+              "en": "\"de\" means \"the\". Most words use \"de\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><circle cx=\"80\" cy=\"104\" r=\"50\" fill=\"#FFD54F\" opacity=\"0.55\"/><g transform=\"translate(146 112) scale(0.7)\"><path d=\"M-10 16 L-20 68 L20 68 L10 16 Z\" fill=\"#FFB300\"/><rect x=\"-9\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"3\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><path d=\"M-16 -2 Q-21 18 -12 26 L-11 2 Z M16 -2 Q21 18 12 26 L11 2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(80 74) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு அம்மா, அருகில் அவருடைய சிறு மகள்",
+                "en": "A mother, with her little daughter beside her"
+              }
+            },
+            "audio": {
+              "file": "moeder.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "vader",
+            "kind": "word",
+            "dutch": "de vader",
+            "meaning": {
+              "ta": "அப்பா",
+              "en": "the father"
+            },
+            "pronunciation": {
+              "ta": "டெ ஃபாடெர்",
+              "latin": "duh VAH-der"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><circle cx=\"80\" cy=\"104\" r=\"50\" fill=\"#FFD54F\" opacity=\"0.55\"/><g transform=\"translate(146 112) scale(0.7)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#43A047\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#1E88E5\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(80 74) scale(1.05)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#F5F5F5\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#ECEFF1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு அப்பா, அருகில் அவருடைய சிறு மகன்",
+                "en": "A father, with his little son beside him"
+              }
+            },
+            "audio": {
+              "file": "vader.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "zoon",
+            "kind": "word",
+            "dutch": "de zoon",
+            "meaning": {
+              "ta": "மகன்",
+              "en": "the son"
+            },
+            "pronunciation": {
+              "ta": "டெ ஸோன்",
+              "latin": "duh ZOHN"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><circle cx=\"132\" cy=\"134\" r=\"50\" fill=\"#FFD54F\" opacity=\"0.55\"/><g transform=\"translate(64 74) scale(1)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#F5F5F5\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#ECEFF1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(132 104) scale(0.85)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#43A047\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#1E88E5\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு சிறுவன், பின்னால் அவனுடைய அப்பா",
+                "en": "A little boy, with his father behind him"
+              }
+            },
+            "audio": {
+              "file": "zoon.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "dochter",
+            "kind": "word",
+            "dutch": "de dochter",
+            "meaning": {
+              "ta": "மகள்",
+              "en": "the daughter"
+            },
+            "pronunciation": {
+              "ta": "டெ டொஃக்டெர்",
+              "latin": "duh DOKH-ter"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><circle cx=\"132\" cy=\"134\" r=\"50\" fill=\"#FFD54F\" opacity=\"0.55\"/><g transform=\"translate(64 74) scale(1)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(132 104) scale(0.85)\"><path d=\"M-10 16 L-20 68 L20 68 L10 16 Z\" fill=\"#FFB300\"/><rect x=\"-9\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"3\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><path d=\"M-16 -2 Q-21 18 -12 26 L-11 2 Z M16 -2 Q21 18 12 26 L11 2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு சிறுமி, பின்னால் அவளுடைய அம்மா",
+                "en": "A little girl, with her mother behind her"
+              }
+            },
+            "audio": {
+              "file": "dochter.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "broer",
+            "kind": "word",
+            "dutch": "de broer",
+            "meaning": {
+              "ta": "சகோதரன் (அண்ணன் / தம்பி)",
+              "en": "the brother"
+            },
+            "pronunciation": {
+              "ta": "டெ ப்ரூர்",
+              "latin": "duh BROOR"
+            },
+            "tip": {
+              "ta": "அண்ணன், தம்பி இருவருக்கும் டச்சில் ஒரே சொல்.",
+              "en": "Dutch uses one word for older and younger brother."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><circle cx=\"70\" cy=\"120\" r=\"50\" fill=\"#FFD54F\" opacity=\"0.55\"/><g transform=\"translate(140 104) scale(0.8)\"><path d=\"M-10 16 L-20 68 L20 68 L10 16 Z\" fill=\"#FFB300\"/><rect x=\"-9\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"3\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><path d=\"M-16 -2 Q-21 18 -12 26 L-11 2 Z M16 -2 Q21 18 12 26 L11 2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(70 90) scale(0.95)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#43A047\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#1E88E5\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு சிறுவன் தன் சகோதரியின் அருகில் நிற்கிறான்",
+                "en": "A boy stands next to his sister"
+              }
+            },
+            "audio": {
+              "file": "broer.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "zus",
+            "kind": "word",
+            "dutch": "de zus",
+            "meaning": {
+              "ta": "சகோதரி (அக்கா / தங்கை)",
+              "en": "the sister"
+            },
+            "pronunciation": {
+              "ta": "டெ ஸுஸ்",
+              "latin": "duh ZUS"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><circle cx=\"130\" cy=\"120\" r=\"50\" fill=\"#FFD54F\" opacity=\"0.55\"/><g transform=\"translate(60 104) scale(0.8)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#43A047\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#1E88E5\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(130 90) scale(0.95)\"><path d=\"M-10 16 L-20 68 L20 68 L10 16 Z\" fill=\"#FFB300\"/><rect x=\"-9\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"3\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><path d=\"M-16 -2 Q-21 18 -12 26 L-11 2 Z M16 -2 Q21 18 12 26 L11 2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு சிறுமி தன் சகோதரனின் அருகில் நிற்கிறாள்",
+                "en": "A girl stands next to her brother"
+              }
+            },
+            "audio": {
+              "file": "zus.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "opa",
+            "kind": "word",
+            "dutch": "de opa",
+            "meaning": {
+              "ta": "தாத்தா",
+              "en": "the grandfather"
+            },
+            "pronunciation": {
+              "ta": "டெ ஓபா",
+              "latin": "duh OH-pah"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><circle cx=\"80\" cy=\"104\" r=\"50\" fill=\"#FFD54F\" opacity=\"0.55\"/><g transform=\"translate(146 112) scale(0.7)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#43A047\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#1E88E5\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(80 74) scale(1.05)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#FFFFFF\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#E0E0E0\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 0 Q-16 -6 -12 -8 M16 0 Q16 -6 12 -8\" stroke=\"#9E9E9E\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"-6\" cy=\"1\" r=\"4.5\" fill=\"none\" stroke=\"#14262A\" stroke-width=\"1.4\"/><circle cx=\"6\" cy=\"1\" r=\"4.5\" fill=\"none\" stroke=\"#14262A\" stroke-width=\"1.4\"/><path d=\"M-1.5 1 H1.5\" stroke=\"#14262A\" stroke-width=\"1.4\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "கண்ணாடி அணிந்த தாத்தா, அருகில் பேரன்",
+                "en": "A grandfather with glasses, his grandson beside him"
+              }
+            },
+            "audio": {
+              "file": "opa.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "oma",
+            "kind": "word",
+            "dutch": "de oma",
+            "meaning": {
+              "ta": "பாட்டி",
+              "en": "the grandmother"
+            },
+            "pronunciation": {
+              "ta": "டெ ஓமா",
+              "latin": "duh OH-mah"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#EDE7F6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><circle cx=\"80\" cy=\"104\" r=\"50\" fill=\"#FFD54F\" opacity=\"0.55\"/><g transform=\"translate(146 112) scale(0.7)\"><path d=\"M-10 16 L-20 68 L20 68 L10 16 Z\" fill=\"#FFB300\"/><rect x=\"-9\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"3\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><path d=\"M-16 -2 Q-21 18 -12 26 L-11 2 Z M16 -2 Q21 18 12 26 L11 2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(80 74) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#7E57C2\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#FFB300\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#5E35B1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#9E9E9E\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#9E9E9E\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "நரைத்த முடியுடன் பாட்டி, அருகில் பேத்தி",
+                "en": "A grandmother with grey hair, her granddaughter beside her"
+              }
+            },
+            "audio": {
+              "file": "oma.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "man",
+            "kind": "word",
+            "dutch": "de man",
+            "meaning": {
+              "ta": "ஆண் / கணவர்",
+              "en": "the man / the husband"
+            },
+            "pronunciation": {
+              "ta": "டெ மன்",
+              "latin": "duh MAHN"
+            },
+            "tip": {
+              "ta": "\"de man\" என்றால் ஆண், கணவர் இரண்டும்.",
+              "en": "\"de man\" means both \"the man\" and \"the husband\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><circle cx=\"68\" cy=\"104\" r=\"50\" fill=\"#FFD54F\" opacity=\"0.55\"/><g transform=\"translate(140 74) scale(0.95)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><path transform=\"translate(104 34) scale(1.1)\" d=\"M0 8 C0 8 -12 0 -12 -6 C-12 -11 -6 -13 -3 -9 L0 -6 L3 -9 C6 -13 12 -11 12 -6 C12 0 0 8 0 8 Z\" fill=\"#E53935\"/><g transform=\"translate(68 74) scale(1)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#F5F5F5\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#ECEFF1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு கணவர் தன் மனைவியின் அருகில், நடுவில் இதயம்",
+                "en": "A husband stands next to his wife, a heart between them"
+              }
+            },
+            "audio": {
+              "file": "man.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "vrouw",
+            "kind": "word",
+            "dutch": "de vrouw",
+            "meaning": {
+              "ta": "பெண் / மனைவி",
+              "en": "the woman / the wife"
+            },
+            "pronunciation": {
+              "ta": "டெ ஃப்ரௌ",
+              "latin": "duh VROW"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><circle cx=\"132\" cy=\"104\" r=\"50\" fill=\"#FFD54F\" opacity=\"0.55\"/><g transform=\"translate(60 74) scale(0.95)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#F5F5F5\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#ECEFF1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><path transform=\"translate(96 34) scale(1.1)\" d=\"M0 8 C0 8 -12 0 -12 -6 C-12 -11 -6 -13 -3 -9 L0 -6 L3 -9 C6 -13 12 -11 12 -6 C12 0 0 8 0 8 Z\" fill=\"#E53935\"/><g transform=\"translate(132 74) scale(1)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு மனைவி தன் கணவரின் அருகில், நடுவில் இதயம்",
+                "en": "A wife stands next to her husband, a heart between them"
+              }
+            },
+            "audio": {
+              "file": "vrouw.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "kleinkind",
+            "kind": "word",
+            "dutch": "het kleinkind",
+            "meaning": {
+              "ta": "பேரக்குழந்தை",
+              "en": "the grandchild"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் க்லேய்ன்கின்ட்",
+              "latin": "ut KLAYN-kint"
+            },
+            "tip": {
+              "ta": "சில சொற்களுக்கு \"de\" க்குப் பதில் \"het\" வரும். ஒவ்வொரு சொல்லையும் அதன் \"de\" அல்லது \"het\" உடன் கற்றுக்கொள்ளுங்கள்.",
+              "en": "Some words use \"het\" instead of \"de\". Learn each word with its \"de\" or \"het\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><circle cx=\"100\" cy=\"142\" r=\"50\" fill=\"#FFD54F\" opacity=\"0.55\"/><g transform=\"translate(46 74) scale(0.9)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#7E57C2\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#FFB300\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#5E35B1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#9E9E9E\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#9E9E9E\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(154 74) scale(0.9)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#FFFFFF\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#E0E0E0\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 0 Q-16 -6 -12 -8 M16 0 Q16 -6 12 -8\" stroke=\"#9E9E9E\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"-6\" cy=\"1\" r=\"4.5\" fill=\"none\" stroke=\"#14262A\" stroke-width=\"1.4\"/><circle cx=\"6\" cy=\"1\" r=\"4.5\" fill=\"none\" stroke=\"#14262A\" stroke-width=\"1.4\"/><path d=\"M-1.5 1 H1.5\" stroke=\"#14262A\" stroke-width=\"1.4\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(100 112) scale(0.8)\"><path d=\"M-10 16 L-20 68 L20 68 L10 16 Z\" fill=\"#FFB300\"/><rect x=\"-9\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"3\" y=\"68\" width=\"6\" height=\"18\" fill=\"#8D5524\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><path d=\"M-16 -2 Q-21 18 -12 26 L-11 2 Z M16 -2 Q21 18 12 26 L11 2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "பாட்டிக்கும் தாத்தாவுக்கும் நடுவில் ஒரு சிறுமி",
+                "en": "A little girl stands between her grandmother and grandfather"
+              }
+            },
+            "audio": {
+              "file": "kleinkind.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-09-body",
+        "order": 9,
+        "title": {
+          "ta": "உடல் உறுப்புகள்",
+          "en": "The body"
+        },
+        "intro": {
+          "ta": "உடல் உறுப்புகளின் பெயர்கள். மருத்துவரிடம் பயன்படும்.",
+          "en": "Name the parts of your body. Useful at the doctor."
+        },
+        "items": [
+          {
+            "id": "hoofd",
+            "kind": "word",
+            "dutch": "het hoofd",
+            "meaning": {
+              "ta": "தலை",
+              "en": "the head"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ஹோஃப்ட்",
+              "latin": "ut HOHFT"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M0 176 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(100 50) scale(1.4)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-28 -4\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-28\" cy=\"-4\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L28 -4\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"-4\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><circle cx=\"100\" cy=\"48\" r=\"30\" fill=\"none\" stroke=\"#F26A1B\" stroke-width=\"6\"/></svg>",
+              "alt": {
+                "ta": "ஒரு பெண்ணின் தலையைச் சுற்றி ஆரஞ்சு வட்டம்",
+                "en": "A woman with an orange ring around her head"
+              }
+            },
+            "audio": {
+              "file": "hoofd.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "oog",
+            "kind": "word",
+            "dutch": "het oog",
+            "meaning": {
+              "ta": "கண்",
+              "en": "the eye"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ஓஃக்",
+              "latin": "ut OHKH"
+            },
+            "tip": {
+              "ta": "இரண்டு கண்கள் என்றால் \"de ogen\".",
+              "en": "Two eyes are \"de ogen\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><circle cx=\"38\" cy=\"104\" r=\"14\" fill=\"#8D5524\"/><circle cx=\"162\" cy=\"104\" r=\"14\" fill=\"#8D5524\"/><circle cx=\"100\" cy=\"104\" r=\"64\" fill=\"#8D5524\"/><path d=\"M36 92 A64 64 0 0 1 164 92 Q100 56 36 92 Z\" fill=\"#2B1B10\"/><ellipse cx=\"76\" cy=\"100\" rx=\"11\" ry=\"8\" fill=\"#FFFFFF\"/><ellipse cx=\"124\" cy=\"100\" rx=\"11\" ry=\"8\" fill=\"#FFFFFF\"/><circle cx=\"76\" cy=\"100\" r=\"5\" fill=\"#14262A\"/><circle cx=\"124\" cy=\"100\" r=\"5\" fill=\"#14262A\"/><path d=\"M100 104 Q92 124 98 128 Q104 130 108 126\" stroke=\"#5D3317\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M80 142 Q100 158 120 142\" stroke=\"#7A1F1F\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"76\" cy=\"100\" r=\"20\" fill=\"none\" stroke=\"#F26A1B\" stroke-width=\"6\"/></svg>",
+              "alt": {
+                "ta": "ஒரு முகத்தில் ஒரு கண்ணைச் சுற்றி ஆரஞ்சு வட்டம்",
+                "en": "A face with an orange ring around one eye"
+              }
+            },
+            "audio": {
+              "file": "oog.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "oor",
+            "kind": "word",
+            "dutch": "het oor",
+            "meaning": {
+              "ta": "காது",
+              "en": "the ear"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ஓர்",
+              "latin": "ut OHR"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><circle cx=\"38\" cy=\"104\" r=\"14\" fill=\"#8D5524\"/><circle cx=\"162\" cy=\"104\" r=\"14\" fill=\"#8D5524\"/><circle cx=\"100\" cy=\"104\" r=\"64\" fill=\"#8D5524\"/><path d=\"M36 92 A64 64 0 0 1 164 92 Q100 56 36 92 Z\" fill=\"#2B1B10\"/><ellipse cx=\"76\" cy=\"100\" rx=\"11\" ry=\"8\" fill=\"#FFFFFF\"/><ellipse cx=\"124\" cy=\"100\" rx=\"11\" ry=\"8\" fill=\"#FFFFFF\"/><circle cx=\"76\" cy=\"100\" r=\"5\" fill=\"#14262A\"/><circle cx=\"124\" cy=\"100\" r=\"5\" fill=\"#14262A\"/><path d=\"M100 104 Q92 124 98 128 Q104 130 108 126\" stroke=\"#5D3317\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M80 142 Q100 158 120 142\" stroke=\"#7A1F1F\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"162\" cy=\"104\" r=\"22\" fill=\"none\" stroke=\"#F26A1B\" stroke-width=\"6\"/></svg>",
+              "alt": {
+                "ta": "ஒரு முகத்தில் ஒரு காதைச் சுற்றி ஆரஞ்சு வட்டம்",
+                "en": "A face with an orange ring around one ear"
+              }
+            },
+            "audio": {
+              "file": "oor.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "neus",
+            "kind": "word",
+            "dutch": "de neus",
+            "meaning": {
+              "ta": "மூக்கு",
+              "en": "the nose"
+            },
+            "pronunciation": {
+              "ta": "டெ நேஸ்",
+              "latin": "duh NUHS"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><circle cx=\"38\" cy=\"104\" r=\"14\" fill=\"#8D5524\"/><circle cx=\"162\" cy=\"104\" r=\"14\" fill=\"#8D5524\"/><circle cx=\"100\" cy=\"104\" r=\"64\" fill=\"#8D5524\"/><path d=\"M36 92 A64 64 0 0 1 164 92 Q100 56 36 92 Z\" fill=\"#2B1B10\"/><ellipse cx=\"76\" cy=\"100\" rx=\"11\" ry=\"8\" fill=\"#FFFFFF\"/><ellipse cx=\"124\" cy=\"100\" rx=\"11\" ry=\"8\" fill=\"#FFFFFF\"/><circle cx=\"76\" cy=\"100\" r=\"5\" fill=\"#14262A\"/><circle cx=\"124\" cy=\"100\" r=\"5\" fill=\"#14262A\"/><path d=\"M100 104 Q92 124 98 128 Q104 130 108 126\" stroke=\"#5D3317\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M80 142 Q100 158 120 142\" stroke=\"#7A1F1F\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"101\" cy=\"118\" r=\"20\" fill=\"none\" stroke=\"#F26A1B\" stroke-width=\"6\"/></svg>",
+              "alt": {
+                "ta": "ஒரு முகத்தில் மூக்கைச் சுற்றி ஆரஞ்சு வட்டம்",
+                "en": "A face with an orange ring around the nose"
+              }
+            },
+            "audio": {
+              "file": "neus.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "mond",
+            "kind": "word",
+            "dutch": "de mond",
+            "meaning": {
+              "ta": "வாய்",
+              "en": "the mouth"
+            },
+            "pronunciation": {
+              "ta": "டெ மொன்ட்",
+              "latin": "duh MONT"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><circle cx=\"38\" cy=\"104\" r=\"14\" fill=\"#8D5524\"/><circle cx=\"162\" cy=\"104\" r=\"14\" fill=\"#8D5524\"/><circle cx=\"100\" cy=\"104\" r=\"64\" fill=\"#8D5524\"/><path d=\"M36 92 A64 64 0 0 1 164 92 Q100 56 36 92 Z\" fill=\"#2B1B10\"/><ellipse cx=\"76\" cy=\"100\" rx=\"11\" ry=\"8\" fill=\"#FFFFFF\"/><ellipse cx=\"124\" cy=\"100\" rx=\"11\" ry=\"8\" fill=\"#FFFFFF\"/><circle cx=\"76\" cy=\"100\" r=\"5\" fill=\"#14262A\"/><circle cx=\"124\" cy=\"100\" r=\"5\" fill=\"#14262A\"/><path d=\"M100 104 Q92 124 98 128 Q104 130 108 126\" stroke=\"#5D3317\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M80 142 Q100 158 120 142\" stroke=\"#7A1F1F\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"146\" r=\"28\" fill=\"none\" stroke=\"#F26A1B\" stroke-width=\"6\"/></svg>",
+              "alt": {
+                "ta": "ஒரு முகத்தில் வாயைச் சுற்றி ஆரஞ்சு வட்டம்",
+                "en": "A face with an orange ring around the mouth"
+              }
+            },
+            "audio": {
+              "file": "mond.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "tand",
+            "kind": "word",
+            "dutch": "de tand",
+            "meaning": {
+              "ta": "பல்",
+              "en": "the tooth"
+            },
+            "pronunciation": {
+              "ta": "டெ டன்ட்",
+              "latin": "duh TAHNT"
+            },
+            "tip": {
+              "ta": "பல் மருத்துவர் \"de tandarts\".",
+              "en": "The dentist is \"de tandarts\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><circle cx=\"38\" cy=\"104\" r=\"14\" fill=\"#8D5524\"/><circle cx=\"162\" cy=\"104\" r=\"14\" fill=\"#8D5524\"/><circle cx=\"100\" cy=\"104\" r=\"64\" fill=\"#8D5524\"/><path d=\"M36 92 A64 64 0 0 1 164 92 Q100 56 36 92 Z\" fill=\"#2B1B10\"/><ellipse cx=\"76\" cy=\"100\" rx=\"11\" ry=\"8\" fill=\"#FFFFFF\"/><ellipse cx=\"124\" cy=\"100\" rx=\"11\" ry=\"8\" fill=\"#FFFFFF\"/><circle cx=\"76\" cy=\"100\" r=\"5\" fill=\"#14262A\"/><circle cx=\"124\" cy=\"100\" r=\"5\" fill=\"#14262A\"/><path d=\"M100 104 Q92 124 98 128 Q104 130 108 126\" stroke=\"#5D3317\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M78 140 Q100 166 122 140 Z\" fill=\"#7A1F1F\"/><path d=\"M80 141 H120 V147 H80 Z\" fill=\"#FFFFFF\"/><path d=\"M90 141 V147 M100 141 V147 M110 141 V147\" stroke=\"#E0E0E0\" stroke-width=\"1.5\"/><circle cx=\"100\" cy=\"146\" r=\"28\" fill=\"none\" stroke=\"#F26A1B\" stroke-width=\"6\"/></svg>",
+              "alt": {
+                "ta": "வெள்ளைப் பற்கள் தெரியச் சிரிக்கும் முகம், பற்களைச் சுற்றி ஆரஞ்சு வட்டம்",
+                "en": "A smiling face showing white teeth, with an orange ring around them"
+              }
+            },
+            "audio": {
+              "file": "tand.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "hand",
+            "kind": "word",
+            "dutch": "de hand",
+            "meaning": {
+              "ta": "கை (உள்ளங்கை)",
+              "en": "the hand"
+            },
+            "pronunciation": {
+              "ta": "டெ ஹன்ட்",
+              "latin": "duh HAHNT"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M0 176 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(100 50) scale(1.4)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-28 -4\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-28\" cy=\"-4\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L28 -4\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"-4\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><circle cx=\"139\" cy=\"44\" r=\"18\" fill=\"none\" stroke=\"#F26A1B\" stroke-width=\"6\"/></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் கைகளை உயர்த்துகிறார், ஒரு கையைச் சுற்றி ஆரஞ்சு வட்டம்",
+                "en": "A woman raises her arms, with an orange ring around one hand"
+              }
+            },
+            "audio": {
+              "file": "hand.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "arm",
+            "kind": "word",
+            "dutch": "de arm",
+            "meaning": {
+              "ta": "புஜம் (தோள் முதல் மணிக்கட்டு வரை)",
+              "en": "the arm"
+            },
+            "pronunciation": {
+              "ta": "டெ அர்ம்",
+              "latin": "duh ARM"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M0 176 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(100 50) scale(1.4)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-28 -4\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-28\" cy=\"-4\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L28 -4\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"-4\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><ellipse cx=\"128\" cy=\"62\" rx=\"18\" ry=\"28\" transform=\"rotate(-38 128 62)\" fill=\"none\" stroke=\"#F26A1B\" stroke-width=\"6\"/></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் கைகளை உயர்த்துகிறார், ஒரு புஜத்தைச் சுற்றி ஆரஞ்சு வட்டம்",
+                "en": "A woman raises her arms, with an orange ring around one arm"
+              }
+            },
+            "audio": {
+              "file": "arm.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "buik",
+            "kind": "word",
+            "dutch": "de buik",
+            "meaning": {
+              "ta": "வயிறு",
+              "en": "the belly"
+            },
+            "pronunciation": {
+              "ta": "டெ பௌக்",
+              "latin": "duh BOWK"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M0 176 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(100 50) scale(1.4)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-28 -4\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-28\" cy=\"-4\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L28 -4\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"-4\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><circle cx=\"100\" cy=\"104\" r=\"24\" fill=\"none\" stroke=\"#F26A1B\" stroke-width=\"6\"/></svg>",
+              "alt": {
+                "ta": "ஒரு பெண்ணின் வயிற்றைச் சுற்றி ஆரஞ்சு வட்டம்",
+                "en": "A woman with an orange ring around her belly"
+              }
+            },
+            "audio": {
+              "file": "buik.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "voet",
+            "kind": "word",
+            "dutch": "de voet",
+            "meaning": {
+              "ta": "பாதம்",
+              "en": "the foot"
+            },
+            "pronunciation": {
+              "ta": "டெ ஃபூட்",
+              "latin": "duh VOOT"
+            },
+            "tip": {
+              "ta": "\"oe\" என்பது \"ஊ\" ஒலி.",
+              "en": "\"oe\" sounds like \"oo\" in \"food\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><path d=\"M0 160 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><path d=\"M74 40 H112 V120 Q150 124 156 146 Q158 162 140 162 H76 Q66 162 68 148 Z\" fill=\"#8D5524\"/><g fill=\"#8D5524\" stroke=\"#5D3317\" stroke-width=\"1.5\"><circle cx=\"158\" cy=\"150\" r=\"8\"/><circle cx=\"156\" cy=\"134\" r=\"6\"/><circle cx=\"150\" cy=\"124\" r=\"5\"/><circle cx=\"142\" cy=\"118\" r=\"4.5\"/></g><circle cx=\"116\" cy=\"140\" r=\"52\" fill=\"none\" stroke=\"#F26A1B\" stroke-width=\"6\"/></svg>",
+              "alt": {
+                "ta": "ஒரு வெறும் பாதம், அதைச் சுற்றி ஆரஞ்சு வட்டம்",
+                "en": "A bare foot with an orange ring around it"
+              }
+            },
+            "audio": {
+              "file": "voet.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-10-food",
+        "order": 10,
+        "title": {
+          "ta": "உணவு",
+          "en": "Food"
+        },
+        "intro": {
+          "ta": "அன்றாட உணவு: சோறு, ரொட்டி, முட்டை, மீன் மற்றும் பல.",
+          "en": "Everyday food: rice, bread, eggs, fish and more."
+        },
+        "items": [
+          {
+            "id": "rijst",
+            "kind": "word",
+            "dutch": "de rijst",
+            "meaning": {
+              "ta": "அரிசி / சோறு",
+              "en": "rice"
+            },
+            "pronunciation": {
+              "ta": "டெ ரேய்ஸ்ட்",
+              "latin": "duh RAYST"
+            },
+            "tip": {
+              "ta": "டச்சுப் பல்பொருள் அங்காடிகள் எல்லாவற்றிலும் அரிசி கிடைக்கும்.",
+              "en": "Rice is sold in every Dutch supermarket."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><path d=\"M15 130 Q15 96 100 96 Q185 96 185 130 Q100 152 15 130 Z\" fill=\"#2E9E4F\"/><path d=\"M21 126 H179\" stroke=\"#1F7A3A\" stroke-width=\"3\"/><g transform=\"translate(100 112) scale(1.6)\"><path d=\"M-30 6 Q-28 -22 0 -24 Q28 -22 30 6 Z\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><g fill=\"#E0E0E0\"><ellipse cx=\"-12\" cy=\"-8\" rx=\"3\" ry=\"1.5\"/><ellipse cx=\"6\" cy=\"-14\" rx=\"3\" ry=\"1.5\"/><ellipse cx=\"14\" cy=\"-4\" rx=\"3\" ry=\"1.5\"/><ellipse cx=\"-4\" cy=\"-2\" rx=\"3\" ry=\"1.5\"/></g></g></svg>",
+              "alt": {
+                "ta": "வாழை இலையில் வெள்ளைச் சோறு",
+                "en": "White rice served on a banana leaf"
+              }
+            },
+            "audio": {
+              "file": "rijst.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "brood",
+            "kind": "word",
+            "dutch": "het brood",
+            "meaning": {
+              "ta": "ரொட்டி",
+              "en": "bread"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ப்ரோட்",
+              "latin": "ut BROHT"
+            },
+            "tip": {
+              "ta": "பல டச்சு மக்கள் காலையிலும் மதியமும் ரொட்டி சாப்பிடுவார்கள்.",
+              "en": "Many Dutch people eat bread for breakfast and lunch."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><ellipse cx=\"100\" cy=\"140\" rx=\"70\" ry=\"29.4\" fill=\"#ECEFF1\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><ellipse cx=\"100\" cy=\"140\" rx=\"49\" ry=\"19.6\" fill=\"#FFFFFF\"/><g transform=\"translate(100 116) scale(1.4)\"><path d=\"M-44 16 V-6 Q-44 -30 0 -30 Q44 -30 44 -6 V16 Z\" fill=\"#D7A15A\"/><path d=\"M-20 -22 L-14 -8 M0 -26 L4 -10 M20 -22 L22 -8\" stroke=\"#A86F2A\" stroke-width=\"4\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு பழுப்பு ரொட்டி",
+                "en": "A loaf of brown bread"
+              }
+            },
+            "audio": {
+              "file": "brood.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ei",
+            "kind": "word",
+            "dutch": "het ei",
+            "meaning": {
+              "ta": "முட்டை",
+              "en": "the egg"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ஏய்",
+              "latin": "ut AY"
+            },
+            "tip": {
+              "ta": "இரண்டு முட்டைகள் என்றால் \"de eieren\".",
+              "en": "Two eggs are \"de eieren\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(60 104) scale(1.1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"26\" ry=\"34\" fill=\"#FFF8E1\" stroke=\"#E0C9A6\" stroke-width=\"3\"/></g><ellipse cx=\"132\" cy=\"128\" rx=\"52\" ry=\"21.84\" fill=\"#ECEFF1\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><ellipse cx=\"132\" cy=\"128\" rx=\"36.4\" ry=\"14.560000000000002\" fill=\"#FFFFFF\"/><g transform=\"translate(132 120) scale(1)\"><path d=\"M-30 0 Q-34 -22 -10 -24 Q8 -34 24 -18 Q38 -4 26 14 Q10 30 -12 22 Q-32 18 -30 0 Z\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><circle cx=\"0\" cy=\"-2\" r=\"12\" fill=\"#FFB300\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு முழு முட்டையும் ஒரு பொரித்த முட்டையும்",
+                "en": "A whole egg and a fried egg"
+              }
+            },
+            "audio": {
+              "file": "ei.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "vis",
+            "kind": "word",
+            "dutch": "de vis",
+            "meaning": {
+              "ta": "மீன்",
+              "en": "the fish"
+            },
+            "pronunciation": {
+              "ta": "டெ ஃபிஸ்",
+              "latin": "duh VIS"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(96 100) scale(1.5)\"><path d=\"M-40 0 Q-10 -30 26 0 Q-10 30 -40 0 Z\" fill=\"#4FC3F7\"/><path d=\"M24 0 L48 -18 L44 0 L48 18 Z\" fill=\"#4FC3F7\"/><circle cx=\"-22\" cy=\"-4\" r=\"4\" fill=\"#14262A\"/><path d=\"M-6 -10 Q0 0 -6 10\" stroke=\"#0277BD\" stroke-width=\"3\" fill=\"none\"/></g><circle cx=\"160\" cy=\"50\" r=\"6\" fill=\"none\" stroke=\"#4FC3F7\" stroke-width=\"3\"/><circle cx=\"172\" cy=\"32\" r=\"4\" fill=\"none\" stroke=\"#4FC3F7\" stroke-width=\"3\"/></svg>",
+              "alt": {
+                "ta": "ஒரு நீல மீன்",
+                "en": "A blue fish"
+              }
+            },
+            "audio": {
+              "file": "vis.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "kip",
+            "kind": "word",
+            "dutch": "de kip",
+            "meaning": {
+              "ta": "கோழி / கோழிக்கறி",
+              "en": "chicken"
+            },
+            "pronunciation": {
+              "ta": "டெ கிப்",
+              "latin": "duh KIP"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><ellipse cx=\"100\" cy=\"136\" rx=\"72\" ry=\"30.24\" fill=\"#ECEFF1\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><ellipse cx=\"100\" cy=\"136\" rx=\"50.4\" ry=\"20.160000000000004\" fill=\"#FFFFFF\"/><g transform=\"translate(96 120) scale(1.4)\"><path d=\"M-30 -10 Q-34 -40 -4 -36 Q26 -30 14 0 Q6 16 -14 12 Q-28 8 -30 -10 Z\" fill=\"#C2702A\"/><path d=\"M8 4 L28 26\" stroke=\"#FFF8E1\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"31\" cy=\"24\" r=\"6\" fill=\"#FFF8E1\"/><circle cx=\"26\" cy=\"31\" r=\"6\" fill=\"#FFF8E1\"/></g></svg>",
+              "alt": {
+                "ta": "தட்டில் சமைத்த கோழிக்கால்",
+                "en": "A cooked chicken leg on a plate"
+              }
+            },
+            "audio": {
+              "file": "kip.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "groente",
+            "kind": "word",
+            "dutch": "de groente",
+            "meaning": {
+              "ta": "காய்கறி",
+              "en": "vegetables"
+            },
+            "pronunciation": {
+              "ta": "டெ ஃக்ரூன்டெ",
+              "latin": "duh KHROON-tuh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><g transform=\"translate(52 108) scale(1)\"><path d=\"M-12 -30 L12 -30 L2 44 Q0 48 -2 44 Z\" fill=\"#FB8C00\"/><path d=\"M-6 -14 H0 M2 4 H8 M-4 20 H1\" stroke=\"#E65100\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M0 -30 L-14 -52 M0 -30 L0 -56 M0 -30 L14 -52\" stroke=\"#43A047\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g transform=\"translate(146 106) scale(0.95)\"><path d=\"M-10 -24 Q-36 -10 -34 18 Q-30 44 0 42 Q30 40 30 14 Q28 -14 10 -24 Z\" fill=\"#6A1B9A\"/><path d=\"M-14 -22 Q0 -34 14 -22 Q10 -14 0 -16 Q-10 -14 -14 -22 Z\" fill=\"#43A047\"/><path d=\"M0 -30 V-44\" stroke=\"#43A047\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g transform=\"translate(100 136) scale(0.75)\"><ellipse cx=\"0\" cy=\"4\" rx=\"38\" ry=\"32\" fill=\"#E53935\"/><path d=\"M0 -26 L-12 -34 L-4 -24 L-18 -22 L-2 -20 L0 -10 L4 -20 L18 -22 L4 -24 L12 -34 Z\" fill=\"#2E7D32\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு கேரட், ஒரு தக்காளி, ஒரு கத்தரிக்காய்",
+                "en": "A carrot, a tomato and a brinjal"
+              }
+            },
+            "audio": {
+              "file": "groente.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "soep",
+            "kind": "word",
+            "dutch": "de soep",
+            "meaning": {
+              "ta": "சூப்",
+              "en": "soup"
+            },
+            "pronunciation": {
+              "ta": "டெ ஸூப்",
+              "latin": "duh SOOP"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><g transform=\"translate(100 120) scale(1.4)\"><ellipse cx=\"0\" cy=\"-6\" rx=\"44\" ry=\"10\" fill=\"#F4A340\"/><path d=\"M-44 -6 Q-40 34 0 34 Q40 34 44 -6 Z\" fill=\"#ECEFF1\" stroke=\"#B0BEC5\" stroke-width=\"3\"/></g><path d=\"M88 82 q-6 -10 0 -20 M100 82 q-6 -10 0 -20 M112 82 q-6 -10 0 -20\" stroke=\"#90A4AE\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M130 112 L160 82\" stroke=\"#90A4AE\" stroke-width=\"5\" stroke-linecap=\"round\"/><ellipse cx=\"164\" cy=\"78\" rx=\"7\" ry=\"10\" transform=\"rotate(45 164 78)\" fill=\"#B0BEC5\"/></svg>",
+              "alt": {
+                "ta": "ஆவி பறக்கும் ஒரு கிண்ணம் சூப்",
+                "en": "A hot bowl of soup with steam rising"
+              }
+            },
+            "audio": {
+              "file": "soep.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "kaas",
+            "kind": "word",
+            "dutch": "de kaas",
+            "meaning": {
+              "ta": "பாலாடைக்கட்டி (சீஸ்)",
+              "en": "cheese"
+            },
+            "pronunciation": {
+              "ta": "டெ காஸ்",
+              "latin": "duh KAHS"
+            },
+            "tip": {
+              "ta": "நெதர்லாந்து சீஸுக்குப் பெயர் பெற்றது.",
+              "en": "The Netherlands is famous for its cheese."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(100 110) scale(1.5)\"><path d=\"M-44 20 L-44 -6 L40 -30 L44 20 Z\" fill=\"#FFCA28\"/><path d=\"M-44 -6 L40 -30 L44 -12 Z\" fill=\"#FFE082\"/><circle cx=\"-20\" cy=\"6\" r=\"6\" fill=\"#FFB300\"/><circle cx=\"10\" cy=\"2\" r=\"4\" fill=\"#FFB300\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#FFB300\"/></g></svg>",
+              "alt": {
+                "ta": "துளைகளுள்ள மஞ்சள் சீஸ் துண்டு",
+                "en": "A yellow wedge of cheese with holes"
+              }
+            },
+            "audio": {
+              "file": "kaas.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "suiker",
+            "kind": "word",
+            "dutch": "de suiker",
+            "meaning": {
+              "ta": "சர்க்கரை",
+              "en": "sugar"
+            },
+            "pronunciation": {
+              "ta": "டெ ஸௌகெர்",
+              "latin": "duh SOW-ker"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><rect x=\"56\" y=\"126\" width=\"28\" height=\"28\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><rect x=\"86\" y=\"126\" width=\"28\" height=\"28\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><rect x=\"116\" y=\"126\" width=\"28\" height=\"28\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><rect x=\"71\" y=\"98\" width=\"28\" height=\"28\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><rect x=\"101\" y=\"98\" width=\"28\" height=\"28\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><rect x=\"86\" y=\"70\" width=\"28\" height=\"28\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#B0BEC5\" stroke-width=\"3\"/></svg>",
+              "alt": {
+                "ta": "வெள்ளைச் சர்க்கரைக் கட்டிகளின் சிறு குவியல்",
+                "en": "A small pile of white sugar cubes"
+              }
+            },
+            "audio": {
+              "file": "suiker.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "zout",
+            "kind": "word",
+            "dutch": "het zout",
+            "meaning": {
+              "ta": "உப்பு",
+              "en": "salt"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ஸௌட்",
+              "latin": "ut ZOWT"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M74 80 Q74 46 100 46 Q126 46 126 80 Z\" fill=\"#B0BEC5\"/><g fill=\"#546E7A\"><circle cx=\"92\" cy=\"60\" r=\"3\"/><circle cx=\"108\" cy=\"60\" r=\"3\"/><circle cx=\"100\" cy=\"70\" r=\"3\"/></g><rect x=\"70\" y=\"78\" width=\"60\" height=\"76\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"3\"/><rect x=\"74\" y=\"106\" width=\"52\" height=\"44\" rx=\"6\" fill=\"#ECEFF1\"/></svg>",
+              "alt": {
+                "ta": "ஒரு வெள்ளை உப்பு ஜாடி",
+                "en": "A white salt shaker"
+              }
+            },
+            "audio": {
+              "file": "zout.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-11-drinks-and-meals",
+        "order": 11,
+        "title": {
+          "ta": "பானங்களும் உணவு வேளைகளும்",
+          "en": "Drinks and meals"
+        },
+        "intro": {
+          "ta": "தண்ணீர், டீ, காபி, ஒரு நாளின் உணவு வேளைகள்.",
+          "en": "Water, tea and coffee, and the meals of the day."
+        },
+        "items": [
+          {
+            "id": "water",
+            "kind": "word",
+            "dutch": "het water",
+            "meaning": {
+              "ta": "தண்ணீர்",
+              "en": "water"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் வாடெர்",
+              "latin": "ut VAH-ter"
+            },
+            "tip": {
+              "ta": "நெதர்லாந்தில் குழாய்த் தண்ணீரைக் குடிக்கலாம்.",
+              "en": "Tap water in the Netherlands is safe to drink."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(100 104) scale(1.6)\"><path d=\"M-22 -36 L-16 36 H16 L22 -36 Z\" fill=\"#E3F2FD\" stroke=\"#90A4AE\" stroke-width=\"3\"/><path d=\"M-19 -12 L-15 34 H15 L19 -12 Z\" fill=\"#81D4FA\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு டம்ளர் தண்ணீர்",
+                "en": "A glass of water"
+              }
+            },
+            "audio": {
+              "file": "water.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "koffie",
+            "kind": "word",
+            "dutch": "de koffie",
+            "meaning": {
+              "ta": "காபி",
+              "en": "coffee"
+            },
+            "pronunciation": {
+              "ta": "டெ கொஃபி",
+              "latin": "duh KOF-ee"
+            },
+            "tip": {
+              "ta": "டச்சு மக்கள் நிறைய காபி குடிப்பார்கள், பெரும்பாலும் ஒரு பிஸ்கட்டுடன்.",
+              "en": "Dutch people drink a lot of coffee, often with one biscuit."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><g transform=\"translate(100 112) scale(1.6)\"><path d=\"M-14 -30 H14 L11 20 H-11 Z\" fill=\"#CFD8DC\" stroke=\"#90A4AE\" stroke-width=\"2\"/><path d=\"M-28 16 H28 L22 30 H-22 Z\" fill=\"#B0BEC5\"/></g><path d=\"M88 50 q-6 -10 0 -20 M100 50 q-6 -10 0 -20 M112 50 q-6 -10 0 -20\" stroke=\"#90A4AE\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+              "alt": {
+                "ta": "எவர்சில்வர் டம்ளரும் டவராவும், ஃபில்டர் காபி",
+                "en": "A steel tumbler and davara of filter coffee"
+              }
+            },
+            "audio": {
+              "file": "koffie.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "thee",
+            "kind": "word",
+            "dutch": "de thee",
+            "meaning": {
+              "ta": "தேநீர் / டீ",
+              "en": "tea"
+            },
+            "pronunciation": {
+              "ta": "டெ டே",
+              "latin": "duh TAY"
+            },
+            "tip": {
+              "ta": "டச்சில் \"th\" என்பது வெறும் \"ட\" ஒலி.",
+              "en": "\"th\" is just \"t\" in Dutch."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><g transform=\"translate(96 116) scale(1.5)\"><path d=\"M24 -14 Q42 -14 42 4 Q42 20 22 20\" stroke=\"#B0BEC5\" stroke-width=\"7\" fill=\"none\"/><rect x=\"-28\" y=\"-28\" width=\"54\" height=\"58\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><ellipse cx=\"-1\" cy=\"-22\" rx=\"22\" ry=\"5\" fill=\"#C68642\"/></g><path d=\"M82 60 q-6 -10 0 -20 M94 60 q-6 -10 0 -20 M106 60 q-6 -10 0 -20\" stroke=\"#90A4AE\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+              "alt": {
+                "ta": "ஆவி பறக்கும் ஒரு கோப்பை டீ",
+                "en": "A cup of tea with steam"
+              }
+            },
+            "audio": {
+              "file": "thee.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "melk",
+            "kind": "word",
+            "dutch": "de melk",
+            "meaning": {
+              "ta": "பால்",
+              "en": "milk"
+            },
+            "pronunciation": {
+              "ta": "டெ மெல்க்",
+              "latin": "duh MELK"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(70 108) scale(1.3)\"><rect x=\"-8\" y=\"-48\" width=\"16\" height=\"14\" fill=\"#1E88E5\"/><path d=\"M-8 -34 Q-24 -26 -24 -6 V40 H24 V-6 Q24 -26 8 -34 Z\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"3\"/></g><g transform=\"translate(140 124) scale(1)\"><path d=\"M-22 -36 L-16 36 H16 L22 -36 Z\" fill=\"#E3F2FD\" stroke=\"#90A4AE\" stroke-width=\"3\"/><path d=\"M-19 -12 L-15 34 H15 L19 -12 Z\" fill=\"#FFFFFF\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு பால் பாட்டிலும் நிறைந்த டம்ளரும்",
+                "en": "A bottle of milk and a full glass"
+              }
+            },
+            "audio": {
+              "file": "melk.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "sap",
+            "kind": "word",
+            "dutch": "het sap",
+            "meaning": {
+              "ta": "பழச்சாறு",
+              "en": "juice"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ஸப்",
+              "latin": "ut SAHP"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><g transform=\"translate(76 106) scale(1.4)\"><path d=\"M-22 -36 L-16 36 H16 L22 -36 Z\" fill=\"#E3F2FD\" stroke=\"#90A4AE\" stroke-width=\"3\"/><path d=\"M-19 -12 L-15 34 H15 L19 -12 Z\" fill=\"#FFA726\"/></g><g transform=\"translate(146 136) scale(0.7)\"><circle cx=\"0\" cy=\"0\" r=\"36\" fill=\"#FB8C00\"/><circle cx=\"-12\" cy=\"-12\" r=\"2\" fill=\"#E65100\"/><circle cx=\"8\" cy=\"10\" r=\"2\" fill=\"#E65100\"/><circle cx=\"14\" cy=\"-8\" r=\"2\" fill=\"#E65100\"/><path d=\"M0 -36 Q10 -50 22 -44 Q12 -32 0 -36 Z\" fill=\"#43A047\"/></g></svg>",
+              "alt": {
+                "ta": "ஆரஞ்சுப் பழத்தின் அருகில் ஒரு டம்ளர் ஆரஞ்சுச் சாறு",
+                "en": "A glass of orange juice next to an orange"
+              }
+            },
+            "audio": {
+              "file": "sap.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ontbijt",
+            "kind": "word",
+            "dutch": "het ontbijt",
+            "meaning": {
+              "ta": "காலை உணவு",
+              "en": "breakfast"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ஒன்ட்பேய்ட்",
+              "latin": "ut ont-BAYT"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"18\" y=\"18\" width=\"64\" height=\"54\" rx=\"6\" fill=\"#FFE0B2\" stroke=\"#8D6E63\" stroke-width=\"5\"/><path d=\"M68.0 52.0 L75.0 52.0 M62.7 64.7 L67.7 69.7 M50.0 70.0 L50.0 77.0 M37.3 64.7 L32.3 69.7 M32.0 52.0 L25.0 52.0 M37.3 39.3 L32.3 34.3 M50.0 34.0 L50.0 27.0 M62.7 39.3 L67.7 34.3 \" stroke=\"#FF9800\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"52\" r=\"12\" fill=\"#FFC107\"/><g transform=\"translate(100 160) scale(1.4)\"><rect x=\"-60\" y=\"-10\" width=\"120\" height=\"14\" rx=\"4\" fill=\"#A1887F\"/><rect x=\"-54\" y=\"4\" width=\"10\" height=\"50\" fill=\"#8D6E63\"/><rect x=\"44\" y=\"4\" width=\"10\" height=\"50\" fill=\"#8D6E63\"/></g><ellipse cx=\"84\" cy=\"142\" rx=\"40\" ry=\"16.8\" fill=\"#ECEFF1\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><ellipse cx=\"84\" cy=\"142\" rx=\"28\" ry=\"11.200000000000001\" fill=\"#FFFFFF\"/><g transform=\"translate(76 132) scale(0.6)\"><path d=\"M-44 16 V-6 Q-44 -30 0 -30 Q44 -30 44 -6 V16 Z\" fill=\"#D7A15A\"/><path d=\"M-20 -22 L-14 -8 M0 -26 L4 -10 M20 -22 L22 -8\" stroke=\"#A86F2A\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"translate(100 138) scale(0.5)\"><path d=\"M-30 0 Q-34 -22 -10 -24 Q8 -34 24 -18 Q38 -4 26 14 Q10 30 -12 22 Q-32 18 -30 0 Z\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><circle cx=\"0\" cy=\"-2\" r=\"12\" fill=\"#FFB300\"/></g><g transform=\"translate(150 128) scale(0.6)\"><path d=\"M24 -14 Q42 -14 42 4 Q42 20 22 20\" stroke=\"#B0BEC5\" stroke-width=\"7\" fill=\"none\"/><rect x=\"-28\" y=\"-28\" width=\"54\" height=\"58\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><ellipse cx=\"-1\" cy=\"-22\" rx=\"22\" ry=\"5\" fill=\"#C68642\"/></g></svg>",
+              "alt": {
+                "ta": "சன்னலில் காலைச் சூரியன், மேசையில் ரொட்டி, முட்டை, டீ",
+                "en": "Morning sun in the window, bread, an egg and tea on the table"
+              }
+            },
+            "audio": {
+              "file": "ontbijt.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "lunch",
+            "kind": "word",
+            "dutch": "de lunch",
+            "meaning": {
+              "ta": "மதிய உணவு",
+              "en": "lunch"
+            },
+            "pronunciation": {
+              "ta": "டெ லுன்ஷ்",
+              "latin": "duh LUNSH"
+            },
+            "tip": {
+              "ta": "டச்சு மதிய உணவு பெரும்பாலும் சிறியது: சீஸுடன் ரொட்டி.",
+              "en": "A Dutch lunch is often small: bread with cheese."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><rect x=\"18\" y=\"18\" width=\"64\" height=\"54\" rx=\"6\" fill=\"#B3E5FC\" stroke=\"#8D6E63\" stroke-width=\"5\"/><path d=\"M68.0 40.0 L75.0 40.0 M62.7 52.7 L67.7 57.7 M50.0 58.0 L50.0 65.0 M37.3 52.7 L32.3 57.7 M32.0 40.0 L25.0 40.0 M37.3 27.3 L32.3 22.3 M50.0 22.0 L50.0 15.0 M62.7 27.3 L67.7 22.3 \" stroke=\"#FF9800\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"40\" r=\"12\" fill=\"#FFC107\"/><g transform=\"translate(100 160) scale(1.4)\"><rect x=\"-60\" y=\"-10\" width=\"120\" height=\"14\" rx=\"4\" fill=\"#A1887F\"/><rect x=\"-54\" y=\"4\" width=\"10\" height=\"50\" fill=\"#8D6E63\"/><rect x=\"44\" y=\"4\" width=\"10\" height=\"50\" fill=\"#8D6E63\"/></g><ellipse cx=\"96\" cy=\"142\" rx=\"48\" ry=\"20.16\" fill=\"#ECEFF1\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><ellipse cx=\"96\" cy=\"142\" rx=\"33.599999999999994\" ry=\"13.440000000000001\" fill=\"#FFFFFF\"/><g transform=\"translate(96 132) scale(0.6)\"><path d=\"M-44 16 V-6 Q-44 -30 0 -30 Q44 -30 44 -6 V16 Z\" fill=\"#D7A15A\"/><path d=\"M-20 -22 L-14 -8 M0 -26 L4 -10 M20 -22 L22 -8\" stroke=\"#A86F2A\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><rect x=\"74\" y=\"114\" width=\"44\" height=\"8\" fill=\"#FFCA28\"/><g transform=\"translate(156 134) scale(0.5)\"><path d=\"M-22 -36 L-16 36 H16 L22 -36 Z\" fill=\"#E3F2FD\" stroke=\"#90A4AE\" stroke-width=\"3\"/><path d=\"M-19 -12 L-15 34 H15 L19 -12 Z\" fill=\"#FFFFFF\"/></g></svg>",
+              "alt": {
+                "ta": "மதியம் தட்டில் சீஸுடன் ரொட்டி",
+                "en": "Bread with cheese on a plate at midday"
+              }
+            },
+            "audio": {
+              "file": "lunch.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "avondeten",
+            "kind": "word",
+            "dutch": "het avondeten",
+            "meaning": {
+              "ta": "இரவு உணவு",
+              "en": "dinner"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ஆஃபொன்ட்ஏடென்",
+              "latin": "ut AH-vont-ay-tun"
+            },
+            "tip": {
+              "ta": "டச்சுக் குடும்பங்கள் பெரும்பாலும் மாலை ஆறு மணிக்குச் சூடான இரவு உணவு உண்பார்கள்.",
+              "en": "Dutch families often eat a warm dinner at about six o'clock."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E8EAF6\"/><rect x=\"18\" y=\"18\" width=\"64\" height=\"54\" rx=\"6\" fill=\"#283593\" stroke=\"#8D6E63\" stroke-width=\"5\"/><path d=\"M50 32 A12 12 0 1 0 62 48.8 A9.600000000000001 9.600000000000001 0 1 1 50 32 Z\" fill=\"#FFF3C4\"/><g transform=\"translate(100 160) scale(1.4)\"><rect x=\"-60\" y=\"-10\" width=\"120\" height=\"14\" rx=\"4\" fill=\"#A1887F\"/><rect x=\"-54\" y=\"4\" width=\"10\" height=\"50\" fill=\"#8D6E63\"/><rect x=\"44\" y=\"4\" width=\"10\" height=\"50\" fill=\"#8D6E63\"/></g><ellipse cx=\"100\" cy=\"142\" rx=\"50\" ry=\"21\" fill=\"#ECEFF1\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><ellipse cx=\"100\" cy=\"142\" rx=\"35\" ry=\"14.000000000000002\" fill=\"#FFFFFF\"/><g transform=\"translate(84 132) scale(0.3)\"><path d=\"M-40 -6 Q-36 -32 -2 -30 Q38 -32 42 0 Q40 30 4 30 Q-42 30 -40 -6 Z\" fill=\"#C49A6C\"/><g fill=\"#8D6E63\"><circle cx=\"-18\" cy=\"-8\" r=\"3\"/><circle cx=\"10\" cy=\"-14\" r=\"3\"/><circle cx=\"20\" cy=\"10\" r=\"3\"/><circle cx=\"-6\" cy=\"12\" r=\"3\"/></g></g><g transform=\"translate(108 134) scale(0.3)\"><path d=\"M-12 -30 L12 -30 L2 44 Q0 48 -2 44 Z\" fill=\"#FB8C00\"/><path d=\"M-6 -14 H0 M2 4 H8 M-4 20 H1\" stroke=\"#E65100\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M0 -30 L-14 -52 M0 -30 L0 -56 M0 -30 L14 -52\" stroke=\"#43A047\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g transform=\"translate(122 134) scale(0.3)\"><path d=\"M-40 0 Q-10 -30 26 0 Q-10 30 -40 0 Z\" fill=\"#4FC3F7\"/><path d=\"M24 0 L48 -18 L44 0 L48 18 Z\" fill=\"#4FC3F7\"/><circle cx=\"-22\" cy=\"-4\" r=\"4\" fill=\"#14262A\"/><path d=\"M-6 -10 Q0 0 -6 10\" stroke=\"#0277BD\" stroke-width=\"3\" fill=\"none\"/></g><path d=\"M88 116 q-6 -10 0 -20 M100 116 q-6 -10 0 -20 M112 116 q-6 -10 0 -20\" stroke=\"#90A4AE\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+              "alt": {
+                "ta": "சன்னலில் நிலா, மேசையில் சூடான உணவுத் தட்டு",
+                "en": "The moon in the window, a warm plate of food on the table"
+              }
+            },
+            "audio": {
+              "file": "avondeten.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "eet-smakelijk",
+            "kind": "sentence",
+            "dutch": "Eet smakelijk!",
+            "meaning": {
+              "ta": "நன்றாகச் சாப்பிடுங்கள்!",
+              "en": "Enjoy your meal!"
+            },
+            "pronunciation": {
+              "ta": "ஏட் ஸ்மாகெலெக்!",
+              "latin": "ayt SMAH-kuh-luk"
+            },
+            "tip": {
+              "ta": "எல்லோரும் சாப்பிடத் தொடங்கும் முன் சொல்லுங்கள்.",
+              "en": "Say it before everyone starts eating."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(64 76) scale(0.95)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L34 32\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"32\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><path d=\"M-9 2 Q-6 -2 -3 2 M3 2 Q6 -2 9 2\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-7 6 Q0 15 7 6 Z\" fill=\"#FFFFFF\" stroke=\"#14262A\" stroke-width=\"1.6\"/></g><path d=\"M90 160 Q90 126 140 126 Q190 126 190 160 Q140 182 90 160 Z\" fill=\"#2E9E4F\"/><path d=\"M96 156 H184\" stroke=\"#1F7A3A\" stroke-width=\"3\"/><g transform=\"translate(140 150) scale(0.9)\"><path d=\"M-30 6 Q-28 -22 0 -24 Q28 -22 30 6 Z\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><g fill=\"#E0E0E0\"><ellipse cx=\"-12\" cy=\"-8\" rx=\"3\" ry=\"1.5\"/><ellipse cx=\"6\" cy=\"-14\" rx=\"3\" ry=\"1.5\"/><ellipse cx=\"14\" cy=\"-4\" rx=\"3\" ry=\"1.5\"/><ellipse cx=\"-4\" cy=\"-2\" rx=\"3\" ry=\"1.5\"/></g></g></svg>",
+              "alt": {
+                "ta": "சேலை அணிந்த பெண் வாழை இலையில் சோறு பரிமாறுகிறார்",
+                "en": "A woman in a saree serves rice on a banana leaf"
+              }
+            },
+            "audio": {
+              "file": "eet-smakelijk.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ik-heb-honger",
+            "kind": "sentence",
+            "dutch": "Ik heb honger.",
+            "meaning": {
+              "ta": "எனக்குப் பசிக்கிறது.",
+              "en": "I am hungry."
+            },
+            "pronunciation": {
+              "ta": "இக் ஹெப் ஹொங்கெர்.",
+              "latin": "ik hep HONG-er"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(70 96) scale(1)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#43A047\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#1E88E5\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-5 42\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-5\" cy=\"42\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L5 42\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"5\" cy=\"42\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 10 Q0 5 6 10\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><rect x=\"104\" y=\"22\" width=\"80\" height=\"60\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\"/><path d=\"M122 80.5 L116 96 L132 80.5 Z\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"123\" y=\"78\" width=\"10\" height=\"4\" fill=\"#FFFFFF\"/><ellipse cx=\"144\" cy=\"58\" rx=\"28\" ry=\"11.76\" fill=\"#ECEFF1\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><ellipse cx=\"144\" cy=\"58\" rx=\"19.599999999999998\" ry=\"7.840000000000001\" fill=\"#FFFFFF\"/><g transform=\"translate(144 54) scale(0.5)\"><path d=\"M-30 6 Q-28 -22 0 -24 Q28 -22 30 6 Z\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><g fill=\"#E0E0E0\"><ellipse cx=\"-12\" cy=\"-8\" rx=\"3\" ry=\"1.5\"/><ellipse cx=\"6\" cy=\"-14\" rx=\"3\" ry=\"1.5\"/><ellipse cx=\"14\" cy=\"-4\" rx=\"3\" ry=\"1.5\"/><ellipse cx=\"-4\" cy=\"-2\" rx=\"3\" ry=\"1.5\"/></g></g></svg>",
+              "alt": {
+                "ta": "ஒரு சிறுவன் வயிற்றைப் பிடித்துக்கொண்டு உணவை நினைக்கிறான்",
+                "en": "A boy holds his belly and thinks of a plate of food"
+              }
+            },
+            "audio": {
+              "file": "ik-heb-honger.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-12-fruit-and-vegetables",
+        "order": 12,
+        "title": {
+          "ta": "பழங்களும் காய்கறிகளும்",
+          "en": "Fruit and vegetables"
+        },
+        "intro": {
+          "ta": "சந்தையில் வாங்கும் பழங்களும் காய்கறிகளும்.",
+          "en": "Fruit and vegetables from the market."
+        },
+        "items": [
+          {
+            "id": "appel",
+            "kind": "word",
+            "dutch": "de appel",
+            "meaning": {
+              "ta": "ஆப்பிள்",
+              "en": "the apple"
+            },
+            "pronunciation": {
+              "ta": "டெ அப்பெல்",
+              "latin": "duh AH-pul"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><g transform=\"translate(100 110) scale(1.6)\"><path d=\"M0 -24 Q-36 -40 -38 0 Q-36 40 0 34 Q36 40 38 0 Q36 -40 0 -24 Z\" fill=\"#E53935\"/><path d=\"M0 -24 Q2 -38 8 -44\" stroke=\"#5D4037\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M6 -36 Q22 -50 30 -34 Q16 -28 6 -36 Z\" fill=\"#43A047\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு சிவப்பு ஆப்பிள்",
+                "en": "A red apple"
+              }
+            },
+            "audio": {
+              "file": "appel.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "banaan",
+            "kind": "word",
+            "dutch": "de banaan",
+            "meaning": {
+              "ta": "வாழைப்பழம்",
+              "en": "the banana"
+            },
+            "pronunciation": {
+              "ta": "டெ பனான்",
+              "latin": "duh bah-NAHN"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(100 96) scale(1.5)\"><path d=\"M-46 -14 Q-40 36 10 34 Q44 30 50 -8 Q40 14 6 16 Q-30 16 -38 -18 Z\" fill=\"#FFD54F\" stroke=\"#F9A825\" stroke-width=\"2.5\"/><path d=\"M-46 -14 L-42 -24\" stroke=\"#6D4C41\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு மஞ்சள் வாழைப்பழம்",
+                "en": "A yellow banana"
+              }
+            },
+            "audio": {
+              "file": "banaan.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "mango",
+            "kind": "word",
+            "dutch": "de mango",
+            "meaning": {
+              "ta": "மாம்பழம்",
+              "en": "the mango"
+            },
+            "pronunciation": {
+              "ta": "டெ மங்கோ",
+              "latin": "duh MAHNG-goh"
+            },
+            "tip": {
+              "ta": "டச்சுக் கடைகளிலும் மாம்பழம் கிடைக்கும்.",
+              "en": "You can buy mangoes in Dutch shops too."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><g transform=\"translate(100 108) scale(1.5)\"><path d=\"M-10 -34 Q30 -40 34 0 Q36 36 0 38 Q-34 38 -34 6 Q-34 -28 -10 -34 Z\" fill=\"#FFB300\"/><path d=\"M14 30 Q30 20 32 0\" stroke=\"#FB8C00\" stroke-width=\"8\" fill=\"none\" opacity=\"0.7\"/><path d=\"M-10 -34 Q-6 -48 4 -50 Q8 -40 -10 -34 Z\" fill=\"#43A047\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு பழுத்த மாம்பழம்",
+                "en": "A ripe mango"
+              }
+            },
+            "audio": {
+              "file": "mango.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "sinaasappel",
+            "kind": "word",
+            "dutch": "de sinaasappel",
+            "meaning": {
+              "ta": "ஆரஞ்சுப் பழம்",
+              "en": "the orange"
+            },
+            "pronunciation": {
+              "ta": "டெ ஸினாஸ்அப்பெல்",
+              "latin": "duh SEE-nahs-ah-pul"
+            },
+            "tip": {
+              "ta": "இந்தப் பெயருக்கு \"சீன ஆப்பிள்\" என்று பொருள்.",
+              "en": "The name means \"China apple\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(100 108) scale(1.5)\"><circle cx=\"0\" cy=\"0\" r=\"36\" fill=\"#FB8C00\"/><circle cx=\"-12\" cy=\"-12\" r=\"2\" fill=\"#E65100\"/><circle cx=\"8\" cy=\"10\" r=\"2\" fill=\"#E65100\"/><circle cx=\"14\" cy=\"-8\" r=\"2\" fill=\"#E65100\"/><path d=\"M0 -36 Q10 -50 22 -44 Q12 -32 0 -36 Z\" fill=\"#43A047\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு ஆரஞ்சுப் பழம்",
+                "en": "An orange"
+              }
+            },
+            "audio": {
+              "file": "sinaasappel.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "tomaat",
+            "kind": "word",
+            "dutch": "de tomaat",
+            "meaning": {
+              "ta": "தக்காளி",
+              "en": "the tomato"
+            },
+            "pronunciation": {
+              "ta": "டெ டொமாட்",
+              "latin": "duh toh-MAHT"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><g transform=\"translate(100 110) scale(1.6)\"><ellipse cx=\"0\" cy=\"4\" rx=\"38\" ry=\"32\" fill=\"#E53935\"/><path d=\"M0 -26 L-12 -34 L-4 -24 L-18 -22 L-2 -20 L0 -10 L4 -20 L18 -22 L4 -24 L12 -34 Z\" fill=\"#2E7D32\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு சிவப்புத் தக்காளி",
+                "en": "A red tomato"
+              }
+            },
+            "audio": {
+              "file": "tomaat.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ui",
+            "kind": "word",
+            "dutch": "de ui",
+            "meaning": {
+              "ta": "வெங்காயம்",
+              "en": "the onion"
+            },
+            "pronunciation": {
+              "ta": "டெ ஔ",
+              "latin": "duh OW"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><g transform=\"translate(100 104) scale(1.5)\"><path d=\"M0 -38 Q4 -20 30 -4 Q44 26 0 36 Q-44 26 -30 -4 Q-4 -20 0 -38 Z\" fill=\"#AD1457\"/><path d=\"M0 -30 Q-14 0 -6 32 M0 -30 Q14 0 6 32\" stroke=\"#F8BBD0\" stroke-width=\"2.5\" fill=\"none\"/><path d=\"M-6 36 L-8 44 M0 36 V46 M6 36 L8 44\" stroke=\"#D7CCC8\" stroke-width=\"2.5\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு சிவப்பு வெங்காயம்",
+                "en": "A red onion"
+              }
+            },
+            "audio": {
+              "file": "ui.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "aardappel",
+            "kind": "word",
+            "dutch": "de aardappel",
+            "meaning": {
+              "ta": "உருளைக்கிழங்கு",
+              "en": "the potato"
+            },
+            "pronunciation": {
+              "ta": "டெ ஆர்ட்அப்பெல்",
+              "latin": "duh AHRT-ah-pul"
+            },
+            "tip": {
+              "ta": "இந்தப் பெயருக்கு \"மண் ஆப்பிள்\" என்று பொருள்.",
+              "en": "The name means \"earth apple\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><g transform=\"translate(100 108) scale(1.5)\"><path d=\"M-40 -6 Q-36 -32 -2 -30 Q38 -32 42 0 Q40 30 4 30 Q-42 30 -40 -6 Z\" fill=\"#C49A6C\"/><g fill=\"#8D6E63\"><circle cx=\"-18\" cy=\"-8\" r=\"3\"/><circle cx=\"10\" cy=\"-14\" r=\"3\"/><circle cx=\"20\" cy=\"10\" r=\"3\"/><circle cx=\"-6\" cy=\"12\" r=\"3\"/></g></g></svg>",
+              "alt": {
+                "ta": "ஒரு பழுப்பு உருளைக்கிழங்கு",
+                "en": "A brown potato"
+              }
+            },
+            "audio": {
+              "file": "aardappel.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "wortel",
+            "kind": "word",
+            "dutch": "de wortel",
+            "meaning": {
+              "ta": "கேரட்",
+              "en": "the carrot"
+            },
+            "pronunciation": {
+              "ta": "டெ வொர்டெல்",
+              "latin": "duh VOR-tul"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(100 112) scale(1.3)\"><path d=\"M-12 -30 L12 -30 L2 44 Q0 48 -2 44 Z\" fill=\"#FB8C00\"/><path d=\"M-6 -14 H0 M2 4 H8 M-4 20 H1\" stroke=\"#E65100\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M0 -30 L-14 -52 M0 -30 L0 -56 M0 -30 L14 -52\" stroke=\"#43A047\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "பச்சை இலைகளுடன் ஒரு ஆரஞ்சுக் கேரட்",
+                "en": "An orange carrot with green leaves"
+              }
+            },
+            "audio": {
+              "file": "wortel.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "fruit",
+            "kind": "word",
+            "dutch": "het fruit",
+            "meaning": {
+              "ta": "பழங்கள்",
+              "en": "fruit"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ஃப்ரௌட்",
+              "latin": "ut FROWT"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><g transform=\"translate(100 150) scale(1.4)\"><ellipse cx=\"0\" cy=\"-6\" rx=\"44\" ry=\"10\" fill=\"#FFE0B2\"/><path d=\"M-44 -6 Q-40 34 0 34 Q40 34 44 -6 Z\" fill=\"#ECEFF1\" stroke=\"#B0BEC5\" stroke-width=\"3\"/></g><g transform=\"translate(100 106) scale(0.8)\"><path d=\"M-46 -14 Q-40 36 10 34 Q44 30 50 -8 Q40 14 6 16 Q-30 16 -38 -18 Z\" fill=\"#FFD54F\" stroke=\"#F9A825\" stroke-width=\"2.5\"/><path d=\"M-46 -14 L-42 -24\" stroke=\"#6D4C41\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g transform=\"translate(70 118) scale(0.6)\"><path d=\"M0 -24 Q-36 -40 -38 0 Q-36 40 0 34 Q36 40 38 0 Q36 -40 0 -24 Z\" fill=\"#E53935\"/><path d=\"M0 -24 Q2 -38 8 -44\" stroke=\"#5D4037\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M6 -36 Q22 -50 30 -34 Q16 -28 6 -36 Z\" fill=\"#43A047\"/></g><g transform=\"translate(130 120) scale(0.6)\"><circle cx=\"0\" cy=\"0\" r=\"36\" fill=\"#FB8C00\"/><circle cx=\"-12\" cy=\"-12\" r=\"2\" fill=\"#E65100\"/><circle cx=\"8\" cy=\"10\" r=\"2\" fill=\"#E65100\"/><circle cx=\"14\" cy=\"-8\" r=\"2\" fill=\"#E65100\"/><path d=\"M0 -36 Q10 -50 22 -44 Q12 -32 0 -36 Z\" fill=\"#43A047\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு ஆப்பிள், ஒரு வாழைப்பழம், ஒரு ஆரஞ்சு ஒன்றாக",
+                "en": "An apple, a banana and an orange together"
+              }
+            },
+            "audio": {
+              "file": "fruit.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-13-colours",
+        "order": 13,
+        "title": {
+          "ta": "நிறங்கள்",
+          "en": "Colours"
+        },
+        "intro": {
+          "ta": "உங்களுக்குத் தெரிந்த பொருள்களுடன் பத்து நிறங்கள்.",
+          "en": "Ten colours, each with something you know."
+        },
+        "items": [
+          {
+            "id": "rood",
+            "kind": "word",
+            "dutch": "rood",
+            "meaning": {
+              "ta": "சிவப்பு",
+              "en": "red"
+            },
+            "pronunciation": {
+              "ta": "ரோட்",
+              "latin": "roht"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><g transform=\"translate(100 92) scale(1.4)\"><ellipse cx=\"0\" cy=\"4\" rx=\"38\" ry=\"32\" fill=\"#E53935\"/><path d=\"M0 -26 L-12 -34 L-4 -24 L-18 -22 L-2 -20 L0 -10 L4 -20 L18 -22 L4 -24 L12 -34 Z\" fill=\"#2E7D32\"/></g><rect x=\"20\" y=\"168\" width=\"160\" height=\"16\" rx=\"8\" fill=\"#E53935\" stroke=\"#90A4AE\" stroke-width=\"1.5\"/></svg>",
+              "alt": {
+                "ta": "ஒரு சிவப்புத் தக்காளி, கீழே சிவப்பு நிறப் பட்டை",
+                "en": "A red tomato, with a red colour bar below"
+              }
+            },
+            "audio": {
+              "file": "rood.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "blauw",
+            "kind": "word",
+            "dutch": "blauw",
+            "meaning": {
+              "ta": "நீலம்",
+              "en": "blue"
+            },
+            "pronunciation": {
+              "ta": "ப்ளௌ",
+              "latin": "blow"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><g transform=\"translate(100 94) scale(1.4)\"><path d=\"M0 -44 Q34 0 30 16 Q26 40 0 40 Q-26 40 -30 16 Q-34 0 0 -44 Z\" fill=\"#1E88E5\"/><path d=\"M-14 14 Q-14 26 -4 30\" stroke=\"#FFFFFF\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.7\"/></g><rect x=\"20\" y=\"168\" width=\"160\" height=\"16\" rx=\"8\" fill=\"#1E88E5\" stroke=\"#90A4AE\" stroke-width=\"1.5\"/></svg>",
+              "alt": {
+                "ta": "ஒரு நீலத் தண்ணீர்த் துளி, கீழே நீலம் நிறப் பட்டை",
+                "en": "A blue drop of water, with a blue colour bar below"
+              }
+            },
+            "audio": {
+              "file": "blauw.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "geel",
+            "kind": "word",
+            "dutch": "geel",
+            "meaning": {
+              "ta": "மஞ்சள்",
+              "en": "yellow"
+            },
+            "pronunciation": {
+              "ta": "ஃகேல்",
+              "latin": "khayl"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(100 86) scale(1.4)\"><path d=\"M-46 -14 Q-40 36 10 34 Q44 30 50 -8 Q40 14 6 16 Q-30 16 -38 -18 Z\" fill=\"#FFD54F\" stroke=\"#F9A825\" stroke-width=\"2.5\"/><path d=\"M-46 -14 L-42 -24\" stroke=\"#6D4C41\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><rect x=\"20\" y=\"168\" width=\"160\" height=\"16\" rx=\"8\" fill=\"#FFD54F\" stroke=\"#90A4AE\" stroke-width=\"1.5\"/></svg>",
+              "alt": {
+                "ta": "ஒரு மஞ்சள் வாழைப்பழம், கீழே மஞ்சள் நிறப் பட்டை",
+                "en": "A yellow banana, with a yellow colour bar below"
+              }
+            },
+            "audio": {
+              "file": "geel.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "groen",
+            "kind": "word",
+            "dutch": "groen",
+            "meaning": {
+              "ta": "பச்சை",
+              "en": "green"
+            },
+            "pronunciation": {
+              "ta": "ஃக்ரூன்",
+              "latin": "khroon"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><g transform=\"translate(100 92) scale(1.4)\"><path d=\"M-40 30 Q-40 -30 40 -40 Q40 30 -40 30 Z\" fill=\"#43A047\"/><path d=\"M-36 26 Q0 0 30 -32\" stroke=\"#1B5E20\" stroke-width=\"3\" fill=\"none\"/></g><rect x=\"20\" y=\"168\" width=\"160\" height=\"16\" rx=\"8\" fill=\"#43A047\" stroke=\"#90A4AE\" stroke-width=\"1.5\"/></svg>",
+              "alt": {
+                "ta": "ஒரு பச்சை இலை, கீழே பச்சை நிறப் பட்டை",
+                "en": "A green leaf, with a green colour bar below"
+              }
+            },
+            "audio": {
+              "file": "groen.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "wit",
+            "kind": "word",
+            "dutch": "wit",
+            "meaning": {
+              "ta": "வெள்ளை",
+              "en": "white"
+            },
+            "pronunciation": {
+              "ta": "விட்",
+              "latin": "vit"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DCE8EC\"/><g transform=\"translate(100 90) scale(1.6)\"><ellipse cx=\"0\" cy=\"-20\" rx=\"11\" ry=\"20\" fill=\"#FFFFFF\" stroke=\"#CFD8DC\" stroke-width=\"2\" transform=\"rotate(0)\"/><ellipse cx=\"0\" cy=\"-20\" rx=\"11\" ry=\"20\" fill=\"#FFFFFF\" stroke=\"#CFD8DC\" stroke-width=\"2\" transform=\"rotate(72)\"/><ellipse cx=\"0\" cy=\"-20\" rx=\"11\" ry=\"20\" fill=\"#FFFFFF\" stroke=\"#CFD8DC\" stroke-width=\"2\" transform=\"rotate(144)\"/><ellipse cx=\"0\" cy=\"-20\" rx=\"11\" ry=\"20\" fill=\"#FFFFFF\" stroke=\"#CFD8DC\" stroke-width=\"2\" transform=\"rotate(216)\"/><ellipse cx=\"0\" cy=\"-20\" rx=\"11\" ry=\"20\" fill=\"#FFFFFF\" stroke=\"#CFD8DC\" stroke-width=\"2\" transform=\"rotate(288)\"/><circle r=\"8\" fill=\"#FFF59D\"/></g><rect x=\"20\" y=\"168\" width=\"160\" height=\"16\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"1.5\"/></svg>",
+              "alt": {
+                "ta": "ஒரு வெள்ளை மல்லிகைப் பூ, கீழே வெள்ளை நிறப் பட்டை",
+                "en": "A white jasmine flower, with a white colour bar below"
+              }
+            },
+            "audio": {
+              "file": "wit.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "zwart",
+            "kind": "word",
+            "dutch": "zwart",
+            "meaning": {
+              "ta": "கருப்பு",
+              "en": "black"
+            },
+            "pronunciation": {
+              "ta": "ஸ்வர்ட்",
+              "latin": "zvart"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(96 90) scale(1.5)\"><path d=\"M-40 10 Q-20 -24 14 -14 Q30 -28 44 -20 L34 -12 Q40 14 10 22 Q-18 30 -40 10 Z\" fill=\"#212121\"/><path d=\"M-10 0 Q8 -10 24 4\" stroke=\"#424242\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"30\" cy=\"-18\" r=\"2.5\" fill=\"#FFFFFF\"/><path d=\"M0 22 L-4 36 M10 20 L10 36\" stroke=\"#212121\" stroke-width=\"3\"/></g><rect x=\"20\" y=\"168\" width=\"160\" height=\"16\" rx=\"8\" fill=\"#212121\" stroke=\"#90A4AE\" stroke-width=\"1.5\"/></svg>",
+              "alt": {
+                "ta": "ஒரு கருப்புக் காகம், கீழே கருப்பு நிறப் பட்டை",
+                "en": "A black crow, with a black colour bar below"
+              }
+            },
+            "audio": {
+              "file": "zwart.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "oranje",
+            "kind": "word",
+            "dutch": "oranje",
+            "meaning": {
+              "ta": "ஆரஞ்சு",
+              "en": "orange"
+            },
+            "pronunciation": {
+              "ta": "ஒரன்யெ",
+              "latin": "oh-RAHN-yuh"
+            },
+            "tip": {
+              "ta": "ஆரஞ்சு டச்சு அரச குடும்பத்தின் நிறம். மன்னர் தினத்தில் மக்கள் ஆரஞ்சு உடை அணிவார்கள்.",
+              "en": "Orange is the Dutch royal colour. On King's Day, people wear orange."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(100 94) scale(1.3)\"><circle cx=\"0\" cy=\"0\" r=\"36\" fill=\"#FB8C00\"/><circle cx=\"-12\" cy=\"-12\" r=\"2\" fill=\"#E65100\"/><circle cx=\"8\" cy=\"10\" r=\"2\" fill=\"#E65100\"/><circle cx=\"14\" cy=\"-8\" r=\"2\" fill=\"#E65100\"/><path d=\"M0 -36 Q10 -50 22 -44 Q12 -32 0 -36 Z\" fill=\"#43A047\"/></g><rect x=\"20\" y=\"168\" width=\"160\" height=\"16\" rx=\"8\" fill=\"#FB8C00\" stroke=\"#90A4AE\" stroke-width=\"1.5\"/></svg>",
+              "alt": {
+                "ta": "ஒரு ஆரஞ்சுப் பழம், கீழே ஆரஞ்சு நிறப் பட்டை",
+                "en": "An orange fruit, with a orange colour bar below"
+              }
+            },
+            "audio": {
+              "file": "oranje.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "bruin",
+            "kind": "word",
+            "dutch": "bruin",
+            "meaning": {
+              "ta": "பழுப்பு",
+              "en": "brown"
+            },
+            "pronunciation": {
+              "ta": "ப்ரௌன்",
+              "latin": "brown"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><g transform=\"translate(100 94) scale(1.3)\"><circle r=\"38\" fill=\"#795548\"/><path d=\"M-30 -14 Q0 -26 30 -14 M-34 6 Q0 -6 34 6\" stroke=\"#5D4037\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"-8\" cy=\"-26\" r=\"4\" fill=\"#3E2723\"/><circle cx=\"6\" cy=\"-28\" r=\"4\" fill=\"#3E2723\"/><circle cx=\"-1\" cy=\"-18\" r=\"4\" fill=\"#3E2723\"/></g><rect x=\"20\" y=\"168\" width=\"160\" height=\"16\" rx=\"8\" fill=\"#795548\" stroke=\"#90A4AE\" stroke-width=\"1.5\"/></svg>",
+              "alt": {
+                "ta": "ஒரு பழுப்புத் தேங்காய், கீழே பழுப்பு நிறப் பட்டை",
+                "en": "A brown coconut, with a brown colour bar below"
+              }
+            },
+            "audio": {
+              "file": "bruin.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "roze",
+            "kind": "word",
+            "dutch": "roze",
+            "meaning": {
+              "ta": "இளஞ்சிவப்பு",
+              "en": "pink"
+            },
+            "pronunciation": {
+              "ta": "ரோஸெ",
+              "latin": "ROH-zuh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(100 96) scale(1.4)\"><path d=\"M0 20 Q-14 -10 0 -40 Q14 -10 0 20 Z\" fill=\"#F06292\"/><path d=\"M0 20 Q-34 4 -30 -26 Q-8 -14 0 20 Z\" fill=\"#F06292\" opacity=\"0.85\"/><path d=\"M0 20 Q34 4 30 -26 Q8 -14 0 20 Z\" fill=\"#F06292\" opacity=\"0.85\"/><path d=\"M0 20 Q-48 22 -46 -4 Q-20 0 0 20 Z\" fill=\"#F06292\" opacity=\"0.7\"/><path d=\"M0 20 Q48 22 46 -4 Q20 0 0 20 Z\" fill=\"#F06292\" opacity=\"0.7\"/><ellipse cx=\"0\" cy=\"26\" rx=\"44\" ry=\"8\" fill=\"#43A047\"/></g><rect x=\"20\" y=\"168\" width=\"160\" height=\"16\" rx=\"8\" fill=\"#F06292\" stroke=\"#90A4AE\" stroke-width=\"1.5\"/></svg>",
+              "alt": {
+                "ta": "ஒரு இளஞ்சிவப்புத் தாமரைப் பூ, கீழே இளஞ்சிவப்பு நிறப் பட்டை",
+                "en": "A pink lotus flower, with a pink colour bar below"
+              }
+            },
+            "audio": {
+              "file": "roze.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "paars",
+            "kind": "word",
+            "dutch": "paars",
+            "meaning": {
+              "ta": "ஊதா",
+              "en": "purple"
+            },
+            "pronunciation": {
+              "ta": "பார்ஸ்",
+              "latin": "pahrs"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><g transform=\"translate(100 92) scale(1.3)\"><path d=\"M-10 -24 Q-36 -10 -34 18 Q-30 44 0 42 Q30 40 30 14 Q28 -14 10 -24 Z\" fill=\"#6A1B9A\"/><path d=\"M-14 -22 Q0 -34 14 -22 Q10 -14 0 -16 Q-10 -14 -14 -22 Z\" fill=\"#43A047\"/><path d=\"M0 -30 V-44\" stroke=\"#43A047\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><rect x=\"20\" y=\"168\" width=\"160\" height=\"16\" rx=\"8\" fill=\"#6A1B9A\" stroke=\"#90A4AE\" stroke-width=\"1.5\"/></svg>",
+              "alt": {
+                "ta": "ஒரு ஊதா நிறக் கத்தரிக்காய், கீழே ஊதா நிறப் பட்டை",
+                "en": "A purple brinjal, with a purple colour bar below"
+              }
+            },
+            "audio": {
+              "file": "paars.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-14-days-of-the-week",
+        "order": 14,
+        "title": {
+          "ta": "வாரத்தின் நாள்கள்",
+          "en": "Days of the week"
+        },
+        "intro": {
+          "ta": "திங்கள் முதல் ஞாயிறு வரை, வார இறுதியும்.",
+          "en": "Monday to Sunday, and the weekend."
+        },
+        "items": [
+          {
+            "id": "maandag",
+            "kind": "word",
+            "dutch": "maandag",
+            "meaning": {
+              "ta": "திங்கட்கிழமை",
+              "en": "Monday"
+            },
+            "pronunciation": {
+              "ta": "மான்டாஃக்",
+              "latin": "MAHN-dahkh"
+            },
+            "tip": {
+              "ta": "\"maan\" என்றால் நிலா. கிழமைகளின் பெயர்கள் சிறிய எழுத்தில் தொடங்கும்.",
+              "en": "\"maan\" means moon. Days are written with a small letter."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"14\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#0B5D5E\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"25\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">M</text><rect x=\"39\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"50\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">D</text><rect x=\"64\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"75\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">W</text><rect x=\"89\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"100\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">D</text><rect x=\"114\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"125\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">V</text><rect x=\"139\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"150\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">Z</text><rect x=\"164\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"175\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">Z</text><path d=\"M16 44 H34 L25 60 Z\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "ஏழு நாள் வாரம், முதல் நாள் குறிக்கப்பட்டுள்ளது",
+                "en": "A week of seven days with the first day marked"
+              }
+            },
+            "audio": {
+              "file": "maandag.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "dinsdag",
+            "kind": "word",
+            "dutch": "dinsdag",
+            "meaning": {
+              "ta": "செவ்வாய்க்கிழமை",
+              "en": "Tuesday"
+            },
+            "pronunciation": {
+              "ta": "டின்ஸ்டாஃக்",
+              "latin": "DINS-dahkh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"14\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"25\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">M</text><rect x=\"39\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#0B5D5E\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"50\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">D</text><rect x=\"64\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"75\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">W</text><rect x=\"89\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"100\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">D</text><rect x=\"114\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"125\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">V</text><rect x=\"139\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"150\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">Z</text><rect x=\"164\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"175\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">Z</text><path d=\"M41 44 H59 L50 60 Z\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "ஏழு நாள் வாரம், இரண்டாவது நாள் குறிக்கப்பட்டுள்ளது",
+                "en": "A week of seven days with the second day marked"
+              }
+            },
+            "audio": {
+              "file": "dinsdag.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "woensdag",
+            "kind": "word",
+            "dutch": "woensdag",
+            "meaning": {
+              "ta": "புதன்கிழமை",
+              "en": "Wednesday"
+            },
+            "pronunciation": {
+              "ta": "வூன்ஸ்டாஃக்",
+              "latin": "VOONS-dahkh"
+            },
+            "tip": {
+              "ta": "புதன்கிழமை மதியம் பல டச்சுக் குழந்தைகளுக்குப் பள்ளி இல்லை.",
+              "en": "Many Dutch children have the afternoon off on Wednesday."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"14\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"25\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">M</text><rect x=\"39\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"50\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">D</text><rect x=\"64\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#0B5D5E\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"75\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">W</text><rect x=\"89\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"100\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">D</text><rect x=\"114\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"125\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">V</text><rect x=\"139\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"150\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">Z</text><rect x=\"164\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"175\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">Z</text><path d=\"M66 44 H84 L75 60 Z\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "ஏழு நாள் வாரம், மூன்றாவது நாள் குறிக்கப்பட்டுள்ளது",
+                "en": "A week of seven days with the third day marked"
+              }
+            },
+            "audio": {
+              "file": "woensdag.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "donderdag",
+            "kind": "word",
+            "dutch": "donderdag",
+            "meaning": {
+              "ta": "வியாழக்கிழமை",
+              "en": "Thursday"
+            },
+            "pronunciation": {
+              "ta": "டொன்டெர்டாஃக்",
+              "latin": "DON-der-dahkh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"14\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"25\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">M</text><rect x=\"39\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"50\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">D</text><rect x=\"64\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"75\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">W</text><rect x=\"89\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#0B5D5E\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"100\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">D</text><rect x=\"114\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"125\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">V</text><rect x=\"139\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"150\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">Z</text><rect x=\"164\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"175\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">Z</text><path d=\"M91 44 H109 L100 60 Z\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "ஏழு நாள் வாரம், நான்காவது நாள் குறிக்கப்பட்டுள்ளது",
+                "en": "A week of seven days with the fourth day marked"
+              }
+            },
+            "audio": {
+              "file": "donderdag.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "vrijdag",
+            "kind": "word",
+            "dutch": "vrijdag",
+            "meaning": {
+              "ta": "வெள்ளிக்கிழமை",
+              "en": "Friday"
+            },
+            "pronunciation": {
+              "ta": "ஃப்ரேய்டாஃக்",
+              "latin": "VRAY-dahkh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"14\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"25\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">M</text><rect x=\"39\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"50\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">D</text><rect x=\"64\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"75\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">W</text><rect x=\"89\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"100\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">D</text><rect x=\"114\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#0B5D5E\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"125\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">V</text><rect x=\"139\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"150\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">Z</text><rect x=\"164\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"175\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">Z</text><path d=\"M116 44 H134 L125 60 Z\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "ஏழு நாள் வாரம், ஐந்தாவது நாள் குறிக்கப்பட்டுள்ளது",
+                "en": "A week of seven days with the fifth day marked"
+              }
+            },
+            "audio": {
+              "file": "vrijdag.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "zaterdag",
+            "kind": "word",
+            "dutch": "zaterdag",
+            "meaning": {
+              "ta": "சனிக்கிழமை",
+              "en": "Saturday"
+            },
+            "pronunciation": {
+              "ta": "ஸாடெர்டாஃக்",
+              "latin": "ZAH-ter-dahkh"
+            },
+            "tip": {
+              "ta": "சனிக்கிழமை கடைகளுக்கும் சந்தைக்கும் போகும் பெரிய நாள்.",
+              "en": "Saturday is a big shopping and market day."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"14\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"25\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">M</text><rect x=\"39\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"50\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">D</text><rect x=\"64\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"75\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">W</text><rect x=\"89\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"100\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">D</text><rect x=\"114\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"125\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">V</text><rect x=\"139\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#0B5D5E\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"150\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">Z</text><rect x=\"164\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"175\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">Z</text><path d=\"M141 44 H159 L150 60 Z\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "ஏழு நாள் வாரம், ஆறாவது நாள் குறிக்கப்பட்டுள்ளது",
+                "en": "A week of seven days with the sixth day marked"
+              }
+            },
+            "audio": {
+              "file": "zaterdag.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "zondag",
+            "kind": "word",
+            "dutch": "zondag",
+            "meaning": {
+              "ta": "ஞாயிற்றுக்கிழமை",
+              "en": "Sunday"
+            },
+            "pronunciation": {
+              "ta": "ஸொன்டாஃக்",
+              "latin": "ZON-dahkh"
+            },
+            "tip": {
+              "ta": "\"zon\" என்றால் சூரியன். ஞாயிறன்று பல கடைகள் தாமதமாகத் திறக்கும் அல்லது மூடியிருக்கும்.",
+              "en": "\"zon\" means sun. Many shops open late or stay closed on Sunday."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"14\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"25\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">M</text><rect x=\"39\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"50\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">D</text><rect x=\"64\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"75\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">W</text><rect x=\"89\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"100\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">D</text><rect x=\"114\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"125\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">V</text><rect x=\"139\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"150\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">Z</text><rect x=\"164\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#D32F2F\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"175\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">Z</text><path d=\"M166 44 H184 L175 60 Z\" fill=\"#F26A1B\"/><path d=\"M116.0 166.0 L123.0 166.0 M111.3 177.3 L116.3 182.3 M100.0 182.0 L100.0 189.0 M88.7 177.3 L83.7 182.3 M84.0 166.0 L77.0 166.0 M88.7 154.7 L83.7 149.7 M100.0 150.0 L100.0 143.0 M111.3 154.7 L116.3 149.7 \" stroke=\"#FF9800\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"166\" r=\"10\" fill=\"#FFC107\"/></svg>",
+              "alt": {
+                "ta": "ஏழு நாள் வாரம், ஏழாவது நாள் குறிக்கப்பட்டுள்ளது",
+                "en": "A week of seven days with the seventh day marked"
+              }
+            },
+            "audio": {
+              "file": "zondag.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "weekend",
+            "kind": "word",
+            "dutch": "het weekend",
+            "meaning": {
+              "ta": "வார இறுதி (சனி, ஞாயிறு)",
+              "en": "the weekend"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் வீகென்ட்",
+              "latin": "ut VEE-kent"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"14\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"25\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">M</text><rect x=\"39\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"50\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">D</text><rect x=\"64\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"75\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">W</text><rect x=\"89\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"100\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">D</text><rect x=\"114\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"125\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">V</text><rect x=\"139\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#0B5D5E\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"150\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">Z</text><rect x=\"164\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#D32F2F\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"175\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">Z</text><path d=\"M141 44 H159 L150 60 Z\" fill=\"#F26A1B\"/><path d=\"M166 44 H184 L175 60 Z\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "ஏழு நாள் வாரம், சனியும் ஞாயிறும் குறிக்கப்பட்டுள்ளன",
+                "en": "A week of seven days with Saturday and Sunday marked"
+              }
+            },
+            "audio": {
+              "file": "weekend.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-15-today-and-tomorrow",
+        "order": 15,
+        "title": {
+          "ta": "இன்றும் நாளையும்",
+          "en": "Today and tomorrow"
+        },
+        "intro": {
+          "ta": "நேற்று, இன்று, நாளை, ஒரு நாளின் பகுதிகள்.",
+          "en": "Yesterday, today, tomorrow and the parts of the day."
+        },
+        "items": [
+          {
+            "id": "vandaag",
+            "kind": "word",
+            "dutch": "vandaag",
+            "meaning": {
+              "ta": "இன்று",
+              "en": "today"
+            },
+            "pronunciation": {
+              "ta": "ஃபன்டாஃக்",
+              "latin": "vahn-DAHKH"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><rect x=\"12\" y=\"50\" width=\"48\" height=\"56\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M12 62 A12 12 0 0 1 24 50 H48 A12 12 0 0 1 60 62 V80 H12 Z\" fill=\"#B0BEC5\"/><circle cx=\"26.4\" cy=\"56\" r=\"4\" fill=\"#616161\"/><circle cx=\"45.599999999999994\" cy=\"56\" r=\"4\" fill=\"#616161\"/><text x=\"36\" y=\"100.92\" font-size=\"22\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#78909C\">14</text><rect x=\"68\" y=\"34\" width=\"64\" height=\"74\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M68 46 A12 12 0 0 1 80 34 H120 A12 12 0 0 1 132 46 V64 H68 Z\" fill=\"#F26A1B\"/><circle cx=\"87.2\" cy=\"40\" r=\"4\" fill=\"#616161\"/><circle cx=\"112.8\" cy=\"40\" r=\"4\" fill=\"#616161\"/><text x=\"100\" y=\"96.8\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">15</text><rect x=\"140\" y=\"50\" width=\"48\" height=\"56\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M140 62 A12 12 0 0 1 152 50 H176 A12 12 0 0 1 188 62 V80 H140 Z\" fill=\"#B0BEC5\"/><circle cx=\"154.4\" cy=\"56\" r=\"4\" fill=\"#616161\"/><circle cx=\"173.6\" cy=\"56\" r=\"4\" fill=\"#616161\"/><text x=\"164\" y=\"100.92\" font-size=\"22\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#78909C\">16</text><g transform=\"translate(100 144) scale(0.42)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><path d=\"M100 122 L94 114 H106 Z\" fill=\"#0B5D5E\"/></svg>",
+              "alt": {
+                "ta": "மூன்று நாட்காட்டி நாள்கள், நடுவில் உள்ள இன்றைய நாள் பெரிதாக",
+                "en": "Three calendar days with the middle one, today, made big"
+              }
+            },
+            "audio": {
+              "file": "vandaag.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "morgen",
+            "kind": "word",
+            "dutch": "morgen",
+            "meaning": {
+              "ta": "நாளை",
+              "en": "tomorrow"
+            },
+            "pronunciation": {
+              "ta": "மோர்ஃகென்",
+              "latin": "MOR-khun"
+            },
+            "tip": {
+              "ta": "\"de morgen\" என்றால் \"காலை\" என்றும் பொருள் உண்டு.",
+              "en": "\"de morgen\" can also mean \"the morning\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><rect x=\"12\" y=\"50\" width=\"48\" height=\"56\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M12 62 A12 12 0 0 1 24 50 H48 A12 12 0 0 1 60 62 V80 H12 Z\" fill=\"#B0BEC5\"/><circle cx=\"26.4\" cy=\"56\" r=\"4\" fill=\"#616161\"/><circle cx=\"45.599999999999994\" cy=\"56\" r=\"4\" fill=\"#616161\"/><text x=\"36\" y=\"100.92\" font-size=\"22\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#78909C\">14</text><rect x=\"76\" y=\"50\" width=\"48\" height=\"56\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M76 62 A12 12 0 0 1 88 50 H112 A12 12 0 0 1 124 62 V80 H76 Z\" fill=\"#B0BEC5\"/><circle cx=\"90.4\" cy=\"56\" r=\"4\" fill=\"#616161\"/><circle cx=\"109.6\" cy=\"56\" r=\"4\" fill=\"#616161\"/><text x=\"100\" y=\"100.92\" font-size=\"22\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#78909C\">15</text><rect x=\"132\" y=\"34\" width=\"64\" height=\"74\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M132 46 A12 12 0 0 1 144 34 H184 A12 12 0 0 1 196 46 V64 H132 Z\" fill=\"#F26A1B\"/><circle cx=\"151.2\" cy=\"40\" r=\"4\" fill=\"#616161\"/><circle cx=\"176.8\" cy=\"40\" r=\"4\" fill=\"#616161\"/><text x=\"164\" y=\"96.8\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">16</text><g transform=\"translate(100 144) scale(0.42)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><path d=\"M100 122 L94 114 H106 Z\" fill=\"#0B5D5E\"/></svg>",
+              "alt": {
+                "ta": "மூன்று நாட்காட்டி நாள்கள், கடைசியில் உள்ள நாளைய நாள் பெரிதாக",
+                "en": "Three calendar days with the last one, tomorrow, made big"
+              }
+            },
+            "audio": {
+              "file": "morgen.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "gisteren",
+            "kind": "word",
+            "dutch": "gisteren",
+            "meaning": {
+              "ta": "நேற்று",
+              "en": "yesterday"
+            },
+            "pronunciation": {
+              "ta": "ஃகிஸ்டெரென்",
+              "latin": "KHIS-tuh-run"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><rect x=\"4\" y=\"34\" width=\"64\" height=\"74\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M4 46 A12 12 0 0 1 16 34 H56 A12 12 0 0 1 68 46 V64 H4 Z\" fill=\"#F26A1B\"/><circle cx=\"23.2\" cy=\"40\" r=\"4\" fill=\"#616161\"/><circle cx=\"48.8\" cy=\"40\" r=\"4\" fill=\"#616161\"/><text x=\"36\" y=\"96.8\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">14</text><rect x=\"76\" y=\"50\" width=\"48\" height=\"56\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M76 62 A12 12 0 0 1 88 50 H112 A12 12 0 0 1 124 62 V80 H76 Z\" fill=\"#B0BEC5\"/><circle cx=\"90.4\" cy=\"56\" r=\"4\" fill=\"#616161\"/><circle cx=\"109.6\" cy=\"56\" r=\"4\" fill=\"#616161\"/><text x=\"100\" y=\"100.92\" font-size=\"22\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#78909C\">15</text><rect x=\"140\" y=\"50\" width=\"48\" height=\"56\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M140 62 A12 12 0 0 1 152 50 H176 A12 12 0 0 1 188 62 V80 H140 Z\" fill=\"#B0BEC5\"/><circle cx=\"154.4\" cy=\"56\" r=\"4\" fill=\"#616161\"/><circle cx=\"173.6\" cy=\"56\" r=\"4\" fill=\"#616161\"/><text x=\"164\" y=\"100.92\" font-size=\"22\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#78909C\">16</text><g transform=\"translate(100 144) scale(0.42)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><path d=\"M100 122 L94 114 H106 Z\" fill=\"#0B5D5E\"/></svg>",
+              "alt": {
+                "ta": "மூன்று நாட்காட்டி நாள்கள், முதலில் உள்ள நேற்றைய நாள் பெரிதாக",
+                "en": "Three calendar days with the first one, yesterday, made big"
+              }
+            },
+            "audio": {
+              "file": "gisteren.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "nu",
+            "kind": "word",
+            "dutch": "nu",
+            "meaning": {
+              "ta": "இப்போது",
+              "en": "now"
+            },
+            "pronunciation": {
+              "ta": "நூ",
+              "latin": "nuu"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(64 84) scale(1)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L38 20\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"20\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><circle cx=\"140\" cy=\"74\" r=\"42\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"6\"/><path d=\"M140.0 39.6 L140.0 35.4 M157.2 44.2 L159.3 40.5 M169.8 56.8 L173.5 54.7 M174.4 74.0 L178.6 74.0 M169.8 91.2 L173.5 93.3 M157.2 103.8 L159.3 107.5 M140.0 108.4 L140.0 112.6 M122.8 103.8 L120.7 107.5 M110.2 91.2 L106.5 93.3 M105.6 74.0 L101.4 74.0 M110.2 56.8 L106.5 54.7 M122.8 44.2 L120.7 40.5 \" stroke=\"#14262A\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"140.0\" y=\"50.5\" font-size=\"10.08\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">12</text><text x=\"167.7\" y=\"78.2\" font-size=\"10.08\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">3</text><text x=\"140.0\" y=\"105.9\" font-size=\"10.08\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">6</text><text x=\"112.3\" y=\"78.2\" font-size=\"10.08\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">9</text><path d=\"M140 74 L123.5 62.4\" stroke=\"#14262A\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M140 74 L166.2 58.9\" stroke=\"#F26A1B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"74\" r=\"5\" fill=\"#14262A\"/></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் கடிகாரத்தைச் சுட்டிக்காட்டுகிறார்: இப்போது",
+                "en": "A woman points at a clock: now"
+              }
+            },
+            "audio": {
+              "file": "nu.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ochtend",
+            "kind": "word",
+            "dutch": "de ochtend",
+            "meaning": {
+              "ta": "காலை",
+              "en": "the morning"
+            },
+            "pronunciation": {
+              "ta": "டெ ஒஃக்டென்ட்",
+              "latin": "duh OKH-tunt"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFE0B2\"/><path d=\"M64.0 120.0 L71.0 120.0 M57.0 137.0 L61.9 141.9 M40.0 144.0 L40.0 151.0 M23.0 137.0 L18.1 141.9 M16.0 120.0 L9.0 120.0 M23.0 103.0 L18.1 98.1 M40.0 96.0 L40.0 89.0 M57.0 103.0 L61.9 98.1 \" stroke=\"#FF9800\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"120\" r=\"18\" fill=\"#FFC107\"/><path d=\"M0 150 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#6FAE62\"/><g transform=\"translate(100 132) scale(0.8)\"><path d=\"M-46 0 L0 -26 L46 0 Z\" fill=\"#C0502A\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"44\" fill=\"#F6E3BF\"/><rect x=\"-9\" y=\"12\" width=\"18\" height=\"32\" fill=\"#7A4A23\"/><rect x=\"-30\" y=\"10\" width=\"14\" height=\"12\" fill=\"#3B6E8F\"/><rect x=\"16\" y=\"10\" width=\"14\" height=\"12\" fill=\"#3B6E8F\"/></g></svg>",
+              "alt": {
+                "ta": "கிராம வீட்டின் மேல் சூரியன் உதிக்கிறது",
+                "en": "The sun rises over a village house"
+              }
+            },
+            "audio": {
+              "file": "ochtend.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "middag",
+            "kind": "word",
+            "dutch": "de middag",
+            "meaning": {
+              "ta": "மதியம்",
+              "en": "the afternoon"
+            },
+            "pronunciation": {
+              "ta": "டெ மிடாஃக்",
+              "latin": "duh MID-ahkh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#B3E5FC\"/><path d=\"M126.0 40.0 L133.0 40.0 M118.4 58.4 L123.3 63.3 M100.0 66.0 L100.0 73.0 M81.6 58.4 L76.7 63.3 M74.0 40.0 L67.0 40.0 M81.6 21.6 L76.7 16.7 M100.0 14.0 L100.0 7.0 M118.4 21.6 L123.3 16.7 \" stroke=\"#FF9800\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"40\" r=\"20\" fill=\"#FFC107\"/><path d=\"M0 150 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#6FAE62\"/><g transform=\"translate(100 132) scale(0.8)\"><path d=\"M-46 0 L0 -26 L46 0 Z\" fill=\"#C0502A\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"44\" fill=\"#F6E3BF\"/><rect x=\"-9\" y=\"12\" width=\"18\" height=\"32\" fill=\"#7A4A23\"/><rect x=\"-30\" y=\"10\" width=\"14\" height=\"12\" fill=\"#3B6E8F\"/><rect x=\"16\" y=\"10\" width=\"14\" height=\"12\" fill=\"#3B6E8F\"/></g></svg>",
+              "alt": {
+                "ta": "கிராம வீட்டின் மேல் சூரியன் உச்சியில் இருக்கிறது",
+                "en": "The sun is high above a village house"
+              }
+            },
+            "audio": {
+              "file": "middag.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "avond",
+            "kind": "word",
+            "dutch": "de avond",
+            "meaning": {
+              "ta": "மாலை",
+              "en": "the evening"
+            },
+            "pronunciation": {
+              "ta": "டெ ஆஃபொன்ட்",
+              "latin": "duh AH-vont"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFAB91\"/><circle cx=\"160\" cy=\"124\" r=\"20\" fill=\"#FF7043\"/><path d=\"M0 150 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#6FAE62\"/><g transform=\"translate(100 132) scale(0.8)\"><path d=\"M-46 0 L0 -26 L46 0 Z\" fill=\"#C0502A\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"44\" fill=\"#F6E3BF\"/><rect x=\"-9\" y=\"12\" width=\"18\" height=\"32\" fill=\"#7A4A23\"/><rect x=\"-30\" y=\"10\" width=\"14\" height=\"12\" fill=\"#3B6E8F\"/><rect x=\"16\" y=\"10\" width=\"14\" height=\"12\" fill=\"#3B6E8F\"/></g></svg>",
+              "alt": {
+                "ta": "ஆரஞ்சு வானில் கிராம வீட்டின் பின்னால் சூரியன் மறைகிறது",
+                "en": "The sun sets in an orange sky behind a village house"
+              }
+            },
+            "audio": {
+              "file": "avond.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "nacht",
+            "kind": "word",
+            "dutch": "de nacht",
+            "meaning": {
+              "ta": "இரவு",
+              "en": "the night"
+            },
+            "pronunciation": {
+              "ta": "டெ நஃக்ட்",
+              "latin": "duh NAHKHT"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#1E2A4A\"/><path d=\"M150 24 A20 20 0 1 0 170 52 A16 16 0 1 1 150 24 Z\" fill=\"#FFF3C4\"/><circle cx=\"30\" cy=\"30\" r=\"2\" fill=\"#FFF3C4\"/><circle cx=\"70\" cy=\"50\" r=\"2\" fill=\"#FFF3C4\"/><circle cx=\"110\" cy=\"24\" r=\"2\" fill=\"#FFF3C4\"/><circle cx=\"40\" cy=\"84\" r=\"2\" fill=\"#FFF3C4\"/><circle cx=\"176\" cy=\"96\" r=\"2\" fill=\"#FFF3C4\"/><path d=\"M0 150 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#2E4A3A\"/><g transform=\"translate(100 132) scale(0.8)\"><path d=\"M-46 0 L0 -26 L46 0 Z\" fill=\"#C0502A\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"44\" fill=\"#F6E3BF\"/><rect x=\"-9\" y=\"12\" width=\"18\" height=\"32\" fill=\"#7A4A23\"/><rect x=\"-30\" y=\"10\" width=\"14\" height=\"12\" fill=\"#3B6E8F\"/><rect x=\"16\" y=\"10\" width=\"14\" height=\"12\" fill=\"#3B6E8F\"/></g></svg>",
+              "alt": {
+                "ta": "கிராம வீட்டின் மேல் நிலாவும் நட்சத்திரங்களும்",
+                "en": "The moon and stars above a village house"
+              }
+            },
+            "audio": {
+              "file": "nacht.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "week",
+            "kind": "word",
+            "dutch": "de week",
+            "meaning": {
+              "ta": "வாரம்",
+              "en": "the week"
+            },
+            "pronunciation": {
+              "ta": "டெ வேக்",
+              "latin": "duh VAYK"
+            },
+            "tip": {
+              "ta": "\"ee\" என்பது நீண்ட \"ஏ\" ஒலி.",
+              "en": "\"ee\" sounds like a long \"ay\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"14\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#0B5D5E\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"25\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">M</text><rect x=\"39\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#0B5D5E\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"50\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">D</text><rect x=\"64\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#0B5D5E\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"75\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">W</text><rect x=\"89\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#0B5D5E\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"100\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">D</text><rect x=\"114\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#0B5D5E\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"125\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">V</text><rect x=\"139\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#0B5D5E\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"150\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">Z</text><rect x=\"164\" y=\"64\" width=\"22\" height=\"80\" rx=\"6\" fill=\"#D32F2F\" stroke=\"#90A4AE\" stroke-width=\"2\"/><text x=\"175\" y=\"111\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">Z</text></svg>",
+              "alt": {
+                "ta": "வாரத்தின் ஏழு நாள்களும் குறிக்கப்பட்டுள்ளன",
+                "en": "All seven days of the week marked"
+              }
+            },
+            "audio": {
+              "file": "week.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-16-telling-the-time",
+        "order": 16,
+        "title": {
+          "ta": "நேரம் சொல்வது",
+          "en": "Telling the time"
+        },
+        "intro": {
+          "ta": "மணி கேட்கவும் கடிகாரம் பார்க்கவும் கற்போம்.",
+          "en": "Ask the time and read the clock."
+        },
+        "items": [
+          {
+            "id": "hoe-laat-is-het",
+            "kind": "sentence",
+            "dutch": "Hoe laat is het?",
+            "meaning": {
+              "ta": "மணி என்ன?",
+              "en": "What time is it?"
+            },
+            "pronunciation": {
+              "ta": "ஹூ லாட் இஸ் ஹெட்?",
+              "latin": "hoo LAHT is ut?"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(56 84) scale(1)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#2F6FB3\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#33415C\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#F1C27D\"/><path d=\"M-12 22 L-18 52\" stroke=\"#F1C27D\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#F1C27D\"/><path d=\"M12 22 L38 20\" stroke=\"#F1C27D\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"20\" r=\"5\" fill=\"#F1C27D\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#F1C27D\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#E6B84F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-5 8 H5\" stroke=\"#14262A\" stroke-width=\"2\" stroke-linecap=\"round\"/></g><circle cx=\"140\" cy=\"76\" r=\"40\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"6\"/><path d=\"M140.0 43.2 L140.0 39.2 M156.4 47.6 L158.4 44.1 M168.4 59.6 L171.9 57.6 M172.8 76.0 L176.8 76.0 M168.4 92.4 L171.9 94.4 M156.4 104.4 L158.4 107.9 M140.0 108.8 L140.0 112.8 M123.6 104.4 L121.6 107.9 M111.6 92.4 L108.1 94.4 M107.2 76.0 L103.2 76.0 M111.6 59.6 L108.1 57.6 M123.6 47.6 L121.6 44.1 \" stroke=\"#14262A\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"140.0\" y=\"53.6\" font-size=\"9.6\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">12</text><text x=\"166.4\" y=\"80.0\" font-size=\"9.6\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">3</text><text x=\"140.0\" y=\"106.4\" font-size=\"9.6\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">6</text><text x=\"113.6\" y=\"80.0\" font-size=\"9.6\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">9</text><path d=\"M140 76 L127.7 90.7\" stroke=\"#14262A\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M140 76 L164.9 90.4\" stroke=\"#F26A1B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"76\" r=\"5\" fill=\"#14262A\"/><text x=\"178\" y=\"40\" font-size=\"30\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#F26A1B\">?</text></svg>",
+              "alt": {
+                "ta": "ஒருவர் கடிகாரத்தைப் பார்த்து மணி என்ன என்று யோசிக்கிறார்",
+                "en": "A man looks at a clock and wonders what time it is"
+              }
+            },
+            "audio": {
+              "file": "hoe-laat-is-het.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "het-is-een-uur",
+            "kind": "sentence",
+            "dutch": "Het is één uur.",
+            "meaning": {
+              "ta": "மணி ஒன்று.",
+              "en": "It is one o'clock."
+            },
+            "pronunciation": {
+              "ta": "ஹெட் இஸ் ஏன் ஊர்.",
+              "latin": "ut is AYN uur"
+            },
+            "tip": {
+              "ta": "\"uur\" என்றால் \"மணி\".",
+              "en": "\"uur\" means \"o'clock\" or \"hour\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><circle cx=\"100\" cy=\"100\" r=\"74\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"6\"/><path d=\"M100.0 39.3 L100.0 31.9 M130.3 47.4 L134.0 41.0 M152.6 69.7 L159.0 66.0 M160.7 100.0 L168.1 100.0 M152.6 130.3 L159.0 134.0 M130.3 152.6 L134.0 159.0 M100.0 160.7 L100.0 168.1 M69.7 152.6 L66.0 159.0 M47.4 130.3 L41.0 134.0 M39.3 100.0 L31.9 100.0 M47.4 69.7 L41.0 66.0 M69.7 47.4 L66.0 41.0 \" stroke=\"#14262A\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"58.6\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">12</text><text x=\"148.8\" y=\"107.4\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">3</text><text x=\"100.0\" y=\"156.2\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">6</text><text x=\"51.2\" y=\"107.4\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">9</text><path d=\"M100 100 L117.8 69.2\" stroke=\"#14262A\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M100 100 L100.0 46.7\" stroke=\"#F26A1B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"5\" fill=\"#14262A\"/></svg>",
+              "alt": {
+                "ta": "ஒரு மணி காட்டும் கடிகாரம்",
+                "en": "A clock showing one o'clock"
+              }
+            },
+            "audio": {
+              "file": "het-is-een-uur.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "het-is-drie-uur",
+            "kind": "sentence",
+            "dutch": "Het is drie uur.",
+            "meaning": {
+              "ta": "மணி மூன்று.",
+              "en": "It is three o'clock."
+            },
+            "pronunciation": {
+              "ta": "ஹெட் இஸ் ட்ரீ ஊர்.",
+              "latin": "ut is DREE uur"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><circle cx=\"100\" cy=\"100\" r=\"74\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"6\"/><path d=\"M100.0 39.3 L100.0 31.9 M130.3 47.4 L134.0 41.0 M152.6 69.7 L159.0 66.0 M160.7 100.0 L168.1 100.0 M152.6 130.3 L159.0 134.0 M130.3 152.6 L134.0 159.0 M100.0 160.7 L100.0 168.1 M69.7 152.6 L66.0 159.0 M47.4 130.3 L41.0 134.0 M39.3 100.0 L31.9 100.0 M47.4 69.7 L41.0 66.0 M69.7 47.4 L66.0 41.0 \" stroke=\"#14262A\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"58.6\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">12</text><text x=\"148.8\" y=\"107.4\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">3</text><text x=\"100.0\" y=\"156.2\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">6</text><text x=\"51.2\" y=\"107.4\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">9</text><path d=\"M100 100 L135.5 100.0\" stroke=\"#14262A\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M100 100 L100.0 46.7\" stroke=\"#F26A1B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"5\" fill=\"#14262A\"/></svg>",
+              "alt": {
+                "ta": "மூன்று மணி காட்டும் கடிகாரம்",
+                "en": "A clock showing three o'clock"
+              }
+            },
+            "audio": {
+              "file": "het-is-drie-uur.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "kwart-over-drie",
+            "kind": "phrase",
+            "dutch": "kwart over drie",
+            "meaning": {
+              "ta": "மூன்றே கால் (3:15)",
+              "en": "quarter past three (3:15)"
+            },
+            "pronunciation": {
+              "ta": "க்வர்ட் ஓஃபெர் ட்ரீ",
+              "latin": "kvart OH-ver DREE"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><path d=\"M100.0 16.0 A84 84 0 0 1 184.0 100.0\" stroke=\"#F26A1B\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"74\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"6\"/><path d=\"M100.0 39.3 L100.0 31.9 M130.3 47.4 L134.0 41.0 M152.6 69.7 L159.0 66.0 M160.7 100.0 L168.1 100.0 M152.6 130.3 L159.0 134.0 M130.3 152.6 L134.0 159.0 M100.0 160.7 L100.0 168.1 M69.7 152.6 L66.0 159.0 M47.4 130.3 L41.0 134.0 M39.3 100.0 L31.9 100.0 M47.4 69.7 L41.0 66.0 M69.7 47.4 L66.0 41.0 \" stroke=\"#14262A\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"58.6\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">12</text><text x=\"148.8\" y=\"107.4\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">3</text><text x=\"100.0\" y=\"156.2\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">6</text><text x=\"51.2\" y=\"107.4\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">9</text><path d=\"M100 100 L135.2 104.6\" stroke=\"#14262A\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M100 100 L153.3 100.0\" stroke=\"#F26A1B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"5\" fill=\"#14262A\"/></svg>",
+              "alt": {
+                "ta": "மூன்றே கால் காட்டும் கடிகாரம், கால் பகுதி குறிக்கப்பட்டுள்ளது",
+                "en": "A clock showing quarter past three, a quarter of the face marked"
+              }
+            },
+            "audio": {
+              "file": "kwart-over-drie.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "half-vier",
+            "kind": "phrase",
+            "dutch": "half vier",
+            "meaning": {
+              "ta": "மூன்றரை (3:30)",
+              "en": "half past three (3:30)"
+            },
+            "pronunciation": {
+              "ta": "ஹல்ஃப் ஃபீர்",
+              "latin": "hahlf VEER"
+            },
+            "tip": {
+              "ta": "கவனம்: 3:30 க்கு டச்சில் \"half vier\" (அரை நான்கு) என்பார்கள். நான்கு மணிக்கு அரை மணி நேரம் முன்பு என்று பொருள்.",
+              "en": "Careful: Dutch says \"half four\" for 3:30. It means half an hour before four."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><path d=\"M100.0 16.0 A84 84 0 0 1 100.0 184.0\" stroke=\"#F26A1B\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"74\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"6\"/><path d=\"M100.0 39.3 L100.0 31.9 M130.3 47.4 L134.0 41.0 M152.6 69.7 L159.0 66.0 M160.7 100.0 L168.1 100.0 M152.6 130.3 L159.0 134.0 M130.3 152.6 L134.0 159.0 M100.0 160.7 L100.0 168.1 M69.7 152.6 L66.0 159.0 M47.4 130.3 L41.0 134.0 M39.3 100.0 L31.9 100.0 M47.4 69.7 L41.0 66.0 M69.7 47.4 L66.0 41.0 \" stroke=\"#14262A\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"58.6\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">12</text><text x=\"148.8\" y=\"107.4\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">3</text><text x=\"100.0\" y=\"156.2\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">6</text><text x=\"51.2\" y=\"107.4\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">9</text><path d=\"M100 100 L134.3 109.2\" stroke=\"#14262A\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M100 100 L100.0 153.3\" stroke=\"#F26A1B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"5\" fill=\"#14262A\"/></svg>",
+              "alt": {
+                "ta": "மூன்றரை மணி காட்டும் கடிகாரம்",
+                "en": "A clock showing half past three"
+              }
+            },
+            "audio": {
+              "file": "half-vier.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "kwart-voor-vier",
+            "kind": "phrase",
+            "dutch": "kwart voor vier",
+            "meaning": {
+              "ta": "நான்குக்குக் கால் குறைவு (3:45)",
+              "en": "quarter to four (3:45)"
+            },
+            "pronunciation": {
+              "ta": "க்வர்ட் ஃபோர் ஃபீர்",
+              "latin": "kvart vohr VEER"
+            },
+            "tip": {
+              "ta": "\"over\" என்றால் \"கடந்து\", \"voor\" என்றால் \"முன்பு\".",
+              "en": "\"over\" means \"past\" and \"voor\" means \"to\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><path d=\"M16.0 100.0 A84 84 0 0 1 100.0 16.0\" stroke=\"#F26A1B\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"74\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"6\"/><path d=\"M100.0 39.3 L100.0 31.9 M130.3 47.4 L134.0 41.0 M152.6 69.7 L159.0 66.0 M160.7 100.0 L168.1 100.0 M152.6 130.3 L159.0 134.0 M130.3 152.6 L134.0 159.0 M100.0 160.7 L100.0 168.1 M69.7 152.6 L66.0 159.0 M47.4 130.3 L41.0 134.0 M39.3 100.0 L31.9 100.0 M47.4 69.7 L41.0 66.0 M69.7 47.4 L66.0 41.0 \" stroke=\"#14262A\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"58.6\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">12</text><text x=\"148.8\" y=\"107.4\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">3</text><text x=\"100.0\" y=\"156.2\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">6</text><text x=\"51.2\" y=\"107.4\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">9</text><path d=\"M100 100 L132.8 113.6\" stroke=\"#14262A\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M100 100 L46.7 100.0\" stroke=\"#F26A1B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"5\" fill=\"#14262A\"/></svg>",
+              "alt": {
+                "ta": "நான்குக்குக் கால் குறைவு காட்டும் கடிகாரம்",
+                "en": "A clock showing quarter to four"
+              }
+            },
+            "audio": {
+              "file": "kwart-voor-vier.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "het-uur",
+            "kind": "word",
+            "dutch": "het uur",
+            "meaning": {
+              "ta": "மணி நேரம்",
+              "en": "the hour"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ஊர்",
+              "latin": "ut UUR"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><circle cx=\"100\" cy=\"100\" r=\"84\" fill=\"none\" stroke=\"#F26A1B\" stroke-width=\"8\"/><circle cx=\"100\" cy=\"100\" r=\"74\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"6\"/><path d=\"M100.0 39.3 L100.0 31.9 M130.3 47.4 L134.0 41.0 M152.6 69.7 L159.0 66.0 M160.7 100.0 L168.1 100.0 M152.6 130.3 L159.0 134.0 M130.3 152.6 L134.0 159.0 M100.0 160.7 L100.0 168.1 M69.7 152.6 L66.0 159.0 M47.4 130.3 L41.0 134.0 M39.3 100.0 L31.9 100.0 M47.4 69.7 L41.0 66.0 M69.7 47.4 L66.0 41.0 \" stroke=\"#14262A\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"58.6\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">12</text><text x=\"148.8\" y=\"107.4\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">3</text><text x=\"100.0\" y=\"156.2\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">6</text><text x=\"51.2\" y=\"107.4\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">9</text><path d=\"M100 100 L100.0 64.5\" stroke=\"#14262A\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M100 100 L100.0 46.7\" stroke=\"#F26A1B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"5\" fill=\"#14262A\"/></svg>",
+              "alt": {
+                "ta": "முழு வட்டம் குறிக்கப்பட்ட கடிகாரம்: ஒரு மணி நேரம்",
+                "en": "A clock with a full circle marked: one hour"
+              }
+            },
+            "audio": {
+              "file": "het-uur.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "minuut",
+            "kind": "word",
+            "dutch": "de minuut",
+            "meaning": {
+              "ta": "நிமிடம்",
+              "en": "the minute"
+            },
+            "pronunciation": {
+              "ta": "டெ மினூட்",
+              "latin": "duh mee-NUUT"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M100.0 16.0 A84 84 0 0 1 114.0 17.2\" stroke=\"#F26A1B\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"74\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"6\"/><path d=\"M100.0 39.3 L100.0 31.9 M130.3 47.4 L134.0 41.0 M152.6 69.7 L159.0 66.0 M160.7 100.0 L168.1 100.0 M152.6 130.3 L159.0 134.0 M130.3 152.6 L134.0 159.0 M100.0 160.7 L100.0 168.1 M69.7 152.6 L66.0 159.0 M47.4 130.3 L41.0 134.0 M39.3 100.0 L31.9 100.0 M47.4 69.7 L41.0 66.0 M69.7 47.4 L66.0 41.0 \" stroke=\"#14262A\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"58.6\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">12</text><text x=\"148.8\" y=\"107.4\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">3</text><text x=\"100.0\" y=\"156.2\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">6</text><text x=\"51.2\" y=\"107.4\" font-size=\"17.759999999999998\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">9</text><path d=\"M100 100 L100.3 64.5\" stroke=\"#14262A\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M100 100 L105.6 47.0\" stroke=\"#F26A1B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"5\" fill=\"#14262A\"/></svg>",
+              "alt": {
+                "ta": "நீண்ட முள்ளின் ஒரு சிறு அடி குறிக்கப்பட்ட கடிகாரம்: ஒரு நிமிடம்",
+                "en": "A clock with one small step of the long hand marked: one minute"
+              }
+            },
+            "audio": {
+              "file": "minuut.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-17-months",
+        "order": 17,
+        "title": {
+          "ta": "ஆண்டின் மாதங்கள்",
+          "en": "Months of the year"
+        },
+        "intro": {
+          "ta": "ஜனவரி முதல் டிசம்பர் வரை பன்னிரண்டு மாதங்கள்.",
+          "en": "The twelve months, from January to December."
+        },
+        "items": [
+          {
+            "id": "januari",
+            "kind": "word",
+            "dutch": "januari",
+            "meaning": {
+              "ta": "ஜனவரி",
+              "en": "January"
+            },
+            "pronunciation": {
+              "ta": "யனுவாரி",
+              "latin": "yah-nuu-AH-ree"
+            },
+            "tip": {
+              "ta": "மாதங்களின் பெயர்கள் சிறிய எழுத்தில் தொடங்கும்: januari.",
+              "en": "Months are written with a small letter: januari, not Januari."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"28\" y=\"22\" width=\"144\" height=\"156\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M28 34 A12 12 0 0 1 40 22 H160 A12 12 0 0 1 172 34 V52 H28 Z\" fill=\"#4FC3F7\"/><circle cx=\"71.19999999999999\" cy=\"28\" r=\"4\" fill=\"#616161\"/><circle cx=\"128.8\" cy=\"28\" r=\"4\" fill=\"#616161\"/><text x=\"100\" y=\"140.92\" font-size=\"72\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">1</text><path d=\"M156 140 V172 M142.08 148 L169.92 164 M142.08 164 L169.92 148\" stroke=\"#4FC3F7\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
+              "alt": {
+                "ta": "1வது மாதத்தின் நாட்காட்டித் தாள், குளிர்காலத்துக்குப் பனித்துகள்",
+                "en": "A calendar page for month 1, with a snowflake for winter"
+              }
+            },
+            "audio": {
+              "file": "januari.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "februari",
+            "kind": "word",
+            "dutch": "februari",
+            "meaning": {
+              "ta": "பிப்ரவரி",
+              "en": "February"
+            },
+            "pronunciation": {
+              "ta": "ஃபேப்ருவாரி",
+              "latin": "fay-bruu-AH-ree"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"28\" y=\"22\" width=\"144\" height=\"156\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M28 34 A12 12 0 0 1 40 22 H160 A12 12 0 0 1 172 34 V52 H28 Z\" fill=\"#4FC3F7\"/><circle cx=\"71.19999999999999\" cy=\"28\" r=\"4\" fill=\"#616161\"/><circle cx=\"128.8\" cy=\"28\" r=\"4\" fill=\"#616161\"/><text x=\"100\" y=\"140.92\" font-size=\"72\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">2</text><path d=\"M156 140 V172 M142.08 148 L169.92 164 M142.08 164 L169.92 148\" stroke=\"#4FC3F7\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
+              "alt": {
+                "ta": "2வது மாதத்தின் நாட்காட்டித் தாள், குளிர்காலத்துக்குப் பனித்துகள்",
+                "en": "A calendar page for month 2, with a snowflake for winter"
+              }
+            },
+            "audio": {
+              "file": "februari.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "maart",
+            "kind": "word",
+            "dutch": "maart",
+            "meaning": {
+              "ta": "மார்ச்",
+              "en": "March"
+            },
+            "pronunciation": {
+              "ta": "மார்ட்",
+              "latin": "mahrt"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"28\" y=\"22\" width=\"144\" height=\"156\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M28 34 A12 12 0 0 1 40 22 H160 A12 12 0 0 1 172 34 V52 H28 Z\" fill=\"#66BB6A\"/><circle cx=\"71.19999999999999\" cy=\"28\" r=\"4\" fill=\"#616161\"/><circle cx=\"128.8\" cy=\"28\" r=\"4\" fill=\"#616161\"/><text x=\"100\" y=\"140.92\" font-size=\"72\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">3</text><g transform=\"translate(156 146) scale(0.9)\"><path d=\"M0 0 V40\" stroke=\"#43A047\" stroke-width=\"5\"/><path d=\"M0 34 Q-18 20 -16 6 Q-4 18 0 30 Z\" fill=\"#43A047\"/><path d=\"M-16 -24 L-8 -12 L0 -26 L8 -12 L16 -24 Q20 4 0 6 Q-20 4 -16 -24 Z\" fill=\"#E53935\"/></g></svg>",
+              "alt": {
+                "ta": "3வது மாதத்தின் நாட்காட்டித் தாள், வசந்த காலத்துக்கு ஒரு டியூலிப் பூ",
+                "en": "A calendar page for month 3, with a tulip for spring"
+              }
+            },
+            "audio": {
+              "file": "maart.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "april",
+            "kind": "word",
+            "dutch": "april",
+            "meaning": {
+              "ta": "ஏப்ரல்",
+              "en": "April"
+            },
+            "pronunciation": {
+              "ta": "அப்ரில்",
+              "latin": "ah-PRIL"
+            },
+            "tip": {
+              "ta": "நெதர்லாந்தில் ஏப்ரலில் டியூலிப் பூக்கள் பூக்கும்.",
+              "en": "In the Netherlands, tulips flower in April."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"28\" y=\"22\" width=\"144\" height=\"156\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M28 34 A12 12 0 0 1 40 22 H160 A12 12 0 0 1 172 34 V52 H28 Z\" fill=\"#66BB6A\"/><circle cx=\"71.19999999999999\" cy=\"28\" r=\"4\" fill=\"#616161\"/><circle cx=\"128.8\" cy=\"28\" r=\"4\" fill=\"#616161\"/><text x=\"100\" y=\"140.92\" font-size=\"72\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">4</text><g transform=\"translate(156 146) scale(0.9)\"><path d=\"M0 0 V40\" stroke=\"#43A047\" stroke-width=\"5\"/><path d=\"M0 34 Q-18 20 -16 6 Q-4 18 0 30 Z\" fill=\"#43A047\"/><path d=\"M-16 -24 L-8 -12 L0 -26 L8 -12 L16 -24 Q20 4 0 6 Q-20 4 -16 -24 Z\" fill=\"#E53935\"/></g></svg>",
+              "alt": {
+                "ta": "4வது மாதத்தின் நாட்காட்டித் தாள், வசந்த காலத்துக்கு ஒரு டியூலிப் பூ",
+                "en": "A calendar page for month 4, with a tulip for spring"
+              }
+            },
+            "audio": {
+              "file": "april.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "mei",
+            "kind": "word",
+            "dutch": "mei",
+            "meaning": {
+              "ta": "மே",
+              "en": "May"
+            },
+            "pronunciation": {
+              "ta": "மேய்",
+              "latin": "may"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"28\" y=\"22\" width=\"144\" height=\"156\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M28 34 A12 12 0 0 1 40 22 H160 A12 12 0 0 1 172 34 V52 H28 Z\" fill=\"#66BB6A\"/><circle cx=\"71.19999999999999\" cy=\"28\" r=\"4\" fill=\"#616161\"/><circle cx=\"128.8\" cy=\"28\" r=\"4\" fill=\"#616161\"/><text x=\"100\" y=\"140.92\" font-size=\"72\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">5</text><g transform=\"translate(156 146) scale(0.9)\"><path d=\"M0 0 V40\" stroke=\"#43A047\" stroke-width=\"5\"/><path d=\"M0 34 Q-18 20 -16 6 Q-4 18 0 30 Z\" fill=\"#43A047\"/><path d=\"M-16 -24 L-8 -12 L0 -26 L8 -12 L16 -24 Q20 4 0 6 Q-20 4 -16 -24 Z\" fill=\"#E53935\"/></g></svg>",
+              "alt": {
+                "ta": "5வது மாதத்தின் நாட்காட்டித் தாள், வசந்த காலத்துக்கு ஒரு டியூலிப் பூ",
+                "en": "A calendar page for month 5, with a tulip for spring"
+              }
+            },
+            "audio": {
+              "file": "mei.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "juni",
+            "kind": "word",
+            "dutch": "juni",
+            "meaning": {
+              "ta": "ஜூன்",
+              "en": "June"
+            },
+            "pronunciation": {
+              "ta": "யூனி",
+              "latin": "YUU-nee"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"28\" y=\"22\" width=\"144\" height=\"156\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M28 34 A12 12 0 0 1 40 22 H160 A12 12 0 0 1 172 34 V52 H28 Z\" fill=\"#FFB300\"/><circle cx=\"71.19999999999999\" cy=\"28\" r=\"4\" fill=\"#616161\"/><circle cx=\"128.8\" cy=\"28\" r=\"4\" fill=\"#616161\"/><text x=\"100\" y=\"140.92\" font-size=\"72\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">6</text><path d=\"M174.0 156.0 L181.0 156.0 M168.7 168.7 L173.7 173.7 M156.0 174.0 L156.0 181.0 M143.3 168.7 L138.3 173.7 M138.0 156.0 L131.0 156.0 M143.3 143.3 L138.3 138.3 M156.0 138.0 L156.0 131.0 M168.7 143.3 L173.7 138.3 \" stroke=\"#FF9800\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"156\" cy=\"156\" r=\"12\" fill=\"#FFC107\"/></svg>",
+              "alt": {
+                "ta": "6வது மாதத்தின் நாட்காட்டித் தாள், கோடைக்காலத்துக்குச் சூரியன்",
+                "en": "A calendar page for month 6, with a sun for summer"
+              }
+            },
+            "audio": {
+              "file": "juni.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "juli",
+            "kind": "word",
+            "dutch": "juli",
+            "meaning": {
+              "ta": "ஜூலை",
+              "en": "July"
+            },
+            "pronunciation": {
+              "ta": "யூலி",
+              "latin": "YUU-lee"
+            },
+            "tip": {
+              "ta": "கவனமாகக் கேளுங்கள்: \"juni\", \"juli\" இரண்டும் ஒரே மாதிரி ஒலிக்கும்.",
+              "en": "Listen closely: \"juni\" and \"juli\" sound alike."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"28\" y=\"22\" width=\"144\" height=\"156\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M28 34 A12 12 0 0 1 40 22 H160 A12 12 0 0 1 172 34 V52 H28 Z\" fill=\"#FFB300\"/><circle cx=\"71.19999999999999\" cy=\"28\" r=\"4\" fill=\"#616161\"/><circle cx=\"128.8\" cy=\"28\" r=\"4\" fill=\"#616161\"/><text x=\"100\" y=\"140.92\" font-size=\"72\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">7</text><path d=\"M174.0 156.0 L181.0 156.0 M168.7 168.7 L173.7 173.7 M156.0 174.0 L156.0 181.0 M143.3 168.7 L138.3 173.7 M138.0 156.0 L131.0 156.0 M143.3 143.3 L138.3 138.3 M156.0 138.0 L156.0 131.0 M168.7 143.3 L173.7 138.3 \" stroke=\"#FF9800\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"156\" cy=\"156\" r=\"12\" fill=\"#FFC107\"/></svg>",
+              "alt": {
+                "ta": "7வது மாதத்தின் நாட்காட்டித் தாள், கோடைக்காலத்துக்குச் சூரியன்",
+                "en": "A calendar page for month 7, with a sun for summer"
+              }
+            },
+            "audio": {
+              "file": "juli.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "augustus",
+            "kind": "word",
+            "dutch": "augustus",
+            "meaning": {
+              "ta": "ஆகஸ்ட்",
+              "en": "August"
+            },
+            "pronunciation": {
+              "ta": "ஔஃகுஸ்டுஸ்",
+              "latin": "ow-KHUS-tus"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"28\" y=\"22\" width=\"144\" height=\"156\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M28 34 A12 12 0 0 1 40 22 H160 A12 12 0 0 1 172 34 V52 H28 Z\" fill=\"#FFB300\"/><circle cx=\"71.19999999999999\" cy=\"28\" r=\"4\" fill=\"#616161\"/><circle cx=\"128.8\" cy=\"28\" r=\"4\" fill=\"#616161\"/><text x=\"100\" y=\"140.92\" font-size=\"72\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">8</text><path d=\"M174.0 156.0 L181.0 156.0 M168.7 168.7 L173.7 173.7 M156.0 174.0 L156.0 181.0 M143.3 168.7 L138.3 173.7 M138.0 156.0 L131.0 156.0 M143.3 143.3 L138.3 138.3 M156.0 138.0 L156.0 131.0 M168.7 143.3 L173.7 138.3 \" stroke=\"#FF9800\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"156\" cy=\"156\" r=\"12\" fill=\"#FFC107\"/></svg>",
+              "alt": {
+                "ta": "8வது மாதத்தின் நாட்காட்டித் தாள், கோடைக்காலத்துக்குச் சூரியன்",
+                "en": "A calendar page for month 8, with a sun for summer"
+              }
+            },
+            "audio": {
+              "file": "augustus.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "september",
+            "kind": "word",
+            "dutch": "september",
+            "meaning": {
+              "ta": "செப்டம்பர்",
+              "en": "September"
+            },
+            "pronunciation": {
+              "ta": "ஸெப்டெம்பெர்",
+              "latin": "sep-TEM-ber"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"28\" y=\"22\" width=\"144\" height=\"156\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M28 34 A12 12 0 0 1 40 22 H160 A12 12 0 0 1 172 34 V52 H28 Z\" fill=\"#E64A19\"/><circle cx=\"71.19999999999999\" cy=\"28\" r=\"4\" fill=\"#616161\"/><circle cx=\"128.8\" cy=\"28\" r=\"4\" fill=\"#616161\"/><text x=\"100\" y=\"140.92\" font-size=\"72\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">9</text><g transform=\"translate(156 156) scale(0.42)\"><path d=\"M-50 0 Q-50 -44 0 -44 Q50 -44 50 0 Q38 -10 25 0 Q12 -10 0 0 Q-12 -10 -25 0 Q-38 -10 -50 0 Z\" fill=\"#E53935\"/><path d=\"M0 0 V44 Q0 54 -10 54 Q-18 54 -18 46\" stroke=\"#424242\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "9வது மாதத்தின் நாட்காட்டித் தாள், இலையுதிர் காலத்துக்குக் குடை",
+                "en": "A calendar page for month 9, with an umbrella for autumn"
+              }
+            },
+            "audio": {
+              "file": "september.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "oktober",
+            "kind": "word",
+            "dutch": "oktober",
+            "meaning": {
+              "ta": "அக்டோபர்",
+              "en": "October"
+            },
+            "pronunciation": {
+              "ta": "ஒக்டோபெர்",
+              "latin": "ok-TOH-ber"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"28\" y=\"22\" width=\"144\" height=\"156\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M28 34 A12 12 0 0 1 40 22 H160 A12 12 0 0 1 172 34 V52 H28 Z\" fill=\"#E64A19\"/><circle cx=\"71.19999999999999\" cy=\"28\" r=\"4\" fill=\"#616161\"/><circle cx=\"128.8\" cy=\"28\" r=\"4\" fill=\"#616161\"/><text x=\"100\" y=\"140.92\" font-size=\"72\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">10</text><g transform=\"translate(156 156) scale(0.42)\"><path d=\"M-50 0 Q-50 -44 0 -44 Q50 -44 50 0 Q38 -10 25 0 Q12 -10 0 0 Q-12 -10 -25 0 Q-38 -10 -50 0 Z\" fill=\"#E53935\"/><path d=\"M0 0 V44 Q0 54 -10 54 Q-18 54 -18 46\" stroke=\"#424242\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "10வது மாதத்தின் நாட்காட்டித் தாள், இலையுதிர் காலத்துக்குக் குடை",
+                "en": "A calendar page for month 10, with an umbrella for autumn"
+              }
+            },
+            "audio": {
+              "file": "oktober.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "november",
+            "kind": "word",
+            "dutch": "november",
+            "meaning": {
+              "ta": "நவம்பர்",
+              "en": "November"
+            },
+            "pronunciation": {
+              "ta": "நோஃபெம்பெர்",
+              "latin": "noh-VEM-ber"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"28\" y=\"22\" width=\"144\" height=\"156\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M28 34 A12 12 0 0 1 40 22 H160 A12 12 0 0 1 172 34 V52 H28 Z\" fill=\"#E64A19\"/><circle cx=\"71.19999999999999\" cy=\"28\" r=\"4\" fill=\"#616161\"/><circle cx=\"128.8\" cy=\"28\" r=\"4\" fill=\"#616161\"/><text x=\"100\" y=\"140.92\" font-size=\"72\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">11</text><g transform=\"translate(156 156) scale(0.42)\"><path d=\"M-50 0 Q-50 -44 0 -44 Q50 -44 50 0 Q38 -10 25 0 Q12 -10 0 0 Q-12 -10 -25 0 Q-38 -10 -50 0 Z\" fill=\"#E53935\"/><path d=\"M0 0 V44 Q0 54 -10 54 Q-18 54 -18 46\" stroke=\"#424242\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "11வது மாதத்தின் நாட்காட்டித் தாள், இலையுதிர் காலத்துக்குக் குடை",
+                "en": "A calendar page for month 11, with an umbrella for autumn"
+              }
+            },
+            "audio": {
+              "file": "november.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "december",
+            "kind": "word",
+            "dutch": "december",
+            "meaning": {
+              "ta": "டிசம்பர்",
+              "en": "December"
+            },
+            "pronunciation": {
+              "ta": "டேசெம்பெர்",
+              "latin": "day-SEM-ber"
+            },
+            "tip": {
+              "ta": "டிசம்பர் 5 அன்று டச்சுக் குடும்பங்கள் \"சின்டர்கிளாஸ்\" கொண்டாடுவார்கள்.",
+              "en": "On 5 December, Dutch families celebrate Sinterklaas."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"28\" y=\"22\" width=\"144\" height=\"156\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><path d=\"M28 34 A12 12 0 0 1 40 22 H160 A12 12 0 0 1 172 34 V52 H28 Z\" fill=\"#4FC3F7\"/><circle cx=\"71.19999999999999\" cy=\"28\" r=\"4\" fill=\"#616161\"/><circle cx=\"128.8\" cy=\"28\" r=\"4\" fill=\"#616161\"/><text x=\"100\" y=\"140.92\" font-size=\"72\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">12</text><path d=\"M156 140 V172 M142.08 148 L169.92 164 M142.08 164 L169.92 148\" stroke=\"#4FC3F7\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
+              "alt": {
+                "ta": "12வது மாதத்தின் நாட்காட்டித் தாள், குளிர்காலத்துக்குப் பனித்துகள்",
+                "en": "A calendar page for month 12, with a snowflake for winter"
+              }
+            },
+            "audio": {
+              "file": "december.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-18-at-home",
+        "order": 18,
+        "title": {
+          "ta": "வீட்டில்",
+          "en": "At home"
+        },
+        "intro": {
+          "ta": "வீட்டின் அறைகளும் பொருள்களும்.",
+          "en": "Rooms and things in the house."
+        },
+        "items": [
+          {
+            "id": "huis",
+            "kind": "word",
+            "dutch": "het huis",
+            "meaning": {
+              "ta": "வீடு",
+              "en": "the house"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ஹௌஸ்",
+              "latin": "ut HOWS"
+            },
+            "tip": {
+              "ta": "\"ui\" என்பது \"ஔ\" ஒலி: ஹௌஸ்.",
+              "en": "\"ui\" sounds like \"ow\": h-ow-s."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 160 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(62 118) scale(0.8)\"><path d=\"M-46 0 L0 -26 L46 0 Z\" fill=\"#C0502A\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"44\" fill=\"#F6E3BF\"/><rect x=\"-9\" y=\"12\" width=\"18\" height=\"32\" fill=\"#7A4A23\"/><rect x=\"-30\" y=\"10\" width=\"14\" height=\"12\" fill=\"#3B6E8F\"/><rect x=\"16\" y=\"10\" width=\"14\" height=\"12\" fill=\"#3B6E8F\"/></g><g transform=\"translate(150 102) scale(1)\"><path d=\"M-24 60 V0 L0 -24 L24 0 V60 Z\" fill=\"#C46B4E\"/><rect x=\"-14\" y=\"6\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"4\" y=\"6\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"-14\" y=\"26\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"4\" y=\"26\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"-6\" y=\"44\" width=\"12\" height=\"16\" fill=\"#5D4037\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு கிராம வீடும் ஒரு உயரமான டச்சு வீடும் அருகருகே",
+                "en": "A village house and a tall Dutch house side by side"
+              }
+            },
+            "audio": {
+              "file": "huis.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "keuken",
+            "kind": "word",
+            "dutch": "de keuken",
+            "meaning": {
+              "ta": "சமையலறை",
+              "en": "the kitchen"
+            },
+            "pronunciation": {
+              "ta": "டெ கேகென்",
+              "latin": "duh KUH-kun"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"0\" y=\"150\" width=\"200\" height=\"50\" fill=\"#D7CCC8\"/><path d=\"M0 176 A24 24 0 0 0 24 200 H0 Z M200 176 A24 24 0 0 1 176 200 H200 Z\" fill=\"#FFF6E6\"/><g transform=\"translate(100 120) scale(1.1)\"><rect x=\"-60\" y=\"0\" width=\"120\" height=\"50\" rx=\"6\" fill=\"#ECEFF1\" stroke=\"#90A4AE\" stroke-width=\"3\"/><circle cx=\"-28\" cy=\"26\" r=\"6\" fill=\"#616161\"/><circle cx=\"28\" cy=\"26\" r=\"6\" fill=\"#616161\"/><path d=\"M-40 0 H40 L34 -34 H-34 Z\" fill=\"#78909C\"/><rect x=\"-44\" y=\"-40\" width=\"88\" height=\"8\" rx=\"4\" fill=\"#546E7A\"/><path d=\"M-56 -36 H-44 M44 -36 H56\" stroke=\"#546E7A\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g transform=\"translate(100 66) scale(0.6)\"><path d=\"M-44 -20 H44 V20 Q44 40 24 40 H-24 Q-44 40 -44 20 Z\" fill=\"#78909C\"/><rect x=\"-50\" y=\"-28\" width=\"100\" height=\"10\" rx=\"5\" fill=\"#546E7A\"/><path d=\"M-56 -12 H-44 M44 -12 H56\" stroke=\"#546E7A\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><path d=\"M88 40 q-6 -10 0 -20 M100 40 q-6 -10 0 -20 M112 40 q-6 -10 0 -20\" stroke=\"#90A4AE\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+              "alt": {
+                "ta": "அடுப்பின் மேல் ஒரு சமையல் பாத்திரம்",
+                "en": "A stove with a cooking pot on it"
+              }
+            },
+            "audio": {
+              "file": "keuken.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "slaapkamer",
+            "kind": "word",
+            "dutch": "de slaapkamer",
+            "meaning": {
+              "ta": "படுக்கையறை",
+              "en": "the bedroom"
+            },
+            "pronunciation": {
+              "ta": "டெ ஸ்லாப்காமெர்",
+              "latin": "duh SLAHP-kah-mer"
+            },
+            "tip": {
+              "ta": "\"kamer\" என்றால் அறை. \"slaap\" என்றால் தூக்கம்: தூங்கும் அறை.",
+              "en": "\"kamer\" means room. \"slaap\" means sleep: the sleep room."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E8EAF6\"/><rect x=\"0\" y=\"150\" width=\"200\" height=\"50\" fill=\"#D7CCC8\"/><path d=\"M0 176 A24 24 0 0 0 24 200 H0 Z M200 176 A24 24 0 0 1 176 200 H200 Z\" fill=\"#E8EAF6\"/><rect x=\"68\" y=\"22\" width=\"64\" height=\"50\" rx=\"6\" fill=\"#283593\" stroke=\"#8D6E63\" stroke-width=\"5\"/><path d=\"M100 34 A12 12 0 1 0 112 50.8 A9.600000000000001 9.600000000000001 0 1 1 100 34 Z\" fill=\"#FFF3C4\"/><g transform=\"translate(100 132) scale(0.95)\"><rect x=\"-70\" y=\"-36\" width=\"12\" height=\"70\" rx=\"3\" fill=\"#8D6E63\"/><rect x=\"-60\" y=\"-4\" width=\"128\" height=\"26\" rx=\"6\" fill=\"#90CAF9\"/><rect x=\"-58\" y=\"-18\" width=\"34\" height=\"16\" rx=\"8\" fill=\"#FFFFFF\"/><rect x=\"-20\" y=\"-10\" width=\"88\" height=\"14\" rx=\"6\" fill=\"#E57373\"/><rect x=\"-60\" y=\"20\" width=\"128\" height=\"8\" fill=\"#8D6E63\"/><rect x=\"-60\" y=\"26\" width=\"8\" height=\"12\" fill=\"#8D6E63\"/><rect x=\"60\" y=\"26\" width=\"8\" height=\"12\" fill=\"#8D6E63\"/></g></svg>",
+              "alt": {
+                "ta": "நிலா தெரியும் சன்னலுக்குக் கீழே ஒரு கட்டில்",
+                "en": "A bed under a window with the moon outside"
+              }
+            },
+            "audio": {
+              "file": "slaapkamer.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "badkamer",
+            "kind": "word",
+            "dutch": "de badkamer",
+            "meaning": {
+              "ta": "குளியலறை",
+              "en": "the bathroom"
+            },
+            "pronunciation": {
+              "ta": "டெ பட்காமெர்",
+              "latin": "duh BAHT-kah-mer"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E0F7FA\"/><rect x=\"0\" y=\"150\" width=\"200\" height=\"50\" fill=\"#D7CCC8\"/><path d=\"M0 176 A24 24 0 0 0 24 200 H0 Z M200 176 A24 24 0 0 1 176 200 H200 Z\" fill=\"#E0F7FA\"/><g transform=\"translate(100 120) scale(1.1)\"><path d=\"M-64 -6 H64 Q64 36 30 38 H-30 Q-64 36 -64 -6 Z\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"3\"/><path d=\"M-50 -6 V-60 Q-50 -70 -38 -70 Q-28 -70 -28 -60\" stroke=\"#90A4AE\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"-20\" cy=\"-14\" r=\"8\" fill=\"#B3E5FC\"/><circle cx=\"0\" cy=\"-20\" r=\"10\" fill=\"#B3E5FC\"/><circle cx=\"22\" cy=\"-14\" r=\"8\" fill=\"#B3E5FC\"/><path d=\"M-30 38 V46 M30 38 V46\" stroke=\"#90A4AE\" stroke-width=\"5\"/></g></svg>",
+              "alt": {
+                "ta": "சோப்பு நுரையுடன் ஒரு குளியல் தொட்டி",
+                "en": "A bathtub with soap bubbles"
+              }
+            },
+            "audio": {
+              "file": "badkamer.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "toilet",
+            "kind": "word",
+            "dutch": "het toilet",
+            "meaning": {
+              "ta": "கழிப்பறை",
+              "en": "the toilet"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ட்வாலெட்",
+              "latin": "ut twah-LET"
+            },
+            "tip": {
+              "ta": "\"de wc\" (வே-ஸே) என்றும் சொல்வார்கள்.",
+              "en": "People also say \"de wc\" (say \"vay-say\")."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E0F7FA\"/><rect x=\"0\" y=\"150\" width=\"200\" height=\"50\" fill=\"#D7CCC8\"/><path d=\"M0 176 A24 24 0 0 0 24 200 H0 Z M200 176 A24 24 0 0 1 176 200 H200 Z\" fill=\"#E0F7FA\"/><g transform=\"translate(100 112) scale(1.1)\"><rect x=\"-10\" y=\"-60\" width=\"44\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"3\"/><path d=\"M-40 -16 H40 Q40 14 14 20 L18 46 H-18 L-14 20 Q-40 14 -40 -16 Z\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"3\"/><ellipse cx=\"0\" cy=\"-16\" rx=\"40\" ry=\"8\" fill=\"#ECEFF1\" stroke=\"#90A4AE\" stroke-width=\"3\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு வெள்ளைக் கழிப்பறை",
+                "en": "A white toilet"
+              }
+            },
+            "audio": {
+              "file": "toilet.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "deur",
+            "kind": "word",
+            "dutch": "de deur",
+            "meaning": {
+              "ta": "கதவு",
+              "en": "the door"
+            },
+            "pronunciation": {
+              "ta": "டெ டேர்",
+              "latin": "duh DUHR"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><g transform=\"translate(100 104) scale(1.25)\"><rect x=\"-34\" y=\"-60\" width=\"68\" height=\"120\" rx=\"4\" fill=\"#8D6E63\" stroke=\"#5D4037\" stroke-width=\"4\"/><rect x=\"-24\" y=\"-50\" width=\"48\" height=\"44\" rx=\"3\" fill=\"#A1887F\"/><rect x=\"-24\" y=\"4\" width=\"48\" height=\"44\" rx=\"3\" fill=\"#A1887F\"/><circle cx=\"22\" cy=\"0\" r=\"5\" fill=\"#FFC107\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு பழுப்பு மரக் கதவு",
+                "en": "A brown wooden door"
+              }
+            },
+            "audio": {
+              "file": "deur.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "raam",
+            "kind": "word",
+            "dutch": "het raam",
+            "meaning": {
+              "ta": "ஜன்னல்",
+              "en": "the window"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ராம்",
+              "latin": "ut RAHM"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><g transform=\"translate(100 100) scale(1.2)\"><rect x=\"-46\" y=\"-46\" width=\"92\" height=\"92\" rx=\"4\" fill=\"#BBDEFB\" stroke=\"#FFFFFF\" stroke-width=\"8\"/><path d=\"M0 -46 V46 M-46 0 H46\" stroke=\"#FFFFFF\" stroke-width=\"8\"/><rect x=\"-52\" y=\"-52\" width=\"104\" height=\"104\" rx=\"6\" fill=\"none\" stroke=\"#8D6E63\" stroke-width=\"5\"/><path d=\"M-30 -20 Q-20 -34 -6 -24\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\"/></g></svg>",
+              "alt": {
+                "ta": "வெளியே நீல வானம் தெரியும் ஜன்னல்",
+                "en": "A window with a blue sky outside"
+              }
+            },
+            "audio": {
+              "file": "raam.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "tafel",
+            "kind": "word",
+            "dutch": "de tafel",
+            "meaning": {
+              "ta": "மேசை",
+              "en": "the table"
+            },
+            "pronunciation": {
+              "ta": "டெ டாஃபெல்",
+              "latin": "duh TAH-ful"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"0\" y=\"150\" width=\"200\" height=\"50\" fill=\"#D7CCC8\"/><path d=\"M0 176 A24 24 0 0 0 24 200 H0 Z M200 176 A24 24 0 0 1 176 200 H200 Z\" fill=\"#FFF6E6\"/><g transform=\"translate(100 110) scale(1.2)\"><rect x=\"-60\" y=\"-10\" width=\"120\" height=\"14\" rx=\"4\" fill=\"#A1887F\"/><rect x=\"-54\" y=\"4\" width=\"10\" height=\"50\" fill=\"#8D6E63\"/><rect x=\"44\" y=\"4\" width=\"10\" height=\"50\" fill=\"#8D6E63\"/></g><g transform=\"translate(70 86) scale(0.4)\"><path d=\"M24 -14 Q42 -14 42 4 Q42 20 22 20\" stroke=\"#B0BEC5\" stroke-width=\"7\" fill=\"none\"/><rect x=\"-28\" y=\"-28\" width=\"54\" height=\"58\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><ellipse cx=\"-1\" cy=\"-22\" rx=\"22\" ry=\"5\" fill=\"#C68642\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு மர மேசை",
+                "en": "A wooden table"
+              }
+            },
+            "audio": {
+              "file": "tafel.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "stoel",
+            "kind": "word",
+            "dutch": "de stoel",
+            "meaning": {
+              "ta": "நாற்காலி",
+              "en": "the chair"
+            },
+            "pronunciation": {
+              "ta": "டெ ஸ்டூல்",
+              "latin": "duh STOOL"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><rect x=\"0\" y=\"150\" width=\"200\" height=\"50\" fill=\"#D7CCC8\"/><path d=\"M0 176 A24 24 0 0 0 24 200 H0 Z M200 176 A24 24 0 0 1 176 200 H200 Z\" fill=\"#FFF1D6\"/><g transform=\"translate(100 104) scale(1.2)\"><rect x=\"-26\" y=\"-60\" width=\"10\" height=\"110\" fill=\"#8D6E63\"/><rect x=\"-26\" y=\"-60\" width=\"48\" height=\"10\" fill=\"#A1887F\"/><rect x=\"-26\" y=\"-36\" width=\"48\" height=\"8\" fill=\"#A1887F\"/><rect x=\"-26\" y=\"-4\" width=\"56\" height=\"12\" rx=\"3\" fill=\"#A1887F\"/><rect x=\"20\" y=\"8\" width=\"10\" height=\"42\" fill=\"#8D6E63\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு மர நாற்காலி",
+                "en": "A wooden chair"
+              }
+            },
+            "audio": {
+              "file": "stoel.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "bed",
+            "kind": "word",
+            "dutch": "het bed",
+            "meaning": {
+              "ta": "கட்டில்",
+              "en": "the bed"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் பெட்",
+              "latin": "ut BET"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E8EAF6\"/><rect x=\"0\" y=\"150\" width=\"200\" height=\"50\" fill=\"#D7CCC8\"/><path d=\"M0 176 A24 24 0 0 0 24 200 H0 Z M200 176 A24 24 0 0 1 176 200 H200 Z\" fill=\"#E8EAF6\"/><g transform=\"translate(100 120) scale(1.2)\"><rect x=\"-70\" y=\"-36\" width=\"12\" height=\"70\" rx=\"3\" fill=\"#8D6E63\"/><rect x=\"-60\" y=\"-4\" width=\"128\" height=\"26\" rx=\"6\" fill=\"#90CAF9\"/><rect x=\"-58\" y=\"-18\" width=\"34\" height=\"16\" rx=\"8\" fill=\"#FFFFFF\"/><rect x=\"-20\" y=\"-10\" width=\"88\" height=\"14\" rx=\"6\" fill=\"#E57373\"/><rect x=\"-60\" y=\"20\" width=\"128\" height=\"8\" fill=\"#8D6E63\"/><rect x=\"-60\" y=\"26\" width=\"8\" height=\"12\" fill=\"#8D6E63\"/><rect x=\"60\" y=\"26\" width=\"8\" height=\"12\" fill=\"#8D6E63\"/></g></svg>",
+              "alt": {
+                "ta": "தலையணையும் போர்வையும் உள்ள கட்டில்",
+                "en": "A bed with a pillow and a blanket"
+              }
+            },
+            "audio": {
+              "file": "bed.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-19-clothes",
+        "order": 19,
+        "title": {
+          "ta": "உடைகள்",
+          "en": "Clothes"
+        },
+        "intro": {
+          "ta": "அன்றாட உடைகளும் டச்சுக் குளிருக்கான உடைகளும்.",
+          "en": "Clothes for every day and for the cold Dutch weather."
+        },
+        "items": [
+          {
+            "id": "jas",
+            "kind": "word",
+            "dutch": "de jas",
+            "meaning": {
+              "ta": "கோட் (மேலங்கி)",
+              "en": "the coat"
+            },
+            "pronunciation": {
+              "ta": "டெ யஸ்",
+              "latin": "duh YAHS"
+            },
+            "tip": {
+              "ta": "நெதர்லாந்தில் வருடத்தின் பெரும்பகுதி கோட் தேவைப்படும்.",
+              "en": "You need a coat for much of the Dutch year."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(100 100) scale(1.3)\"><path d=\"M-30 -50 L-56 -30 L-48 30 L-34 26 L-34 60 H34 V26 L48 30 L56 -30 L30 -50 L0 -30 Z\" fill=\"#6D4C41\"/><path d=\"M0 -30 V60\" stroke=\"#3E2723\" stroke-width=\"3\"/><g fill=\"#FFD54F\"><circle cx=\"-8\" cy=\"-6\" r=\"4\"/><circle cx=\"-8\" cy=\"14\" r=\"4\"/><circle cx=\"-8\" cy=\"34\" r=\"4\"/></g></g></svg>",
+              "alt": {
+                "ta": "பொத்தான்களுடன் ஒரு கதகதப்பான பழுப்பு கோட்",
+                "en": "A warm brown coat with buttons"
+              }
+            },
+            "audio": {
+              "file": "jas.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "broek",
+            "kind": "word",
+            "dutch": "de broek",
+            "meaning": {
+              "ta": "கால்சட்டை",
+              "en": "the trousers"
+            },
+            "pronunciation": {
+              "ta": "டெ ப்ரூக்",
+              "latin": "duh BROOK"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><g transform=\"translate(100 100) scale(1.3)\"><path d=\"M-34 -50 H34 L40 56 H10 L0 -10 L-10 56 H-40 Z\" fill=\"#1E88E5\"/><rect x=\"-34\" y=\"-50\" width=\"68\" height=\"10\" fill=\"#1565C0\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு நீலக் கால்சட்டை",
+                "en": "A pair of blue trousers"
+              }
+            },
+            "audio": {
+              "file": "broek.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "jurk",
+            "kind": "word",
+            "dutch": "de jurk",
+            "meaning": {
+              "ta": "கவுன் (பெண்கள் உடை)",
+              "en": "the dress"
+            },
+            "pronunciation": {
+              "ta": "டெ யுர்க்",
+              "latin": "duh YURK"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(100 104) scale(1.3)\"><path d=\"M-16 -56 L-26 -40 L-16 -20 L-50 56 H50 L16 -20 L26 -40 L16 -56 Q0 -44 -16 -56 Z\" fill=\"#EC407A\"/><path d=\"M-16 -20 H16\" stroke=\"#AD1457\" stroke-width=\"4\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு இளஞ்சிவப்பு கவுன்",
+                "en": "A pink dress"
+              }
+            },
+            "audio": {
+              "file": "jurk.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "sari",
+            "kind": "word",
+            "dutch": "de sari",
+            "meaning": {
+              "ta": "சேலை",
+              "en": "the saree"
+            },
+            "pronunciation": {
+              "ta": "டெ ஸாரி",
+              "latin": "duh SAH-ree"
+            },
+            "tip": {
+              "ta": "டச்சு மக்களுக்கும் \"sari\" என்ற சொல் தெரியும்.",
+              "en": "Dutch people also know the word \"sari\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><path d=\"M0 176 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F8C8D8\"/><g transform=\"translate(100 50) scale(1.4)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><path d=\"M-9 2 Q-6 -2 -3 2 M3 2 Q6 -2 9 2\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-7 6 Q0 15 7 6 Z\" fill=\"#FFFFFF\" stroke=\"#14262A\" stroke-width=\"1.6\"/></g></svg>",
+              "alt": {
+                "ta": "பளிச்சென்ற சேலை அணிந்த பெண்",
+                "en": "A woman wearing a bright saree"
+              }
+            },
+            "audio": {
+              "file": "sari.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "schoenen",
+            "kind": "word",
+            "dutch": "de schoenen",
+            "meaning": {
+              "ta": "காலணிகள் (ஷூ)",
+              "en": "the shoes"
+            },
+            "pronunciation": {
+              "ta": "டெ ஸ்ஃகூனென்",
+              "latin": "duh SKHOO-nun"
+            },
+            "tip": {
+              "ta": "\"sch\" என்பது \"ஸ்\" உடன் தொண்டையிலிருந்து வரும் \"ஃக\" ஒலி.",
+              "en": "\"sch\" is \"s\" plus the soft throat sound."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><g transform=\"translate(100 112) scale(1.2)\"><path d=\"M-64 14 V-10 Q-60 -20 -44 -16 L-20 -2 Q-6 4 -6 14 Z\" fill=\"#5D4037\"/><path d=\"M6 14 V-10 Q10 -20 26 -16 L50 -2 Q64 4 64 14 Z\" fill=\"#5D4037\"/><rect x=\"-66\" y=\"12\" width=\"62\" height=\"6\" rx=\"3\" fill=\"#3E2723\"/><rect x=\"4\" y=\"12\" width=\"62\" height=\"6\" rx=\"3\" fill=\"#3E2723\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு ஜோடி பழுப்பு ஷூ",
+                "en": "A pair of brown shoes"
+              }
+            },
+            "audio": {
+              "file": "schoenen.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "sokken",
+            "kind": "word",
+            "dutch": "de sokken",
+            "meaning": {
+              "ta": "காலுறைகள் (சாக்ஸ்)",
+              "en": "the socks"
+            },
+            "pronunciation": {
+              "ta": "டெ ஸொக்கென்",
+              "latin": "duh SOK-kun"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><g transform=\"translate(100 104) scale(1.3)\"><path d=\"M-40 -50 H-12 V10 Q-12 30 -32 30 H-56 Q-64 22 -56 14 L-40 4 Z\" fill=\"#EF5350\"/><path d=\"M12 -50 H40 V10 Q40 30 20 30 H-4 Q-12 22 -4 14 L12 4 Z\" fill=\"#EF5350\"/><rect x=\"-40\" y=\"-50\" width=\"28\" height=\"10\" fill=\"#FFFFFF\"/><rect x=\"12\" y=\"-50\" width=\"28\" height=\"10\" fill=\"#FFFFFF\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு ஜோடி சிவப்புக் காலுறைகள்",
+                "en": "A pair of red socks"
+              }
+            },
+            "audio": {
+              "file": "sokken.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "trui",
+            "kind": "word",
+            "dutch": "de trui",
+            "meaning": {
+              "ta": "ஸ்வெட்டர்",
+              "en": "the jumper"
+            },
+            "pronunciation": {
+              "ta": "டெ ட்ரௌ",
+              "latin": "duh TROW"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(100 104) scale(1.3)\"><path d=\"M-30 -46 Q0 -34 30 -46 L62 -20 L52 0 L36 -10 V50 H-36 V-10 L-52 0 L-62 -20 Z\" fill=\"#26A69A\"/><path d=\"M-36 40 H36 M-14 -40 Q0 -30 14 -40\" stroke=\"#00796B\" stroke-width=\"5\" fill=\"none\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு பச்சைக் கம்பளி ஸ்வெட்டர்",
+                "en": "A green woollen jumper"
+              }
+            },
+            "audio": {
+              "file": "trui.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "sjaal",
+            "kind": "word",
+            "dutch": "de sjaal",
+            "meaning": {
+              "ta": "கழுத்துத் துண்டு (ஸ்கார்ஃப்)",
+              "en": "the scarf"
+            },
+            "pronunciation": {
+              "ta": "டெ ஷால்",
+              "latin": "duh SHAHL"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><g transform=\"translate(100 90) scale(1.4)\"><path d=\"M-40 -30 Q0 -6 40 -30 L44 -14 Q0 12 -44 -14 Z\" fill=\"#E53935\"/><path d=\"M14 -10 L28 56 H10 L2 -6 Z\" fill=\"#E53935\"/><path d=\"M8 20 H24 M10 34 H26\" stroke=\"#FFFFFF\" stroke-width=\"4\"/><path d=\"M12 56 V64 M18 56 V64 M24 56 V64\" stroke=\"#E53935\" stroke-width=\"3\"/></g></svg>",
+              "alt": {
+                "ta": "கோடுகள் உள்ள சிவப்பு ஸ்கார்ஃப்",
+                "en": "A red striped scarf"
+              }
+            },
+            "audio": {
+              "file": "sjaal.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "muts",
+            "kind": "word",
+            "dutch": "de muts",
+            "meaning": {
+              "ta": "கம்பளிக் குல்லா",
+              "en": "the woolly hat"
+            },
+            "pronunciation": {
+              "ta": "டெ முட்ஸ்",
+              "latin": "duh MUTS"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(100 110) scale(1.3)\"><path d=\"M-46 20 Q-46 -40 0 -40 Q46 -40 46 20 Z\" fill=\"#5C6BC0\"/><rect x=\"-50\" y=\"14\" width=\"100\" height=\"22\" rx=\"8\" fill=\"#3949AB\"/><circle cx=\"0\" cy=\"-46\" r=\"12\" fill=\"#FFFFFF\"/></g></svg>",
+              "alt": {
+                "ta": "வெள்ளைப் பந்துடன் ஒரு நீலக் கம்பளிக் குல்லா",
+                "en": "A blue woolly hat with a white bobble"
+              }
+            },
+            "audio": {
+              "file": "muts.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "handschoenen",
+            "kind": "word",
+            "dutch": "de handschoenen",
+            "meaning": {
+              "ta": "கையுறைகள்",
+              "en": "the gloves"
+            },
+            "pronunciation": {
+              "ta": "டெ ஹன்ட்ஸ்ஃகூனென்",
+              "latin": "duh HAHNT-skhoo-nun"
+            },
+            "tip": {
+              "ta": "இதன் பொருள் \"கை ஷூ\"!",
+              "en": "It means \"hand shoes\"!"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><g transform=\"translate(100 104) scale(1.2)\"><g transform=\"translate(-34 0) scale(1 1)\"><path d=\"M-18 40 V-4 L-30 -18 Q-34 -26 -26 -28 L-14 -18 V-40 Q-12 -46 -6 -40 V-20 V-46 Q-2 -52 4 -46 V-20 V-42 Q8 -48 14 -42 V-18 V-34 Q18 -40 22 -34 V40 Z\" fill=\"#FF7043\"/><rect x=\"-20\" y=\"34\" width=\"44\" height=\"10\" fill=\"#BF360C\"/></g><g transform=\"translate(34 0) scale(-1 1)\"><path d=\"M-18 40 V-4 L-30 -18 Q-34 -26 -26 -28 L-14 -18 V-40 Q-12 -46 -6 -40 V-20 V-46 Q-2 -52 4 -46 V-20 V-42 Q8 -48 14 -42 V-18 V-34 Q18 -40 22 -34 V40 Z\" fill=\"#FF7043\"/><rect x=\"-20\" y=\"34\" width=\"44\" height=\"10\" fill=\"#BF360C\"/></g></g></svg>",
+              "alt": {
+                "ta": "ஒரு ஜோடி ஆரஞ்சுக் கையுறைகள்",
+                "en": "A pair of orange gloves"
+              }
+            },
+            "audio": {
+              "file": "handschoenen.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-20-weather",
+        "order": 20,
+        "title": {
+          "ta": "வானிலை",
+          "en": "The weather"
+        },
+        "intro": {
+          "ta": "வெயில், மழை, காற்று, பனி. டச்சு வானிலை பற்றிப் பேசுவோம்.",
+          "en": "Sun, rain, wind and snow. Talk about the Dutch weather."
+        },
+        "items": [
+          {
+            "id": "zon",
+            "kind": "word",
+            "dutch": "de zon",
+            "meaning": {
+              "ta": "சூரியன்",
+              "en": "the sun"
+            },
+            "pronunciation": {
+              "ta": "டெ ஸொன்",
+              "latin": "duh ZON"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#B3E5FC\"/><path d=\"M146.0 96.0 L153.0 96.0 M132.5 128.5 L137.5 133.5 M100.0 142.0 L100.0 149.0 M67.5 128.5 L62.5 133.5 M54.0 96.0 L47.0 96.0 M67.5 63.5 L62.5 58.5 M100.0 50.0 L100.0 43.0 M132.5 63.5 L137.5 58.5 \" stroke=\"#FF9800\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"96\" r=\"40\" fill=\"#FFC107\"/></svg>",
+              "alt": {
+                "ta": "நீல வானில் பிரகாசமான மஞ்சள் சூரியன்",
+                "en": "A bright yellow sun in a blue sky"
+              }
+            },
+            "audio": {
+              "file": "zon.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "regen",
+            "kind": "word",
+            "dutch": "de regen",
+            "meaning": {
+              "ta": "மழை",
+              "en": "the rain"
+            },
+            "pronunciation": {
+              "ta": "டெ ரேஃகென்",
+              "latin": "duh RAY-khun"
+            },
+            "tip": {
+              "ta": "நெதர்லாந்தில் அடிக்கடி மழை பெய்யும். குடையைக் கையில் வைத்திருங்கள்.",
+              "en": "It rains often in the Netherlands. Keep an umbrella with you."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E3E8EC\"/><g transform=\"translate(100 74) scale(1.6)\" fill=\"#90A4AE\"><circle cx=\"-18\" cy=\"4\" r=\"14\"/><circle cx=\"2\" cy=\"-6\" r=\"18\"/><circle cx=\"22\" cy=\"4\" r=\"13\"/><rect x=\"-32\" y=\"4\" width=\"66\" height=\"14\" rx=\"7\"/></g><path d=\"M76 120 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M92 130 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M108 120 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M124 130 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M76 150 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M92 160 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M108 150 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M124 160 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+              "alt": {
+                "ta": "மழை பொழியும் சாம்பல் மேகம்",
+                "en": "A grey cloud with rain falling"
+              }
+            },
+            "audio": {
+              "file": "regen.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "wind",
+            "kind": "word",
+            "dutch": "de wind",
+            "meaning": {
+              "ta": "காற்று",
+              "en": "the wind"
+            },
+            "pronunciation": {
+              "ta": "டெ வின்ட்",
+              "latin": "duh VINT"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 160 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><path d=\"M16 56 H86 q14 0 14 -12 q0 -10 -10 -10 M26 74 H106 q14 0 14 12 q0 10 -10 10 M16 92 H66\" stroke=\"#90A4AE\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><g transform=\"translate(140 124) scale(1.1)\"><path d=\"M0 40 Q10 0 20 -20\" stroke=\"#795548\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"20\" cy=\"-34\" rx=\"30\" ry=\"24\" fill=\"#43A047\"/></g></svg>",
+              "alt": {
+                "ta": "காற்று ஒரு மரத்தை ஒரு பக்கமாகச் சாய்க்கிறது",
+                "en": "Wind lines blowing a tree to one side"
+              }
+            },
+            "audio": {
+              "file": "wind.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "sneeuw",
+            "kind": "word",
+            "dutch": "de sneeuw",
+            "meaning": {
+              "ta": "பனி",
+              "en": "the snow"
+            },
+            "pronunciation": {
+              "ta": "டெ ஸ்னேவ்",
+              "latin": "duh SNAYW"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E1F5FE\"/><path d=\"M0 150 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#FFFFFF\"/><path d=\"M60 40 V80 M42.6 50 L77.4 70 M42.6 70 L77.4 50\" stroke=\"#4FC3F7\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M140 34 V66 M126.08 42 L153.92 58 M126.08 58 L153.92 42\" stroke=\"#4FC3F7\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M104 88 V132 M84.86 99 L123.14 121 M84.86 121 L123.14 99\" stroke=\"#4FC3F7\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M40 114 V138 M29.560000000000002 120 L50.44 132 M29.560000000000002 132 L50.44 120\" stroke=\"#4FC3F7\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M166 104 V128 M155.56 110 L176.44 122 M155.56 122 L176.44 110\" stroke=\"#4FC3F7\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
+              "alt": {
+                "ta": "வெள்ளைத் தரையில் விழும் பனித்துகள்கள்",
+                "en": "Snowflakes falling on white ground"
+              }
+            },
+            "audio": {
+              "file": "sneeuw.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "wolk",
+            "kind": "word",
+            "dutch": "de wolk",
+            "meaning": {
+              "ta": "மேகம்",
+              "en": "the cloud"
+            },
+            "pronunciation": {
+              "ta": "டெ வொல்க்",
+              "latin": "duh VOLK"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#B3E5FC\"/><g transform=\"translate(80 80) scale(1.6)\" fill=\"#FFFFFF\"><circle cx=\"-18\" cy=\"4\" r=\"14\"/><circle cx=\"2\" cy=\"-6\" r=\"18\"/><circle cx=\"22\" cy=\"4\" r=\"13\"/><rect x=\"-32\" y=\"4\" width=\"66\" height=\"14\" rx=\"7\"/></g><g transform=\"translate(140 136) scale(1)\" fill=\"#FFFFFF\"><circle cx=\"-18\" cy=\"4\" r=\"14\"/><circle cx=\"2\" cy=\"-6\" r=\"18\"/><circle cx=\"22\" cy=\"4\" r=\"13\"/><rect x=\"-32\" y=\"4\" width=\"66\" height=\"14\" rx=\"7\"/></g></svg>",
+              "alt": {
+                "ta": "நீல வானில் வெள்ளை மேகங்கள்",
+                "en": "White clouds in a blue sky"
+              }
+            },
+            "audio": {
+              "file": "wolk.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "het-is-koud",
+            "kind": "sentence",
+            "dutch": "Het is koud.",
+            "meaning": {
+              "ta": "குளிராக இருக்கிறது.",
+              "en": "It is cold."
+            },
+            "pronunciation": {
+              "ta": "ஹெட் இஸ் கௌட்.",
+              "latin": "ut is KOWT"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E1F5FE\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#FFFFFF\"/><g transform=\"translate(76 82) scale(1.05)\"><rect x=\"-15\" y=\"16\" width=\"30\" height=\"50\" rx=\"8\" fill=\"#6D4C41\"/><path d=\"M0 18 V64\" stroke=\"#00000033\" stroke-width=\"2\"/><rect x=\"-11\" y=\"62\" width=\"22\" height=\"24\" rx=\"4\" fill=\"#33415C\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-3 28\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-3\" cy=\"28\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L3 28\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"3\" cy=\"28\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 10 Q0 5 6 10\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(76 98) scale(0.32)\"><path d=\"M-40 -30 Q0 -6 40 -30 L44 -14 Q0 12 -44 -14 Z\" fill=\"#E53935\"/><path d=\"M14 -10 L28 56 H10 L2 -6 Z\" fill=\"#E53935\"/><path d=\"M8 20 H24 M10 34 H26\" stroke=\"#FFFFFF\" stroke-width=\"4\"/><path d=\"M12 56 V64 M18 56 V64 M24 56 V64\" stroke=\"#E53935\" stroke-width=\"3\"/></g><rect x=\"148\" y=\"44\" width=\"16\" height=\"80\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"3\"/><circle cx=\"156\" cy=\"130\" r=\"14\" fill=\"#1E88E5\"/><rect x=\"152\" y=\"114\" width=\"8\" height=\"16\" fill=\"#1E88E5\"/><path d=\"M130 26 V46 M121.3 31 L138.7 41 M121.3 41 L138.7 31\" stroke=\"#4FC3F7\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
+              "alt": {
+                "ta": "கோட் அணிந்த பெண் குளிரில் நடுங்குகிறார், அருகில் தாழ்ந்த வெப்பமானி",
+                "en": "A woman in a coat shivers next to a low thermometer and snowflakes"
+              }
+            },
+            "audio": {
+              "file": "het-is-koud.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "het-is-warm",
+            "kind": "sentence",
+            "dutch": "Het is warm.",
+            "meaning": {
+              "ta": "வெப்பமாக இருக்கிறது.",
+              "en": "It is warm."
+            },
+            "pronunciation": {
+              "ta": "ஹெட் இஸ் வர்ம்.",
+              "latin": "ut is VARM"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFE0B2\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><path d=\"M64.0 40.0 L71.0 40.0 M57.0 57.0 L61.9 61.9 M40.0 64.0 L40.0 71.0 M23.0 57.0 L18.1 61.9 M16.0 40.0 L9.0 40.0 M23.0 23.0 L18.1 18.1 M40.0 16.0 L40.0 9.0 M57.0 23.0 L61.9 18.1 \" stroke=\"#FF9800\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"40\" r=\"18\" fill=\"#FFC107\"/><g transform=\"translate(84 84) scale(1.05)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#F5F5F5\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#ECEFF1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-15 -8\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-15\" cy=\"-8\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L15 -8\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"15\" cy=\"-8\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><path d=\"M-9 1 Q-6 4 -3 1 M3 1 Q6 4 9 1\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-5 8 H5\" stroke=\"#14262A\" stroke-width=\"2\" stroke-linecap=\"round\"/></g><rect x=\"148\" y=\"44\" width=\"16\" height=\"80\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"3\"/><circle cx=\"156\" cy=\"130\" r=\"14\" fill=\"#E53935\"/><rect x=\"152\" y=\"60\" width=\"8\" height=\"70\" fill=\"#E53935\"/></svg>",
+              "alt": {
+                "ta": "சுட்டெரிக்கும் சூரியனுக்குக் கீழே ஒருவர், அருகில் உயர்ந்த வெப்பமானி",
+                "en": "A man under a hot sun next to a high thermometer"
+              }
+            },
+            "audio": {
+              "file": "het-is-warm.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "het-regent",
+            "kind": "sentence",
+            "dutch": "Het regent.",
+            "meaning": {
+              "ta": "மழை பெய்கிறது.",
+              "en": "It is raining."
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ரேஃகென்ட்.",
+              "latin": "ut RAY-khunt"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E3E8EC\"/><g transform=\"translate(100 36) scale(1.2)\" fill=\"#90A4AE\"><circle cx=\"-18\" cy=\"4\" r=\"14\"/><circle cx=\"2\" cy=\"-6\" r=\"18\"/><circle cx=\"22\" cy=\"4\" r=\"13\"/><rect x=\"-32\" y=\"4\" width=\"66\" height=\"14\" rx=\"7\"/></g><path d=\"M16 70 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M32 80 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M48 70 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M64 80 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M136 80 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M152 90 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M168 80 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M184 90 l-5 12\" stroke=\"#1E88E5\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(100 110) scale(0.85)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-2 40\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-2\" cy=\"40\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L2 40\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"2\" cy=\"40\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(100 70) scale(0.9)\"><path d=\"M-50 0 Q-50 -44 0 -44 Q50 -44 50 0 Q38 -10 25 0 Q12 -10 0 0 Q-12 -10 -25 0 Q-38 -10 -50 0 Z\" fill=\"#E53935\"/><path d=\"M0 0 V44 Q0 54 -10 54 Q-18 54 -18 46\" stroke=\"#424242\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "மழையில் ஒரு பெண் குடை பிடித்திருக்கிறார்",
+                "en": "A woman holds an umbrella in the rain"
+              }
+            },
+            "audio": {
+              "file": "het-regent.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "paraplu",
+            "kind": "word",
+            "dutch": "de paraplu",
+            "meaning": {
+              "ta": "குடை",
+              "en": "the umbrella"
+            },
+            "pronunciation": {
+              "ta": "டெ பராப்லூ",
+              "latin": "duh pah-rah-PLUU"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(100 96) scale(1.5)\"><path d=\"M-50 0 Q-50 -44 0 -44 Q50 -44 50 0 Q38 -10 25 0 Q12 -10 0 0 Q-12 -10 -25 0 Q-38 -10 -50 0 Z\" fill=\"#E53935\"/><path d=\"M0 0 V44 Q0 54 -10 54 Q-18 54 -18 46\" stroke=\"#424242\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு சிவப்புக் குடை",
+                "en": "A red umbrella"
+              }
+            },
+            "audio": {
+              "file": "paraplu.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-21-shopping",
+        "order": 21,
+        "title": {
+          "ta": "கடைக்குப் போவோம்",
+          "en": "Shopping"
+        },
+        "intro": {
+          "ta": "கடைகள், பணம், விலை கேட்பது.",
+          "en": "Shops, money and asking the price."
+        },
+        "items": [
+          {
+            "id": "winkel",
+            "kind": "word",
+            "dutch": "de winkel",
+            "meaning": {
+              "ta": "கடை",
+              "en": "the shop"
+            },
+            "pronunciation": {
+              "ta": "டெ வின்கெல்",
+              "latin": "duh VIN-kul"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 160 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#CFD8DC\"/><g transform=\"translate(100 110) scale(1.1)\"><rect x=\"-70\" y=\"-40\" width=\"140\" height=\"90\" fill=\"#FFF3E0\"/><path d=\"M-76 -40 H76 L70 -16 H-70 Z\" fill=\"#E53935\"/><path d=\"M-60 -40 L-62 -16 M-36 -40 L-36 -16 M-12 -40 V-16 M12 -40 V-16 M36 -40 V-16 M60 -40 L62 -16\" stroke=\"#FFFFFF\" stroke-width=\"8\"/><rect x=\"-60\" y=\"-6\" width=\"60\" height=\"44\" fill=\"#BBDEFB\"/><rect x=\"12\" y=\"-6\" width=\"40\" height=\"56\" fill=\"#8D6E63\"/><text x=\"0\" y=\"-48\" font-size=\"16\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">WINKEL</text></g></svg>",
+              "alt": {
+                "ta": "கோடுபோட்ட மேற்கூரையுடன் ஒரு சிறிய கடை",
+                "en": "A small shop with a striped awning"
+              }
+            },
+            "audio": {
+              "file": "winkel.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "markt",
+            "kind": "word",
+            "dutch": "de markt",
+            "meaning": {
+              "ta": "சந்தை",
+              "en": "the market"
+            },
+            "pronunciation": {
+              "ta": "டெ மர்க்ட்",
+              "latin": "duh MARKT"
+            },
+            "tip": {
+              "ta": "பல டச்சு ஊர்களில் வாரம் ஒருமுறை சந்தை கூடும்.",
+              "en": "Many Dutch towns have a market once a week."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#CFD8DC\"/><g transform=\"translate(100 104) scale(1.1)\"><path d=\"M-76 -56 H76 L68 -30 H-68 Z\" fill=\"#43A047\"/><path d=\"M-52 -56 L-54 -30 M-26 -56 V-30 M0 -56 V-30 M26 -56 V-30 M52 -56 L54 -30\" stroke=\"#FFFFFF\" stroke-width=\"8\"/><rect x=\"-66\" y=\"-30\" width=\"6\" height=\"86\" fill=\"#8D6E63\"/><rect x=\"60\" y=\"-30\" width=\"6\" height=\"86\" fill=\"#8D6E63\"/><rect x=\"-72\" y=\"10\" width=\"144\" height=\"18\" fill=\"#A1887F\"/></g><g transform=\"translate(56 106.2) scale(0.35200000000000004)\"><ellipse cx=\"0\" cy=\"4\" rx=\"38\" ry=\"32\" fill=\"#E53935\"/><path d=\"M0 -26 L-12 -34 L-4 -24 L-18 -22 L-2 -20 L0 -10 L4 -20 L18 -22 L4 -24 L12 -34 Z\" fill=\"#2E7D32\"/></g><g transform=\"translate(89 104) scale(0.33)\"><circle cx=\"0\" cy=\"0\" r=\"36\" fill=\"#FB8C00\"/><circle cx=\"-12\" cy=\"-12\" r=\"2\" fill=\"#E65100\"/><circle cx=\"8\" cy=\"10\" r=\"2\" fill=\"#E65100\"/><circle cx=\"14\" cy=\"-8\" r=\"2\" fill=\"#E65100\"/><path d=\"M0 -36 Q10 -50 22 -44 Q12 -32 0 -36 Z\" fill=\"#43A047\"/></g><g transform=\"translate(133 106.2) scale(0.44000000000000006)\"><path d=\"M-46 -14 Q-40 36 10 34 Q44 30 50 -8 Q40 14 6 16 Q-30 16 -38 -18 Z\" fill=\"#FFD54F\" stroke=\"#F9A825\" stroke-width=\"2.5\"/><path d=\"M-46 -14 L-42 -24\" stroke=\"#6D4C41\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g transform=\"translate(161.60000000000002 106.2) scale(0.28600000000000003)\"><path d=\"M0 -24 Q-36 -40 -38 0 Q-36 40 0 34 Q36 40 38 0 Q36 -40 0 -24 Z\" fill=\"#E53935\"/><path d=\"M0 -24 Q2 -38 8 -44\" stroke=\"#5D4037\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M6 -36 Q22 -50 30 -34 Q16 -28 6 -36 Z\" fill=\"#43A047\"/></g></svg>",
+              "alt": {
+                "ta": "பழங்களும் காய்கறிகளும் உள்ள சந்தைக் கடை",
+                "en": "A market stall with fruit and vegetables"
+              }
+            },
+            "audio": {
+              "file": "markt.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "geld",
+            "kind": "word",
+            "dutch": "het geld",
+            "meaning": {
+              "ta": "பணம்",
+              "en": "money"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ஃகெல்ட்",
+              "latin": "ut KHELT"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><g transform=\"translate(96 84) scale(1.2)\"><rect x=\"-56\" y=\"-28\" width=\"112\" height=\"56\" rx=\"6\" fill=\"#81C784\" stroke=\"#388E3C\" stroke-width=\"3\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#A5D6A7\"/><text x=\"0\" y=\"7\" font-size=\"20\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#1B5E20\">€</text><text x=\"-38\" y=\"-10\" font-size=\"14\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#1B5E20\">10</text></g><circle cx=\"70\" cy=\"150\" r=\"20\" fill=\"#FFCA28\" stroke=\"#F9A825\" stroke-width=\"3\"/><text x=\"70\" y=\"157\" font-size=\"20\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#8D6E00\">€</text><circle cx=\"120\" cy=\"150\" r=\"20\" fill=\"#FFCA28\" stroke=\"#F9A825\" stroke-width=\"3\"/><text x=\"120\" y=\"157\" font-size=\"20\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#8D6E00\">€</text></svg>",
+              "alt": {
+                "ta": "ஒரு பணத் தாளும் நாணயங்களும்",
+                "en": "A banknote and coins"
+              }
+            },
+            "audio": {
+              "file": "geld.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "euro",
+            "kind": "word",
+            "dutch": "de euro",
+            "meaning": {
+              "ta": "யூரோ (டச்சுப் பணம்)",
+              "en": "the euro"
+            },
+            "pronunciation": {
+              "ta": "டெ ஏரோ",
+              "latin": "duh UH-roh"
+            },
+            "tip": {
+              "ta": "ஒரு யூரோவுக்கு 100 சென்ட்.",
+              "en": "One euro has 100 cents."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><circle cx=\"100\" cy=\"100\" r=\"60\" fill=\"#FFCA28\" stroke=\"#F9A825\" stroke-width=\"3\"/><text x=\"100\" y=\"121\" font-size=\"60\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#8D6E00\">€</text></svg>",
+              "alt": {
+                "ta": "ஒரு பெரிய யூரோ நாணயம்",
+                "en": "A large euro coin"
+              }
+            },
+            "audio": {
+              "file": "euro.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "hoeveel-kost-het",
+            "kind": "sentence",
+            "dutch": "Hoeveel kost het?",
+            "meaning": {
+              "ta": "இது என்ன விலை?",
+              "en": "How much does it cost?"
+            },
+            "pronunciation": {
+              "ta": "ஹூஃபேல் கொஸ்ட் ஹெட்?",
+              "latin": "hoo-VAYL kost ut?"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(60 84) scale(1)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L38 20\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"20\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(140 120) scale(0.7)\"><path d=\"M-44 16 V-6 Q-44 -30 0 -30 Q44 -30 44 -6 V16 Z\" fill=\"#D7A15A\"/><path d=\"M-20 -22 L-14 -8 M0 -26 L4 -10 M20 -22 L22 -8\" stroke=\"#A86F2A\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"translate(140 62) scale(0.7)\"><path d=\"M-50 -28 H30 L56 0 L30 28 H-50 Z\" fill=\"#FFE082\" stroke=\"#F9A825\" stroke-width=\"3\"/><circle cx=\"34\" cy=\"0\" r=\"5\" fill=\"#FFFFFF\"/><text x=\"-8\" y=\"10\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">€ ?</text></g></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் ரொட்டியின் விலையைக் கேட்கிறார்",
+                "en": "A woman asks the price of a loaf of bread"
+              }
+            },
+            "audio": {
+              "file": "hoeveel-kost-het.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "duur",
+            "kind": "word",
+            "dutch": "duur",
+            "meaning": {
+              "ta": "விலை அதிகம்",
+              "en": "expensive"
+            },
+            "pronunciation": {
+              "ta": "டூர்",
+              "latin": "duur"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><g transform=\"translate(100 90) scale(1.2)\"><path d=\"M-50 -28 H30 L56 0 L30 28 H-50 Z\" fill=\"#EF9A9A\" stroke=\"#F9A825\" stroke-width=\"3\"/><circle cx=\"34\" cy=\"0\" r=\"5\" fill=\"#FFFFFF\"/><text x=\"-8\" y=\"10\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">€ 99</text></g><circle cx=\"60\" cy=\"156\" r=\"12\" fill=\"#FFCA28\" stroke=\"#F9A825\" stroke-width=\"3\"/><text x=\"60\" y=\"160.2\" font-size=\"12\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#8D6E00\">€</text><circle cx=\"84\" cy=\"156\" r=\"12\" fill=\"#FFCA28\" stroke=\"#F9A825\" stroke-width=\"3\"/><text x=\"84\" y=\"160.2\" font-size=\"12\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#8D6E00\">€</text><circle cx=\"108\" cy=\"156\" r=\"12\" fill=\"#FFCA28\" stroke=\"#F9A825\" stroke-width=\"3\"/><text x=\"108\" y=\"160.2\" font-size=\"12\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#8D6E00\">€</text><circle cx=\"132\" cy=\"156\" r=\"12\" fill=\"#FFCA28\" stroke=\"#F9A825\" stroke-width=\"3\"/><text x=\"132\" y=\"160.2\" font-size=\"12\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#8D6E00\">€</text><circle cx=\"72\" cy=\"136\" r=\"12\" fill=\"#FFCA28\" stroke=\"#F9A825\" stroke-width=\"3\"/><text x=\"72\" y=\"140.2\" font-size=\"12\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#8D6E00\">€</text><circle cx=\"96\" cy=\"136\" r=\"12\" fill=\"#FFCA28\" stroke=\"#F9A825\" stroke-width=\"3\"/><text x=\"96\" y=\"140.2\" font-size=\"12\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#8D6E00\">€</text><circle cx=\"120\" cy=\"136\" r=\"12\" fill=\"#FFCA28\" stroke=\"#F9A825\" stroke-width=\"3\"/><text x=\"120\" y=\"140.2\" font-size=\"12\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#8D6E00\">€</text></svg>",
+              "alt": {
+                "ta": "அதிக விலை எழுதிய விலைச்சீட்டு",
+                "en": "A price tag with a high price"
+              }
+            },
+            "audio": {
+              "file": "duur.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "goedkoop",
+            "kind": "word",
+            "dutch": "goedkoop",
+            "meaning": {
+              "ta": "விலை குறைவு (மலிவு)",
+              "en": "cheap"
+            },
+            "pronunciation": {
+              "ta": "ஃகூட்கோப்",
+              "latin": "khoot-KOHP"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><g transform=\"translate(100 90) scale(1.2)\"><path d=\"M-50 -28 H30 L56 0 L30 28 H-50 Z\" fill=\"#A5D6A7\" stroke=\"#F9A825\" stroke-width=\"3\"/><circle cx=\"34\" cy=\"0\" r=\"5\" fill=\"#FFFFFF\"/><text x=\"-8\" y=\"10\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">€ 1</text></g><circle cx=\"100\" cy=\"150\" r=\"12\" fill=\"#FFCA28\" stroke=\"#F9A825\" stroke-width=\"3\"/><text x=\"100\" y=\"154.2\" font-size=\"12\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#8D6E00\">€</text></svg>",
+              "alt": {
+                "ta": "குறைந்த விலை எழுதிய விலைச்சீட்டு",
+                "en": "A price tag with a low price"
+              }
+            },
+            "audio": {
+              "file": "goedkoop.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ik-wil-graag-een-brood",
+            "kind": "sentence",
+            "dutch": "Ik wil graag een brood.",
+            "meaning": {
+              "ta": "எனக்கு ஒரு ரொட்டி வேண்டும்.",
+              "en": "I would like a loaf of bread."
+            },
+            "pronunciation": {
+              "ta": "இக் வில் ஃக்ராஃக் என் ப்ரோட்.",
+              "latin": "ik vil KHRAHKH un BROHT"
+            },
+            "tip": {
+              "ta": "\"graag\" சேர்த்தால் மரியாதையாக இருக்கும். எதைக் கேட்கும்போதும் பயன்படுத்துங்கள்.",
+              "en": "\"graag\" makes it polite. Use it to ask for anything."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(56 84) scale(1)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L38 20\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"20\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(150 84) scale(1)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#FFFFFF\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#33415C\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#F1C27D\"/><path d=\"M-12 22 L-18 52\" stroke=\"#F1C27D\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#F1C27D\"/><path d=\"M12 22 L34 32\" stroke=\"#F1C27D\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"32\" r=\"5\" fill=\"#F1C27D\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#F1C27D\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#E6B84F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><rect x=\"10\" y=\"10\" width=\"74\" height=\"46\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\"/><path d=\"M28 54.5 L22 70 L38 54.5 Z\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"29\" y=\"52\" width=\"10\" height=\"4\" fill=\"#FFFFFF\"/><g transform=\"translate(47 38) scale(0.5)\"><path d=\"M-44 16 V-6 Q-44 -30 0 -30 Q44 -30 44 -6 V16 Z\" fill=\"#D7A15A\"/><path d=\"M-20 -22 L-14 -8 M0 -26 L4 -10 M20 -22 L22 -8\" stroke=\"#A86F2A\" stroke-width=\"4\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் ரொட்டிக் கடைக்காரரிடம் ரொட்டி கேட்கிறார்",
+                "en": "A woman asks the baker for a loaf of bread"
+              }
+            },
+            "audio": {
+              "file": "ik-wil-graag-een-brood.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "kassa",
+            "kind": "word",
+            "dutch": "de kassa",
+            "meaning": {
+              "ta": "பணம் செலுத்தும் இடம்",
+              "en": "the checkout"
+            },
+            "pronunciation": {
+              "ta": "டெ கஸ்ஸா",
+              "latin": "duh KAHS-sah"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(100 104) scale(1.3)\"><rect x=\"-56\" y=\"-6\" width=\"112\" height=\"44\" rx=\"6\" fill=\"#546E7A\"/><rect x=\"-40\" y=\"-50\" width=\"64\" height=\"36\" rx=\"4\" fill=\"#263238\"/><text x=\"-8\" y=\"-24\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#69F0AE\">€ 5,-</text><g fill=\"#B0BEC5\"><rect x=\"-44\" y=\"2\" width=\"16\" height=\"10\" rx=\"2\"/><rect x=\"-22\" y=\"2\" width=\"16\" height=\"10\" rx=\"2\"/><rect x=\"0\" y=\"2\" width=\"16\" height=\"10\" rx=\"2\"/><rect x=\"-44\" y=\"16\" width=\"16\" height=\"10\" rx=\"2\"/><rect x=\"-22\" y=\"16\" width=\"16\" height=\"10\" rx=\"2\"/><rect x=\"0\" y=\"16\" width=\"16\" height=\"10\" rx=\"2\"/></g><rect x=\"24\" y=\"2\" width=\"22\" height=\"24\" rx=\"3\" fill=\"#FFCA28\"/></g></svg>",
+              "alt": {
+                "ta": "பணம் செலுத்தும் இடத்தில் ஒரு பணப்பெட்டி",
+                "en": "A cash register at the checkout"
+              }
+            },
+            "audio": {
+              "file": "kassa.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "tas",
+            "kind": "word",
+            "dutch": "de tas",
+            "meaning": {
+              "ta": "பை",
+              "en": "the bag"
+            },
+            "pronunciation": {
+              "ta": "டெ டஸ்",
+              "latin": "duh TAHS"
+            },
+            "tip": {
+              "ta": "உங்கள் சொந்தப் பையைக் கொண்டு செல்லுங்கள். கடையில் பைக்குப் பணம் கேட்பார்கள்.",
+              "en": "Bring your own bag. Shop bags cost money."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><g transform=\"translate(100 110) scale(1.3)\"><path d=\"M-22 -30 Q-22 -56 0 -56 Q22 -56 22 -30\" stroke=\"#5D4037\" stroke-width=\"6\" fill=\"none\"/><path d=\"M-46 -30 H46 L40 44 H-40 Z\" fill=\"#8D6E63\"/><path d=\"M-14 -30 V-20 M14 -30 V-20\" stroke=\"#5D4037\" stroke-width=\"4\"/></g><path d=\"M66 70 Q80 48 92 70\" stroke=\"#43A047\" stroke-width=\"6\" fill=\"none\"/><g transform=\"translate(116 58) scale(0.4)\"><path d=\"M-12 -30 L12 -30 L2 44 Q0 48 -2 44 Z\" fill=\"#FB8C00\"/><path d=\"M-6 -14 H0 M2 4 H8 M-4 20 H1\" stroke=\"#E65100\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M0 -30 L-14 -52 M0 -30 L0 -56 M0 -30 L14 -52\" stroke=\"#43A047\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு கடைப் பை",
+                "en": "A shopping bag"
+              }
+            },
+            "audio": {
+              "file": "tas.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-22-getting-around",
+        "order": 22,
+        "title": {
+          "ta": "பயணமும் இடங்களும்",
+          "en": "Getting around"
+        },
+        "intro": {
+          "ta": "பேருந்து, ரயில், சைக்கிள், ஊரின் முக்கிய இடங்கள்.",
+          "en": "Bus, train, bicycle and important places in town."
+        },
+        "items": [
+          {
+            "id": "bus",
+            "kind": "word",
+            "dutch": "de bus",
+            "meaning": {
+              "ta": "பேருந்து",
+              "en": "the bus"
+            },
+            "pronunciation": {
+              "ta": "டெ புஸ்",
+              "latin": "duh BUS"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 150 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#B0BEC5\"/><path d=\"M10 175 H190\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-dasharray=\"14 10\"/><g transform=\"translate(100 112) scale(1.1)\"><rect x=\"-74\" y=\"-40\" width=\"148\" height=\"72\" rx=\"12\" fill=\"#FFC107\"/><rect x=\"-64\" y=\"-30\" width=\"26\" height=\"24\" rx=\"4\" fill=\"#E3F2FD\"/><rect x=\"-32\" y=\"-30\" width=\"26\" height=\"24\" rx=\"4\" fill=\"#E3F2FD\"/><rect x=\"0\" y=\"-30\" width=\"26\" height=\"24\" rx=\"4\" fill=\"#E3F2FD\"/><rect x=\"34\" y=\"-30\" width=\"30\" height=\"40\" rx=\"4\" fill=\"#90CAF9\"/><rect x=\"-74\" y=\"8\" width=\"108\" height=\"6\" fill=\"#F57F17\"/><circle cx=\"-44\" cy=\"34\" r=\"12\" fill=\"#263238\"/><circle cx=\"44\" cy=\"34\" r=\"12\" fill=\"#263238\"/></g></svg>",
+              "alt": {
+                "ta": "சாலையில் ஒரு மஞ்சள் பேருந்து",
+                "en": "A yellow bus on the road"
+              }
+            },
+            "audio": {
+              "file": "bus.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "trein",
+            "kind": "word",
+            "dutch": "de trein",
+            "meaning": {
+              "ta": "ரயில்",
+              "en": "the train"
+            },
+            "pronunciation": {
+              "ta": "டெ ட்ரேய்ன்",
+              "latin": "duh TRAYN"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 160 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(96 116) scale(1.05)\"><path d=\"M-70 30 V-30 Q-70 -44 -54 -44 H50 Q74 -44 76 -10 V30 Z\" fill=\"#FFC107\"/><rect x=\"-70\" y=\"-6\" width=\"146\" height=\"14\" fill=\"#1A237E\"/><rect x=\"-58\" y=\"-34\" width=\"26\" height=\"22\" rx=\"4\" fill=\"#E3F2FD\"/><rect x=\"-24\" y=\"-34\" width=\"26\" height=\"22\" rx=\"4\" fill=\"#E3F2FD\"/><rect x=\"10\" y=\"-34\" width=\"26\" height=\"22\" rx=\"4\" fill=\"#E3F2FD\"/><path d=\"M48 -34 H64 Q70 -24 70 -12 H48 Z\" fill=\"#E3F2FD\"/><rect x=\"-84\" y=\"34\" width=\"168\" height=\"5\" fill=\"#616161\"/><circle cx=\"-44\" cy=\"32\" r=\"8\" fill=\"#263238\"/><circle cx=\"44\" cy=\"32\" r=\"8\" fill=\"#263238\"/></g></svg>",
+              "alt": {
+                "ta": "மஞ்சளும் நீலமும் உள்ள டச்சு ரயில்",
+                "en": "A yellow and blue Dutch train"
+              }
+            },
+            "audio": {
+              "file": "trein.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "fiets",
+            "kind": "word",
+            "dutch": "de fiets",
+            "meaning": {
+              "ta": "சைக்கிள் (மிதிவண்டி)",
+              "en": "the bicycle"
+            },
+            "pronunciation": {
+              "ta": "டெ ஃபீட்ஸ்",
+              "latin": "duh FEETS"
+            },
+            "tip": {
+              "ta": "நெதர்லாந்தில் மக்களை விட சைக்கிள்கள் அதிகம்!",
+              "en": "The Netherlands has more bicycles than people!"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M0 160 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(100 112) scale(1.1)\"><circle cx=\"-44\" cy=\"16\" r=\"28\" fill=\"none\" stroke=\"#263238\" stroke-width=\"6\"/><circle cx=\"44\" cy=\"16\" r=\"28\" fill=\"none\" stroke=\"#263238\" stroke-width=\"6\"/><path d=\"M-44 16 L-10 16 L22 -20 L-20 -20 Z M-10 16 L-24 -32 M22 -20 L44 16 M22 -20 L16 -36\" stroke=\"#E53935\" stroke-width=\"6\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M-34 -32 H-14 M8 -38 H26\" stroke=\"#263238\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு சிவப்புச் சைக்கிள்",
+                "en": "A red bicycle"
+              }
+            },
+            "audio": {
+              "file": "fiets.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "auto",
+            "kind": "word",
+            "dutch": "de auto",
+            "meaning": {
+              "ta": "கார்",
+              "en": "the car"
+            },
+            "pronunciation": {
+              "ta": "டெ ஔடோ",
+              "latin": "duh OW-toh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 150 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#B0BEC5\"/><path d=\"M10 175 H190\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-dasharray=\"14 10\"/><g transform=\"translate(100 124) scale(1.1)\"><path d=\"M-74 20 V-2 Q-72 -12 -58 -14 L-38 -40 H30 L52 -14 Q74 -12 74 2 V20 Z\" fill=\"#1E88E5\"/><path d=\"M-32 -32 H-4 V-14 H-48 Z M4 -32 H26 L42 -14 H4 Z\" fill=\"#E3F2FD\"/><circle cx=\"-42\" cy=\"22\" r=\"14\" fill=\"#263238\"/><circle cx=\"42\" cy=\"22\" r=\"14\" fill=\"#263238\"/><circle cx=\"-42\" cy=\"22\" r=\"5\" fill=\"#B0BEC5\"/><circle cx=\"42\" cy=\"22\" r=\"5\" fill=\"#B0BEC5\"/></g></svg>",
+              "alt": {
+                "ta": "சாலையில் ஒரு நீலக் கார்",
+                "en": "A blue car on the road"
+              }
+            },
+            "audio": {
+              "file": "auto.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "vliegtuig",
+            "kind": "word",
+            "dutch": "het vliegtuig",
+            "meaning": {
+              "ta": "விமானம்",
+              "en": "the aeroplane"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ஃப்லீஃக்டௌஃக்",
+              "latin": "ut VLEEKH-towkh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#B3E5FC\"/><g transform=\"translate(40 160) scale(0.7)\" fill=\"#FFFFFF\"><circle cx=\"-18\" cy=\"4\" r=\"14\"/><circle cx=\"2\" cy=\"-6\" r=\"18\"/><circle cx=\"22\" cy=\"4\" r=\"13\"/><rect x=\"-32\" y=\"4\" width=\"66\" height=\"14\" rx=\"7\"/></g><g transform=\"translate(160 44) scale(0.6)\" fill=\"#FFFFFF\"><circle cx=\"-18\" cy=\"4\" r=\"14\"/><circle cx=\"2\" cy=\"-6\" r=\"18\"/><circle cx=\"22\" cy=\"4\" r=\"13\"/><rect x=\"-32\" y=\"4\" width=\"66\" height=\"14\" rx=\"7\"/></g><g transform=\"translate(100 100) scale(1.05)\"><path d=\"M-70 4 Q-74 -6 -60 -8 H54 Q76 -6 78 4 Q76 12 54 12 H-60 Q-74 12 -70 4 Z\" fill=\"#ECEFF1\" stroke=\"#90A4AE\" stroke-width=\"2\"/><path d=\"M-4 -6 L-30 -48 H-14 L26 -6 Z M-4 12 L-30 54 H-14 L26 12 Z\" fill=\"#1E88E5\"/><path d=\"M-60 -6 L-74 -30 H-62 L-44 -6 Z\" fill=\"#1E88E5\"/><g fill=\"#90CAF9\"><circle cx=\"30\" cy=\"2\" r=\"3\"/><circle cx=\"18\" cy=\"2\" r=\"3\"/><circle cx=\"6\" cy=\"2\" r=\"3\"/><circle cx=\"-6\" cy=\"2\" r=\"3\"/></g></g></svg>",
+              "alt": {
+                "ta": "மேகங்களுக்கு நடுவே பறக்கும் விமானம்",
+                "en": "An aeroplane flying between clouds"
+              }
+            },
+            "audio": {
+              "file": "vliegtuig.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "station",
+            "kind": "word",
+            "dutch": "het station",
+            "meaning": {
+              "ta": "ரயில் நிலையம்",
+              "en": "the railway station"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ஸ்டாஷொன்",
+              "latin": "ut stah-SHON"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 150 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#B0BEC5\"/><rect x=\"25\" y=\"50\" width=\"150\" height=\"70\" fill=\"#A1887F\"/><path d=\"M20 50 L100 20 L180 50 Z\" fill=\"#6D4C41\"/><circle cx=\"100\" cy=\"82\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"6\"/><path d=\"M100.0 65.6 L100.0 63.6 M108.2 67.8 L109.2 66.1 M114.2 73.8 L115.9 72.8 M116.4 82.0 L118.4 82.0 M114.2 90.2 L115.9 91.2 M108.2 96.2 L109.2 97.9 M100.0 98.4 L100.0 100.4 M91.8 96.2 L90.8 97.9 M85.8 90.2 L84.1 91.2 M83.6 82.0 L81.6 82.0 M85.8 73.8 L84.1 72.8 M91.8 67.8 L90.8 66.1 \" stroke=\"#14262A\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"70.8\" font-size=\"4.8\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">12</text><text x=\"113.2\" y=\"84.0\" font-size=\"4.8\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">3</text><text x=\"100.0\" y=\"97.2\" font-size=\"4.8\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">6</text><text x=\"86.8\" y=\"84.0\" font-size=\"4.8\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#14262A\">9</text><path d=\"M100 82 L92.1 76.5\" stroke=\"#14262A\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M100 82 L112.5 74.8\" stroke=\"#F26A1B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"82\" r=\"5\" fill=\"#14262A\"/><g transform=\"translate(100 150) scale(0.55)\"><path d=\"M-70 30 V-30 Q-70 -44 -54 -44 H50 Q74 -44 76 -10 V30 Z\" fill=\"#FFC107\"/><rect x=\"-70\" y=\"-6\" width=\"146\" height=\"14\" fill=\"#1A237E\"/><rect x=\"-58\" y=\"-34\" width=\"26\" height=\"22\" rx=\"4\" fill=\"#E3F2FD\"/><rect x=\"-24\" y=\"-34\" width=\"26\" height=\"22\" rx=\"4\" fill=\"#E3F2FD\"/><rect x=\"10\" y=\"-34\" width=\"26\" height=\"22\" rx=\"4\" fill=\"#E3F2FD\"/><path d=\"M48 -34 H64 Q70 -24 70 -12 H48 Z\" fill=\"#E3F2FD\"/><rect x=\"-84\" y=\"34\" width=\"168\" height=\"5\" fill=\"#616161\"/><circle cx=\"-44\" cy=\"32\" r=\"8\" fill=\"#263238\"/><circle cx=\"44\" cy=\"32\" r=\"8\" fill=\"#263238\"/></g></svg>",
+              "alt": {
+                "ta": "பெரிய கடிகாரத்துடன் ரயில் நிலையக் கட்டடமும் ரயிலும்",
+                "en": "A station building with a big clock and a train"
+              }
+            },
+            "audio": {
+              "file": "station.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "halte",
+            "kind": "word",
+            "dutch": "de halte",
+            "meaning": {
+              "ta": "பேருந்து நிறுத்தம்",
+              "en": "the bus stop"
+            },
+            "pronunciation": {
+              "ta": "டெ ஹல்டெ",
+              "latin": "duh HAHL-tuh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 150 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#B0BEC5\"/><path d=\"M10 175 H190\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-dasharray=\"14 10\"/><rect x=\"68\" y=\"50\" width=\"4\" height=\"116\" fill=\"#795548\"/><rect x=\"40\" y=\"26\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#1E3A8A\" stroke-width=\"4\"/><g transform=\"translate(70 52) scale(0.3)\"><rect x=\"-74\" y=\"-40\" width=\"148\" height=\"72\" rx=\"12\" fill=\"#FFC107\"/><rect x=\"-64\" y=\"-30\" width=\"26\" height=\"24\" rx=\"4\" fill=\"#E3F2FD\"/><rect x=\"-32\" y=\"-30\" width=\"26\" height=\"24\" rx=\"4\" fill=\"#E3F2FD\"/><rect x=\"0\" y=\"-30\" width=\"26\" height=\"24\" rx=\"4\" fill=\"#E3F2FD\"/><rect x=\"34\" y=\"-30\" width=\"30\" height=\"40\" rx=\"4\" fill=\"#90CAF9\"/><rect x=\"-74\" y=\"8\" width=\"108\" height=\"6\" fill=\"#F57F17\"/><circle cx=\"-44\" cy=\"34\" r=\"12\" fill=\"#263238\"/><circle cx=\"44\" cy=\"34\" r=\"12\" fill=\"#263238\"/></g><g transform=\"translate(140 90) scale(0.9)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#26A69A\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#00796B\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "பேருந்துப் படம் உள்ள நிறுத்தப் பலகை",
+                "en": "A bus stop sign with a picture of a bus"
+              }
+            },
+            "audio": {
+              "file": "halte.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ziekenhuis",
+            "kind": "word",
+            "dutch": "het ziekenhuis",
+            "meaning": {
+              "ta": "மருத்துவமனை",
+              "en": "the hospital"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் ஸீகென்ஹௌஸ்",
+              "latin": "ut ZEE-kun-hows"
+            },
+            "tip": {
+              "ta": "\"ziek\" என்றால் நோய், \"huis\" என்றால் வீடு: நோயாளிகளுக்கான வீடு.",
+              "en": "\"ziek\" means ill and \"huis\" means house: the house for the ill."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 160 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><rect x=\"30\" y=\"50\" width=\"140\" height=\"110\" fill=\"#FFFFFF\"/><path d=\"M94 60 H106 V72 H118 V84 H106 V96 H94 V84 H82 V72 H94 Z\" fill=\"#D32F2F\"/><g fill=\"#90CAF9\"><rect x=\"44\" y=\"106\" width=\"22\" height=\"16\"/><rect x=\"134\" y=\"106\" width=\"22\" height=\"16\"/><rect x=\"44\" y=\"132\" width=\"22\" height=\"16\"/><rect x=\"134\" y=\"132\" width=\"22\" height=\"16\"/></g><rect x=\"86\" y=\"124\" width=\"28\" height=\"36\" fill=\"#90A4AE\"/></svg>",
+              "alt": {
+                "ta": "சிவப்புச் சிலுவையுடன் வெள்ளை மருத்துவமனைக் கட்டடம்",
+                "en": "A white hospital building with a red cross"
+              }
+            },
+            "audio": {
+              "file": "ziekenhuis.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "apotheek",
+            "kind": "word",
+            "dutch": "de apotheek",
+            "meaning": {
+              "ta": "மருந்துக்கடை",
+              "en": "the pharmacy"
+            },
+            "pronunciation": {
+              "ta": "டெ அபோடேக்",
+              "latin": "duh ah-poh-TAYK"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M0 160 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#CFD8DC\"/><rect x=\"25\" y=\"60\" width=\"150\" height=\"100\" fill=\"#FFFFFF\"/><path d=\"M94 68 H106 V80 H118 V92 H106 V104 H94 V92 H82 V80 H94 Z\" fill=\"#2E9E4F\"/><g transform=\"translate(88 134) scale(0.42)\"><rect x=\"-26\" y=\"-44\" width=\"52\" height=\"16\" rx=\"4\" fill=\"#E53935\"/><rect x=\"-22\" y=\"-28\" width=\"44\" height=\"64\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"3\"/><rect x=\"-22\" y=\"-8\" width=\"44\" height=\"22\" fill=\"#81C784\"/><rect x=\"32\" y=\"20\" width=\"30\" height=\"14\" rx=\"7\" fill=\"#42A5F5\"/><path d=\"M47 20 V34\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"0\" r=\"8\" fill=\"#FFCA28\"/></g><g transform=\"translate(120 134) scale(0.42)\"><rect x=\"-26\" y=\"-44\" width=\"52\" height=\"16\" rx=\"4\" fill=\"#E53935\"/><rect x=\"-22\" y=\"-28\" width=\"44\" height=\"64\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"3\"/><rect x=\"-22\" y=\"-8\" width=\"44\" height=\"22\" fill=\"#81C784\"/><rect x=\"32\" y=\"20\" width=\"30\" height=\"14\" rx=\"7\" fill=\"#42A5F5\"/><path d=\"M47 20 V34\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"0\" r=\"8\" fill=\"#FFCA28\"/></g></svg>",
+              "alt": {
+                "ta": "பச்சைச் சிலுவையும் மருந்துகளும் உள்ள மருந்துக்கடை",
+                "en": "A pharmacy with a green cross and medicine"
+              }
+            },
+            "audio": {
+              "file": "apotheek.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "supermarkt",
+            "kind": "word",
+            "dutch": "de supermarkt",
+            "meaning": {
+              "ta": "பல்பொருள் அங்காடி",
+              "en": "the supermarket"
+            },
+            "pronunciation": {
+              "ta": "டெ ஸூபெர்மர்க்ட்",
+              "latin": "duh SUU-per-markt"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 168 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#CFD8DC\"/><g transform=\"translate(80 98) scale(0.45)\"><path d=\"M-44 16 V-6 Q-44 -30 0 -30 Q44 -30 44 -6 V16 Z\" fill=\"#D7A15A\"/><path d=\"M-20 -22 L-14 -8 M0 -26 L4 -10 M20 -22 L22 -8\" stroke=\"#A86F2A\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"translate(112 96) scale(0.4)\"><rect x=\"-8\" y=\"-48\" width=\"16\" height=\"14\" fill=\"#1E88E5\"/><path d=\"M-8 -34 Q-24 -26 -24 -6 V40 H24 V-6 Q24 -26 8 -34 Z\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"3\"/></g><g transform=\"translate(132 104) scale(0.3)\"><path d=\"M0 -24 Q-36 -40 -38 0 Q-36 40 0 34 Q36 40 38 0 Q36 -40 0 -24 Z\" fill=\"#E53935\"/><path d=\"M0 -24 Q2 -38 8 -44\" stroke=\"#5D4037\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M6 -36 Q22 -50 30 -34 Q16 -28 6 -36 Z\" fill=\"#43A047\"/></g><g transform=\"translate(96 120) scale(1.1)\"><path d=\"M-60 -40 H-44 L-30 20 H40 L52 -24 H-40\" stroke=\"#37474F\" stroke-width=\"6\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M-36 -18 H48 L40 14 H-30 Z\" fill=\"#FFB74D\"/><circle cx=\"-24\" cy=\"34\" r=\"8\" fill=\"#37474F\"/><circle cx=\"32\" cy=\"34\" r=\"8\" fill=\"#37474F\"/></g></svg>",
+              "alt": {
+                "ta": "உணவுப் பொருள்கள் நிறைந்த தள்ளுவண்டி",
+                "en": "A shopping trolley full of food"
+              }
+            },
+            "audio": {
+              "file": "supermarkt.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-23-directions",
+        "order": 23,
+        "title": {
+          "ta": "வழி கேட்பது",
+          "en": "Finding the way"
+        },
+        "intro": {
+          "ta": "இடது, வலது, நேராக, எங்கே என்று கேட்பது.",
+          "en": "Left, right, straight on, and asking where things are."
+        },
+        "items": [
+          {
+            "id": "waar-is-de-wc",
+            "kind": "sentence",
+            "dutch": "Waar is de wc?",
+            "meaning": {
+              "ta": "கழிப்பறை எங்கே?",
+              "en": "Where is the toilet?"
+            },
+            "pronunciation": {
+              "ta": "வார் இஸ் டெ வே-ஸே?",
+              "latin": "vahr is duh vay-SAY?"
+            },
+            "tip": {
+              "ta": "மிகவும் பயனுள்ளது! கடைகளிலும் நிலையங்களிலும் கழிப்பறைக்குச் சில நேரம் 50 சென்ட் கட்டணம்.",
+              "en": "Very useful! Toilets in shops and stations sometimes cost 50 cents."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(60 84) scale(1)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L38 20\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"20\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-5 8 H5\" stroke=\"#14262A\" stroke-width=\"2\" stroke-linecap=\"round\"/></g><rect x=\"148\" y=\"60\" width=\"4\" height=\"110\" fill=\"#795548\"/><path d=\"M116 40 H176 L188 58 L176 76 H116 Z\" fill=\"#1E88E5\"/><text x=\"148\" y=\"66\" font-size=\"22\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#FFFFFF\">WC</text><text x=\"100\" y=\"40\" font-size=\"28\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#F26A1B\">?</text></svg>",
+              "alt": {
+                "ta": "WC என்ற பலகையை நோக்கி ஒரு பெண் வழி கேட்கிறார்",
+                "en": "A woman asks the way to a sign that says WC"
+              }
+            },
+            "audio": {
+              "file": "waar-is-de-wc.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "links",
+            "kind": "word",
+            "dutch": "links",
+            "meaning": {
+              "ta": "இடது",
+              "en": "left"
+            },
+            "pronunciation": {
+              "ta": "லின்க்ஸ்",
+              "latin": "links"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M150 86 H86 V62 L40 100 L86 138 V114 H150 Z\" fill=\"#0B5D5E\"/></svg>",
+              "alt": {
+                "ta": "இடது பக்கம் காட்டும் பெரிய அம்புக்குறி",
+                "en": "A big arrow pointing left"
+              }
+            },
+            "audio": {
+              "file": "links.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "rechts",
+            "kind": "word",
+            "dutch": "rechts",
+            "meaning": {
+              "ta": "வலது",
+              "en": "right"
+            },
+            "pronunciation": {
+              "ta": "ரெஃக்ட்ஸ்",
+              "latin": "rekhts"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M50 86 H114 V62 L160 100 L114 138 V114 H50 Z\" fill=\"#0B5D5E\"/></svg>",
+              "alt": {
+                "ta": "வலது பக்கம் காட்டும் பெரிய அம்புக்குறி",
+                "en": "A big arrow pointing right"
+              }
+            },
+            "audio": {
+              "file": "rechts.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "rechtdoor",
+            "kind": "word",
+            "dutch": "rechtdoor",
+            "meaning": {
+              "ta": "நேராக",
+              "en": "straight on"
+            },
+            "pronunciation": {
+              "ta": "ரெஃக்ட்டோர்",
+              "latin": "rekht-DOHR"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M86 160 V96 H62 L100 46 L138 96 H114 V160 Z\" fill=\"#F26A1B\"/></svg>",
+              "alt": {
+                "ta": "நேராகக் காட்டும் பெரிய அம்புக்குறி",
+                "en": "A big arrow pointing straight ahead"
+              }
+            },
+            "audio": {
+              "file": "rechtdoor.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "hier",
+            "kind": "word",
+            "dutch": "hier",
+            "meaning": {
+              "ta": "இங்கே",
+              "en": "here"
+            },
+            "pronunciation": {
+              "ta": "ஹீர்",
+              "latin": "heer"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 160 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(70 74) scale(1)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L38 20\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"20\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(132 120) scale(0.9)\"><path d=\"M0 40 Q-30 0 -30 -14 A30 30 0 1 1 30 -14 Q30 0 0 40 Z\" fill=\"#E53935\"/><circle cx=\"0\" cy=\"-14\" r=\"11\" fill=\"#FFFFFF\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் தன் அருகில் தரையில் உள்ள குறியைச் சுட்டிக்காட்டுகிறார்",
+                "en": "A woman points at a pin on the ground next to her"
+              }
+            },
+            "audio": {
+              "file": "hier.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "daar",
+            "kind": "word",
+            "dutch": "daar",
+            "meaning": {
+              "ta": "அங்கே",
+              "en": "there"
+            },
+            "pronunciation": {
+              "ta": "டார்",
+              "latin": "dahr"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 140 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(160 100) scale(0.55)\"><path d=\"M-24 60 V0 L0 -24 L24 0 V60 Z\" fill=\"#C46B4E\"/><rect x=\"-14\" y=\"6\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"4\" y=\"6\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"-14\" y=\"26\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"4\" y=\"26\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"-6\" y=\"44\" width=\"12\" height=\"16\" fill=\"#5D4037\"/></g><g transform=\"translate(56 84) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L38 20\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"20\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><path d=\"M98 104 H140\" stroke=\"#F26A1B\" stroke-width=\"4\" stroke-dasharray=\"6 6\"/></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் தொலைவில் உள்ள வீட்டைச் சுட்டிக்காட்டுகிறார்",
+                "en": "A woman points at a house far away"
+              }
+            },
+            "audio": {
+              "file": "daar.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "dichtbij",
+            "kind": "word",
+            "dutch": "dichtbij",
+            "meaning": {
+              "ta": "அருகில்",
+              "en": "near"
+            },
+            "pronunciation": {
+              "ta": "டிஃக்ட்பேய்",
+              "latin": "dikht-BAY"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M0 168 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#CFD8DC\"/><g transform=\"translate(122 118) scale(0.85)\"><rect x=\"-70\" y=\"-40\" width=\"140\" height=\"90\" fill=\"#FFF3E0\"/><path d=\"M-76 -40 H76 L70 -16 H-70 Z\" fill=\"#E53935\"/><path d=\"M-60 -40 L-62 -16 M-36 -40 L-36 -16 M-12 -40 V-16 M12 -40 V-16 M36 -40 V-16 M60 -40 L62 -16\" stroke=\"#FFFFFF\" stroke-width=\"8\"/><rect x=\"-60\" y=\"-6\" width=\"60\" height=\"44\" fill=\"#BBDEFB\"/><rect x=\"12\" y=\"-6\" width=\"40\" height=\"56\" fill=\"#8D6E63\"/><text x=\"0\" y=\"-48\" font-size=\"16\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#0B5D5E\">WINKEL</text></g><g transform=\"translate(46 86) scale(0.95)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் ஒரு கடையின் அருகிலேயே நிற்கிறார்",
+                "en": "A woman stands right next to a shop"
+              }
+            },
+            "audio": {
+              "file": "dichtbij.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ver",
+            "kind": "word",
+            "dutch": "ver",
+            "meaning": {
+              "ta": "தூரம்",
+              "en": "far"
+            },
+            "pronunciation": {
+              "ta": "ஃபெர்",
+              "latin": "ver"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 110 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><path d=\"M60 200 L96 110 H104 L150 200 Z\" fill=\"#B0BEC5\"/><g transform=\"translate(100 94) scale(0.25)\"><path d=\"M-24 60 V0 L0 -24 L24 0 V60 Z\" fill=\"#C46B4E\"/><rect x=\"-14\" y=\"6\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"4\" y=\"6\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"-14\" y=\"26\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"4\" y=\"26\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"-6\" y=\"44\" width=\"12\" height=\"16\" fill=\"#5D4037\"/></g><g transform=\"translate(40 130) scale(0.6)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "நீண்ட சாலை தொலைவில் உள்ள சிறிய வீட்டுக்குச் செல்கிறது",
+                "en": "A long road leads to a tiny house far away"
+              }
+            },
+            "audio": {
+              "file": "ver.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ik-ben-de-weg-kwijt",
+            "kind": "sentence",
+            "dutch": "Ik ben de weg kwijt.",
+            "meaning": {
+              "ta": "நான் வழி தவறிவிட்டேன்.",
+              "en": "I am lost."
+            },
+            "pronunciation": {
+              "ta": "இக் பென் டெ வெஃக் க்வேய்ட்.",
+              "latin": "ik ben duh vekh KVAYT"
+            },
+            "tip": {
+              "ta": "உங்கள் முகவரி அட்டையைக் காட்டி உதவி கேளுங்கள்.",
+              "en": "Show your address card and ask for help."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><path d=\"M0 140 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><path d=\"M0 156 H200 M100 140 V200\" stroke=\"#B0BEC5\" stroke-width=\"20\"/><g transform=\"translate(100 76) scale(0.9)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-15 -8\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-15\" cy=\"-8\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L15 -8\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"15\" cy=\"-8\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 10 Q0 5 6 10\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><text x=\"40\" y=\"60\" font-size=\"32\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#F26A1B\">?</text><text x=\"162\" y=\"56\" font-size=\"32\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#F26A1B\">?</text></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் சந்திப்பில் வழி தெரியாமல் சுற்றிப் பார்க்கிறார்",
+                "en": "A woman at a crossroads looks around, not knowing the way"
+              }
+            },
+            "audio": {
+              "file": "ik-ben-de-weg-kwijt.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-24-feelings-and-health",
+        "order": 24,
+        "title": {
+          "ta": "உணர்வுகளும் உடல்நலமும்",
+          "en": "Feelings and health"
+        },
+        "intro": {
+          "ta": "உங்கள் உணர்வைச் சொல்லுங்கள், மருத்துவரிடம் பேசுங்கள்.",
+          "en": "Say how you feel, and talk to the doctor."
+        },
+        "items": [
+          {
+            "id": "blij",
+            "kind": "word",
+            "dutch": "blij",
+            "meaning": {
+              "ta": "மகிழ்ச்சி",
+              "en": "happy"
+            },
+            "pronunciation": {
+              "ta": "ப்ளேய்",
+              "latin": "blay"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF9C4\"/><path d=\"M0 176 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(100 54) scale(1.35)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-28 -4\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-28\" cy=\"-4\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L28 -4\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"-4\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><path d=\"M-9 2 Q-6 -2 -3 2 M3 2 Q6 -2 9 2\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-7 6 Q0 15 7 6 Z\" fill=\"#FFFFFF\" stroke=\"#14262A\" stroke-width=\"1.6\"/></g></svg>",
+              "alt": {
+                "ta": "பெரிய மகிழ்ச்சியான புன்னகையுடன் ஒரு பெண்",
+                "en": "A woman with a big happy smile"
+              }
+            },
+            "audio": {
+              "file": "blij.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "verdrietig",
+            "kind": "word",
+            "dutch": "verdrietig",
+            "meaning": {
+              "ta": "வருத்தம்",
+              "en": "sad"
+            },
+            "pronunciation": {
+              "ta": "ஃபெர்ட்ரீடிஃக்",
+              "latin": "ver-DREE-tukh"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 176 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(100 54) scale(1.35)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 10 Q0 5 6 10\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M7 4 Q9 9 7 11 Q5 9 7 4 Z\" fill=\"#4FC3F7\"/></g></svg>",
+              "alt": {
+                "ta": "கண்ணீருடன் வருத்தமான முகம் கொண்ட பெண்",
+                "en": "A woman with a sad face and a tear"
+              }
+            },
+            "audio": {
+              "file": "verdrietig.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "moe",
+            "kind": "word",
+            "dutch": "moe",
+            "meaning": {
+              "ta": "களைப்பு",
+              "en": "tired"
+            },
+            "pronunciation": {
+              "ta": "மூ",
+              "latin": "moo"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E8EAF6\"/><path d=\"M0 176 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#C5CAE9\"/><g transform=\"translate(90 54) scale(1.35)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#FFFFFF\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#E0E0E0\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 0 Q-16 -6 -12 -8 M16 0 Q16 -6 12 -8\" stroke=\"#9E9E9E\" stroke-width=\"4\" fill=\"none\"/><path d=\"M-9 1 Q-6 4 -3 1 M3 1 Q6 4 9 1\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-5 8 H5\" stroke=\"#14262A\" stroke-width=\"2\" stroke-linecap=\"round\"/></g><text x=\"130\" y=\"50\" font-size=\"22\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C6BC0\">z</text><text x=\"144\" y=\"34\" font-size=\"28\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C6BC0\">z</text><text x=\"162\" y=\"14\" font-size=\"34\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C6BC0\">z</text></svg>",
+              "alt": {
+                "ta": "தூக்கக் கலக்கத்தில் ஒரு தாத்தா",
+                "en": "A sleepy grandfather yawning"
+              }
+            },
+            "audio": {
+              "file": "moe.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ziek",
+            "kind": "word",
+            "dutch": "ziek",
+            "meaning": {
+              "ta": "உடம்பு சரியில்லை",
+              "en": "ill"
+            },
+            "pronunciation": {
+              "ta": "ஸீக்",
+              "latin": "zeek"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><g transform=\"translate(96 140) scale(1.05)\"><rect x=\"-70\" y=\"-36\" width=\"12\" height=\"70\" rx=\"3\" fill=\"#8D6E63\"/><rect x=\"-60\" y=\"-4\" width=\"128\" height=\"26\" rx=\"6\" fill=\"#90CAF9\"/><rect x=\"-58\" y=\"-18\" width=\"34\" height=\"16\" rx=\"8\" fill=\"#FFFFFF\"/><rect x=\"-20\" y=\"-10\" width=\"88\" height=\"14\" rx=\"6\" fill=\"#E57373\"/><rect x=\"-60\" y=\"20\" width=\"128\" height=\"8\" fill=\"#8D6E63\"/><rect x=\"-60\" y=\"26\" width=\"8\" height=\"12\" fill=\"#8D6E63\"/><rect x=\"60\" y=\"26\" width=\"8\" height=\"12\" fill=\"#8D6E63\"/></g><circle cx=\"50\" cy=\"116\" r=\"13\" fill=\"#8D5524\"/><path d=\"M44 116 h4 M52 116 h4\" stroke=\"#14262A\" stroke-width=\"2\"/><rect x=\"54\" y=\"122\" width=\"30\" height=\"4\" rx=\"2\" fill=\"#90A4AE\" transform=\"rotate(-20 54 122)\"/><rect x=\"152\" y=\"4\" width=\"16\" height=\"80\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"90\" r=\"14\" fill=\"#E53935\"/><rect x=\"156\" y=\"32\" width=\"8\" height=\"58\" fill=\"#E53935\"/></svg>",
+              "alt": {
+                "ta": "காய்ச்சலுடன் கட்டிலில் படுத்திருக்கும் ஒருவர்",
+                "en": "A sick man in bed with a thermometer"
+              }
+            },
+            "audio": {
+              "file": "ziek.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ik-heb-dorst",
+            "kind": "sentence",
+            "dutch": "Ik heb dorst.",
+            "meaning": {
+              "ta": "எனக்குத் தாகமாக இருக்கிறது.",
+              "en": "I am thirsty."
+            },
+            "pronunciation": {
+              "ta": "இக் ஹெப் டொர்ஸ்ட்.",
+              "latin": "ik hep DORST"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(70 96) scale(1)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#43A047\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#1E88E5\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-3 28\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-3\" cy=\"28\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L3 28\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"3\" cy=\"28\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><ellipse cx=\"0\" cy=\"8\" rx=\"3\" ry=\"4\" fill=\"#5D1F1F\"/></g><rect x=\"104\" y=\"18\" width=\"74\" height=\"74\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\"/><path d=\"M122 90.5 L116 106 L132 90.5 Z\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"123\" y=\"88\" width=\"10\" height=\"4\" fill=\"#FFFFFF\"/><g transform=\"translate(141 54) scale(0.62)\"><path d=\"M-22 -36 L-16 36 H16 L22 -36 Z\" fill=\"#E3F2FD\" stroke=\"#90A4AE\" stroke-width=\"3\"/><path d=\"M-19 -12 L-15 34 H15 L19 -12 Z\" fill=\"#81D4FA\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு சிறுவன் ஒரு டம்ளர் தண்ணீரை நினைக்கிறான்",
+                "en": "A boy thinks of a glass of water"
+              }
+            },
+            "audio": {
+              "file": "ik-heb-dorst.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ik-heb-pijn",
+            "kind": "sentence",
+            "dutch": "Ik heb pijn.",
+            "meaning": {
+              "ta": "எனக்கு வலிக்கிறது.",
+              "en": "I am in pain."
+            },
+            "pronunciation": {
+              "ta": "இக் ஹெப் பேய்ன்.",
+              "latin": "ik hep PAYN"
+            },
+            "tip": {
+              "ta": "எங்கே வலிக்கிறது என்று சொல்லுங்கள்: \"Ik heb pijn in mijn buik\" (என் வயிற்றில்).",
+              "en": "Say where it hurts: \"Ik heb pijn in mijn buik\" (my belly)."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><path d=\"M0 176 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F8C8D8\"/><g transform=\"translate(100 54) scale(1.35)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-5 42\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-5\" cy=\"42\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L5 42\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"5\" cy=\"42\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 10 Q0 5 6 10\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><path d=\"M140 110 l8 -8 l4 10 l8 -10 l4 10\" stroke=\"#E53935\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 100 l8 -8 l4 10 l8 -10 l4 10\" stroke=\"#E53935\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் வலியால் வயிற்றைப் பிடித்துக்கொண்டிருக்கிறார்",
+                "en": "A woman holds her belly in pain"
+              }
+            },
+            "audio": {
+              "file": "ik-heb-pijn.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ik-heb-hoofdpijn",
+            "kind": "sentence",
+            "dutch": "Ik heb hoofdpijn.",
+            "meaning": {
+              "ta": "எனக்குத் தலைவலி.",
+              "en": "I have a headache."
+            },
+            "pronunciation": {
+              "ta": "இக் ஹெப் ஹோஃப்ட்பேய்ன்.",
+              "latin": "ik hep HOHFT-payn"
+            },
+            "tip": {
+              "ta": "\"hoofd\" (தலை) + \"pijn\" (வலி).",
+              "en": "\"hoofd\" (head) + \"pijn\" (pain)."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><path d=\"M0 176 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F8C8D8\"/><g transform=\"translate(100 54) scale(1.35)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#F5F5F5\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#ECEFF1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-15 -8\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-15\" cy=\"-8\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L15 -8\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"15\" cy=\"-8\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 10 Q0 5 6 10\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><path d=\"M138 30 l8 -8 l4 10 l8 -10 l4 10\" stroke=\"#E53935\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 30 l8 -8 l4 10 l8 -10 l4 10\" stroke=\"#E53935\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+              "alt": {
+                "ta": "ஒருவர் வலியால் தலையைப் பிடித்துக்கொண்டிருக்கிறார்",
+                "en": "A man holds his head in pain"
+              }
+            },
+            "audio": {
+              "file": "ik-heb-hoofdpijn.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "dokter",
+            "kind": "word",
+            "dutch": "de dokter",
+            "meaning": {
+              "ta": "மருத்துவர்",
+              "en": "the doctor"
+            },
+            "pronunciation": {
+              "ta": "டெ டொக்டெர்",
+              "latin": "duh DOK-ter"
+            },
+            "tip": {
+              "ta": "முதலில் உங்கள் குடும்ப மருத்துவரிடம் செல்லுங்கள்: \"de huisarts\".",
+              "en": "First go to your own family doctor: \"de huisarts\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 176 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(100 54) scale(1.35)\"><rect x=\"-15\" y=\"16\" width=\"30\" height=\"50\" rx=\"8\" fill=\"#FFFFFF\"/><path d=\"M0 18 V64\" stroke=\"#00000033\" stroke-width=\"2\"/><rect x=\"-11\" y=\"62\" width=\"22\" height=\"24\" rx=\"4\" fill=\"#33415C\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#F1C27D\"/><path d=\"M-12 22 L-18 52\" stroke=\"#F1C27D\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#F1C27D\"/><path d=\"M12 22 L18 52\" stroke=\"#F1C27D\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#F1C27D\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#F1C27D\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#6D4C41\"/><path d=\"M-16 -2 Q-21 18 -12 26 L-11 2 Z M16 -2 Q21 18 12 26 L11 2 Z\" fill=\"#6D4C41\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><path d=\"M86 78 Q86 118 100 120 Q114 118 114 78\" stroke=\"#263238\" stroke-width=\"3.5\" fill=\"none\"/><circle cx=\"100\" cy=\"122\" r=\"6\" fill=\"#90A4AE\"/></svg>",
+              "alt": {
+                "ta": "வெள்ளைக் கோட்டும் ஸ்டெதஸ்கோப்பும் அணிந்த மருத்துவர்",
+                "en": "A doctor in a white coat with a stethoscope"
+              }
+            },
+            "audio": {
+              "file": "dokter.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "medicijn",
+            "kind": "word",
+            "dutch": "het medicijn",
+            "meaning": {
+              "ta": "மருந்து",
+              "en": "the medicine"
+            },
+            "pronunciation": {
+              "ta": "ஹெட் மேடிசேய்ன்",
+              "latin": "ut may-dee-SAYN"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><g transform=\"translate(84 108) scale(1.4)\"><rect x=\"-26\" y=\"-44\" width=\"52\" height=\"16\" rx=\"4\" fill=\"#E53935\"/><rect x=\"-22\" y=\"-28\" width=\"44\" height=\"64\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"3\"/><rect x=\"-22\" y=\"-8\" width=\"44\" height=\"22\" fill=\"#81C784\"/><rect x=\"32\" y=\"20\" width=\"30\" height=\"14\" rx=\"7\" fill=\"#42A5F5\"/><path d=\"M47 20 V34\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"0\" r=\"8\" fill=\"#FFCA28\"/></g></svg>",
+              "alt": {
+                "ta": "மாத்திரைப் புட்டியும் சில மாத்திரைகளும்",
+                "en": "A bottle of pills and some tablets"
+              }
+            },
+            "audio": {
+              "file": "medicijn.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-25-everyday-actions",
+        "order": 25,
+        "title": {
+          "ta": "அன்றாடச் செயல்கள்",
+          "en": "Everyday actions"
+        },
+        "intro": {
+          "ta": "சாப்பிடுவது, குடிப்பது, தூங்குவது, நடப்பது: உங்கள் முதல் டச்சு வினைச்சொற்கள்.",
+          "en": "Eat, drink, sleep, walk and more: your first Dutch verbs."
+        },
+        "items": [
+          {
+            "id": "eten",
+            "kind": "word",
+            "dutch": "eten",
+            "meaning": {
+              "ta": "சாப்பிடுவது",
+              "en": "to eat"
+            },
+            "pronunciation": {
+              "ta": "ஏடென்",
+              "latin": "AY-tun"
+            },
+            "tip": {
+              "ta": "பெரும்பாலான டச்சு வினைச்சொற்கள் -en இல் முடியும். \"Ik eet\" என்றால் \"நான் சாப்பிடுகிறேன்\".",
+              "en": "Most Dutch verbs end in -en. \"Ik eet\" means \"I eat\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(70 90) scale(1)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#43A047\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#1E88E5\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L34 32\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"32\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><path d=\"M-9 2 Q-6 -2 -3 2 M3 2 Q6 -2 9 2\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-7 6 Q0 15 7 6 Z\" fill=\"#FFFFFF\" stroke=\"#14262A\" stroke-width=\"1.6\"/></g><path d=\"M95 160 Q95 126 140 126 Q185 126 185 160 Q140 182 95 160 Z\" fill=\"#2E9E4F\"/><path d=\"M101 156 H179\" stroke=\"#1F7A3A\" stroke-width=\"3\"/><g transform=\"translate(140 150) scale(0.8)\"><path d=\"M-30 6 Q-28 -22 0 -24 Q28 -22 30 6 Z\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><g fill=\"#E0E0E0\"><ellipse cx=\"-12\" cy=\"-8\" rx=\"3\" ry=\"1.5\"/><ellipse cx=\"6\" cy=\"-14\" rx=\"3\" ry=\"1.5\"/><ellipse cx=\"14\" cy=\"-4\" rx=\"3\" ry=\"1.5\"/><ellipse cx=\"-4\" cy=\"-2\" rx=\"3\" ry=\"1.5\"/></g></g></svg>",
+              "alt": {
+                "ta": "ஒரு சிறுவன் வாழை இலையில் சோறு சாப்பிடுகிறான்",
+                "en": "A boy eats rice from a banana leaf"
+              }
+            },
+            "audio": {
+              "file": "eten.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "drinken",
+            "kind": "word",
+            "dutch": "drinken",
+            "meaning": {
+              "ta": "குடிப்பது",
+              "en": "to drink"
+            },
+            "pronunciation": {
+              "ta": "ட்ரின்கென்",
+              "latin": "DRING-kun"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(90 82) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L34 32\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"32\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(124 98) scale(0.42)\"><path d=\"M-22 -36 L-16 36 H16 L22 -36 Z\" fill=\"#E3F2FD\" stroke=\"#90A4AE\" stroke-width=\"3\"/><path d=\"M-19 -12 L-15 34 H15 L19 -12 Z\" fill=\"#81D4FA\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் டம்ளரில் தண்ணீர் குடிக்கிறார்",
+                "en": "A woman drinks a glass of water"
+              }
+            },
+            "audio": {
+              "file": "drinken.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "slapen",
+            "kind": "word",
+            "dutch": "slapen",
+            "meaning": {
+              "ta": "தூங்குவது",
+              "en": "to sleep"
+            },
+            "pronunciation": {
+              "ta": "ஸ்லாபென்",
+              "latin": "SLAH-pun"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#1E2A4A\"/><path d=\"M160 24 A16 16 0 1 0 176 46.4 A12.8 12.8 0 1 1 160 24 Z\" fill=\"#FFF3C4\"/><g transform=\"translate(96 140) scale(1.05)\"><rect x=\"-70\" y=\"-36\" width=\"12\" height=\"70\" rx=\"3\" fill=\"#8D6E63\"/><rect x=\"-60\" y=\"-4\" width=\"128\" height=\"26\" rx=\"6\" fill=\"#90CAF9\"/><rect x=\"-58\" y=\"-18\" width=\"34\" height=\"16\" rx=\"8\" fill=\"#FFFFFF\"/><rect x=\"-20\" y=\"-10\" width=\"88\" height=\"14\" rx=\"6\" fill=\"#E57373\"/><rect x=\"-60\" y=\"20\" width=\"128\" height=\"8\" fill=\"#8D6E63\"/><rect x=\"-60\" y=\"26\" width=\"8\" height=\"12\" fill=\"#8D6E63\"/><rect x=\"60\" y=\"26\" width=\"8\" height=\"12\" fill=\"#8D6E63\"/></g><circle cx=\"50\" cy=\"116\" r=\"13\" fill=\"#8D5524\"/><path d=\"M42 116 q3 3 6 0 M52 116 q3 3 6 0\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\"/><text x=\"78\" y=\"92\" font-size=\"22\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C6BC0\">z</text><text x=\"92\" y=\"76\" font-size=\"28\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C6BC0\">z</text><text x=\"110\" y=\"56\" font-size=\"34\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C6BC0\">z</text></svg>",
+              "alt": {
+                "ta": "இரவில் கட்டிலில் தூங்கும் ஒருவர்",
+                "en": "Someone sleeping in bed at night"
+              }
+            },
+            "audio": {
+              "file": "slapen.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "lopen",
+            "kind": "word",
+            "dutch": "lopen",
+            "meaning": {
+              "ta": "நடப்பது",
+              "en": "to walk"
+            },
+            "pronunciation": {
+              "ta": "லோபென்",
+              "latin": "LOH-pun"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M0 160 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><path d=\"M0 176 H200\" stroke=\"#D7CCC8\" stroke-width=\"16\"/><g transform=\"translate(160 120) scale(0.8)\"><path d=\"M0 40 Q0 0 0 -20\" stroke=\"#795548\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-34\" rx=\"30\" ry=\"24\" fill=\"#43A047\"/></g><g transform=\"translate(84 70)\"><path d=\"M-6 80 L-16 104 M6 80 L18 104\" stroke=\"#E0E0E0\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g transform=\"translate(84 70) scale(1)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#FFFFFF\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#E0E0E0\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L38 20\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"20\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 0 Q-16 -6 -12 -8 M16 0 Q16 -6 12 -8\" stroke=\"#9E9E9E\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"-6\" cy=\"1\" r=\"4.5\" fill=\"none\" stroke=\"#14262A\" stroke-width=\"1.4\"/><circle cx=\"6\" cy=\"1\" r=\"4.5\" fill=\"none\" stroke=\"#14262A\" stroke-width=\"1.4\"/><path d=\"M-1.5 1 H1.5\" stroke=\"#14262A\" stroke-width=\"1.4\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு தாத்தா பாதையில் நடக்கிறார்",
+                "en": "A grandfather walks along a path"
+              }
+            },
+            "audio": {
+              "file": "lopen.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "lezen",
+            "kind": "word",
+            "dutch": "lezen",
+            "meaning": {
+              "ta": "படிப்பது",
+              "en": "to read"
+            },
+            "pronunciation": {
+              "ta": "லேஸென்",
+              "latin": "LAY-zun"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><path d=\"M0 176 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(100 54) scale(1.3)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#7E57C2\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#FFB300\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#5E35B1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-2 40\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-2\" cy=\"40\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L2 40\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"2\" cy=\"40\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#9E9E9E\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#9E9E9E\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"-6\" cy=\"1\" r=\"4.5\" fill=\"none\" stroke=\"#14262A\" stroke-width=\"1.4\"/><circle cx=\"6\" cy=\"1\" r=\"4.5\" fill=\"none\" stroke=\"#14262A\" stroke-width=\"1.4\"/><path d=\"M-1.5 1 H1.5\" stroke=\"#14262A\" stroke-width=\"1.4\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(100 124) scale(0.6)\"><path d=\"M0 -30 Q-30 -44 -64 -34 V34 Q-30 24 0 38 Z\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"4\"/><path d=\"M0 -30 Q30 -44 64 -34 V34 Q30 24 0 38 Z\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"4\"/><path d=\"M-52 -18 H-14 M-52 -4 H-14 M-52 10 H-20 M14 -18 H52 M14 -4 H52 M14 10 H46\" stroke=\"#90A4AE\" stroke-width=\"3\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு பாட்டி புத்தகம் படிக்கிறார்",
+                "en": "A grandmother reads a book"
+              }
+            },
+            "audio": {
+              "file": "lezen.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "koken",
+            "kind": "word",
+            "dutch": "koken",
+            "meaning": {
+              "ta": "சமைப்பது",
+              "en": "to cook"
+            },
+            "pronunciation": {
+              "ta": "கோகென்",
+              "latin": "KOH-kun"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><rect x=\"0\" y=\"150\" width=\"200\" height=\"50\" fill=\"#D7CCC8\"/><g transform=\"translate(60 80) scale(1)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L34 32\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"32\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(140 130) scale(0.6)\"><rect x=\"-60\" y=\"0\" width=\"120\" height=\"50\" rx=\"6\" fill=\"#ECEFF1\" stroke=\"#90A4AE\" stroke-width=\"3\"/><circle cx=\"-28\" cy=\"26\" r=\"6\" fill=\"#616161\"/><circle cx=\"28\" cy=\"26\" r=\"6\" fill=\"#616161\"/><path d=\"M-40 0 H40 L34 -34 H-34 Z\" fill=\"#78909C\"/><rect x=\"-44\" y=\"-40\" width=\"88\" height=\"8\" rx=\"4\" fill=\"#546E7A\"/><path d=\"M-56 -36 H-44 M44 -36 H56\" stroke=\"#546E7A\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g transform=\"translate(140 100) scale(0.45)\"><path d=\"M-44 -20 H44 V20 Q44 40 24 40 H-24 Q-44 40 -44 20 Z\" fill=\"#78909C\"/><rect x=\"-50\" y=\"-28\" width=\"100\" height=\"10\" rx=\"5\" fill=\"#546E7A\"/><path d=\"M-56 -12 H-44 M44 -12 H56\" stroke=\"#546E7A\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><path d=\"M128 80 q-6 -10 0 -20 M140 80 q-6 -10 0 -20 M152 80 q-6 -10 0 -20\" stroke=\"#90A4AE\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் அடுப்பில் சமைக்கிறார்",
+                "en": "A woman cooks at the stove"
+              }
+            },
+            "audio": {
+              "file": "koken.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "werken",
+            "kind": "word",
+            "dutch": "werken",
+            "meaning": {
+              "ta": "வேலை செய்வது",
+              "en": "to work"
+            },
+            "pronunciation": {
+              "ta": "வெர்கென்",
+              "latin": "VER-kun"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><g transform=\"translate(70 70) scale(1)\"><rect x=\"-14\" y=\"16\" width=\"28\" height=\"38\" rx=\"7\" fill=\"#F5F5F5\"/><rect x=\"-12\" y=\"50\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#ECEFF1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L34 32\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"32\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-5 8 H5\" stroke=\"#14262A\" stroke-width=\"2\" stroke-linecap=\"round\"/></g><g transform=\"translate(120 140) scale(1)\"><rect x=\"-60\" y=\"-10\" width=\"120\" height=\"14\" rx=\"4\" fill=\"#A1887F\"/><rect x=\"-54\" y=\"4\" width=\"10\" height=\"50\" fill=\"#8D6E63\"/><rect x=\"44\" y=\"4\" width=\"10\" height=\"50\" fill=\"#8D6E63\"/></g><g transform=\"translate(128 108) scale(0.6)\"><rect x=\"-50\" y=\"-44\" width=\"100\" height=\"66\" rx=\"6\" fill=\"#37474F\"/><rect x=\"-42\" y=\"-36\" width=\"84\" height=\"50\" fill=\"#81D4FA\"/><path d=\"M-66 22 H66 L58 34 H-58 Z\" fill=\"#90A4AE\"/></g></svg>",
+              "alt": {
+                "ta": "ஒருவர் மேசையில் மடிக்கணினியில் வேலை செய்கிறார்",
+                "en": "A man works on a laptop at a table"
+              }
+            },
+            "audio": {
+              "file": "werken.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "bellen",
+            "kind": "word",
+            "dutch": "bellen",
+            "meaning": {
+              "ta": "தொலைபேசியில் அழைப்பது",
+              "en": "to phone"
+            },
+            "pronunciation": {
+              "ta": "பெல்லென்",
+              "latin": "BEL-lun"
+            },
+            "tip": {
+              "ta": "\"Ik bel je\" என்றால் \"உன்னை அழைக்கிறேன்\".",
+              "en": "\"Ik bel je\" means \"I will call you\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><path d=\"M0 176 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F8C8D8\"/><g transform=\"translate(90 54) scale(1.3)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#7E57C2\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#FFB300\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#5E35B1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L17 0\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"17\" cy=\"0\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#9E9E9E\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#9E9E9E\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><path d=\"M-9 2 Q-6 -2 -3 2 M3 2 Q6 -2 9 2\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-7 6 Q0 15 7 6 Z\" fill=\"#FFFFFF\" stroke=\"#14262A\" stroke-width=\"1.6\"/></g><g transform=\"translate(114 50) scale(0.25)\"><rect x=\"-30\" y=\"-56\" width=\"60\" height=\"112\" rx=\"10\" fill=\"#263238\"/><rect x=\"-24\" y=\"-44\" width=\"48\" height=\"84\" rx=\"4\" fill=\"#E3F2FD\"/><circle cx=\"0\" cy=\"48\" r=\"4\" fill=\"#90A4AE\"/></g><path d=\"M132 30 q10 14 0 28 M144 20 q16 24 0 48\" stroke=\"#0B5D5E\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+              "alt": {
+                "ta": "ஒரு பாட்டி தொலைபேசியில் பேசுகிறார்",
+                "en": "A grandmother talks on the phone"
+              }
+            },
+            "audio": {
+              "file": "bellen.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "schrijven",
+            "kind": "word",
+            "dutch": "schrijven",
+            "meaning": {
+              "ta": "எழுதுவது",
+              "en": "to write"
+            },
+            "pronunciation": {
+              "ta": "ஸ்ஃக்ரேய்ஃபென்",
+              "latin": "SKHRAY-vun"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><rect x=\"40\" y=\"30\" width=\"110\" height=\"140\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#B0BEC5\" stroke-width=\"3\"/><path d=\"M56 60 H134 M56 80 H134 M56 100 H120 M56 120 H100\" stroke=\"#90A4AE\" stroke-width=\"4\" stroke-linecap=\"round\"/><g transform=\"rotate(40 140 120)\"><rect x=\"132\" y=\"60\" width=\"16\" height=\"80\" rx=\"4\" fill=\"#1E88E5\"/><path d=\"M132 140 L140 158 L148 140 Z\" fill=\"#263238\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு தாளில் எழுதும் பேனா",
+                "en": "A pen writing on a sheet of paper"
+              }
+            },
+            "audio": {
+              "file": "schrijven.mp3",
+              "source": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1-26-asking-for-help",
+        "order": 26,
+        "title": {
+          "ta": "உதவி கேட்பது",
+          "en": "Asking for help"
+        },
+        "intro": {
+          "ta": "அவசர நேரத்திலும் உதவி தேவைப்படும்போதும் பயன்படும் சொற்கள்.",
+          "en": "Words for an emergency, and for when you need help."
+        },
+        "items": [
+          {
+            "id": "help",
+            "kind": "sentence",
+            "dutch": "Help!",
+            "meaning": {
+              "ta": "உதவி!",
+              "en": "Help!"
+            },
+            "pronunciation": {
+              "ta": "ஹெல்ப்!",
+              "latin": "help"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><path d=\"M0 176 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F8C8D8\"/><g transform=\"translate(100 54) scale(1.35)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-28 -4\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-28\" cy=\"-4\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L28 -4\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"-4\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><ellipse cx=\"0\" cy=\"8\" rx=\"3\" ry=\"4\" fill=\"#5D1F1F\"/></g><text x=\"36\" y=\"50\" font-size=\"34\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#D32F2F\">!</text><text x=\"166\" y=\"50\" font-size=\"34\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#D32F2F\">!</text></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் கைகளை உயர்த்தி உதவி கேட்கிறார்",
+                "en": "A woman calls for help with her arms raised"
+              }
+            },
+            "audio": {
+              "file": "help.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "bel-112",
+            "kind": "sentence",
+            "dutch": "Bel 112!",
+            "meaning": {
+              "ta": "112-க்கு அழையுங்கள்!",
+              "en": "Call 112!"
+            },
+            "pronunciation": {
+              "ta": "பெல் ஏன்-ஏன்-ட்வே!",
+              "latin": "bel AYN-AYN-TVAY"
+            },
+            "tip": {
+              "ta": "112 என்பது காவல்துறை, தீயணைப்பு, ஆம்புலன்ஸுக்கான அவசர எண். கட்டணம் இல்லை.",
+              "en": "112 is the emergency number for police, fire and ambulance. It is free."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FCE4EC\"/><g transform=\"translate(100 100) scale(1.3)\"><rect x=\"-30\" y=\"-56\" width=\"60\" height=\"112\" rx=\"10\" fill=\"#263238\"/><rect x=\"-24\" y=\"-44\" width=\"48\" height=\"84\" rx=\"4\" fill=\"#E3F2FD\"/><text x=\"0\" y=\"6\" font-size=\"22\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#D32F2F\">112</text><circle cx=\"0\" cy=\"48\" r=\"4\" fill=\"#90A4AE\"/></g><path d=\"M150 66 q10 14 0 28 M162 56 q16 24 0 48\" stroke=\"#0B5D5E\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+              "alt": {
+                "ta": "அவசர எண் 112 காட்டும் தொலைபேசி",
+                "en": "A phone showing the emergency number 112"
+              }
+            },
+            "audio": {
+              "file": "bel-112.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "politie",
+            "kind": "word",
+            "dutch": "de politie",
+            "meaning": {
+              "ta": "காவல்துறை",
+              "en": "the police"
+            },
+            "pronunciation": {
+              "ta": "டெ பொலீட்ஸி",
+              "latin": "duh poh-LEET-see"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 150 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#B0BEC5\"/><path d=\"M10 175 H190\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-dasharray=\"14 10\"/><g transform=\"translate(100 124) scale(1.1)\"><path d=\"M-74 20 V-2 Q-72 -12 -58 -14 L-38 -40 H30 L52 -14 Q74 -12 74 2 V20 Z\" fill=\"#FFFFFF\"/><path d=\"M-32 -32 H-4 V-14 H-48 Z M4 -32 H26 L42 -14 H4 Z\" fill=\"#E3F2FD\"/><circle cx=\"-42\" cy=\"22\" r=\"14\" fill=\"#263238\"/><circle cx=\"42\" cy=\"22\" r=\"14\" fill=\"#263238\"/><circle cx=\"-42\" cy=\"22\" r=\"5\" fill=\"#B0BEC5\"/><circle cx=\"42\" cy=\"22\" r=\"5\" fill=\"#B0BEC5\"/></g><g transform=\"translate(100 124) scale(1.1)\"><rect x=\"-74\" y=\"-6\" width=\"148\" height=\"10\" fill=\"#1E3A8A\"/><rect x=\"-60\" y=\"2\" width=\"34\" height=\"8\" fill=\"#F57C00\"/><rect x=\"-12\" y=\"-52\" width=\"24\" height=\"12\" rx=\"4\" fill=\"#1E88E5\"/><text x=\"0\" y=\"18\" font-size=\"12\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#1E3A8A\">POLITIE</text></g></svg>",
+              "alt": {
+                "ta": "ஒரு டச்சுக் காவல்துறை கார்",
+                "en": "A Dutch police car"
+              }
+            },
+            "audio": {
+              "file": "politie.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ambulance",
+            "kind": "word",
+            "dutch": "de ambulance",
+            "meaning": {
+              "ta": "ஆம்புலன்ஸ்",
+              "en": "the ambulance"
+            },
+            "pronunciation": {
+              "ta": "டெ அம்பூலன்ஸெ",
+              "latin": "duh ahm-buu-LAHN-suh"
+            },
+            "tip": {
+              "ta": "டச்சு ஆம்புலன்ஸ்கள் பளிச்சென்ற மஞ்சள் நிறம்.",
+              "en": "Dutch ambulances are bright yellow."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 150 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#B0BEC5\"/><path d=\"M10 175 H190\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-dasharray=\"14 10\"/><g transform=\"translate(100 118) scale(1.1)\"><path d=\"M-74 26 V-34 H30 L60 -8 H74 V26 Z\" fill=\"#FFEB3B\"/><path d=\"M-74 0 H74\" stroke=\"#1E88E5\" stroke-width=\"8\"/><path d=\"M36 -28 L56 -8 H36 Z\" fill=\"#E3F2FD\"/><path d=\"M-34 -28 H-26 V-20 H-18 V-12 H-26 V-4 H-34 V-12 H-42 V-20 H-34 Z\" fill=\"#1E88E5\"/><rect x=\"-6\" y=\"-46\" width=\"18\" height=\"10\" rx=\"3\" fill=\"#1E88E5\"/><circle cx=\"-44\" cy=\"28\" r=\"12\" fill=\"#263238\"/><circle cx=\"44\" cy=\"28\" r=\"12\" fill=\"#263238\"/></g></svg>",
+              "alt": {
+                "ta": "ஒரு மஞ்சள் ஆம்புலன்ஸ்",
+                "en": "A yellow ambulance"
+              }
+            },
+            "audio": {
+              "file": "ambulance.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "kunt-u-mij-helpen",
+            "kind": "sentence",
+            "dutch": "Kunt u mij helpen?",
+            "meaning": {
+              "ta": "எனக்கு உதவ முடியுமா?",
+              "en": "Can you help me?"
+            },
+            "pronunciation": {
+              "ta": "குன்ட் யூ மேய் ஹெல்பென்?",
+              "latin": "kunt uu may HEL-pun?"
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#E4F4EA\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(60 82) scale(1)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#7E57C2\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#FFB300\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#5E35B1\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L38 20\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"20\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#9E9E9E\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#9E9E9E\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(144 82) scale(1)\"><path d=\"M-10 16 L-20 68 L20 68 L10 16 Z\" fill=\"#F26A1B\"/><rect x=\"-9\" y=\"68\" width=\"6\" height=\"18\" fill=\"#F1C27D\"/><rect x=\"3\" y=\"68\" width=\"6\" height=\"18\" fill=\"#F1C27D\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#F1C27D\"/><path d=\"M-12 22 L-38 20\" stroke=\"#F1C27D\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-38\" cy=\"20\" r=\"5\" fill=\"#F1C27D\"/><path d=\"M12 22 L18 52\" stroke=\"#F1C27D\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#F1C27D\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#F1C27D\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#6D4C41\"/><path d=\"M-16 -2 Q-21 18 -12 26 L-11 2 Z M16 -2 Q21 18 12 26 L11 2 Z\" fill=\"#6D4C41\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><rect x=\"10\" y=\"12\" width=\"52\" height=\"40\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\"/><path d=\"M28 50.5 L22 66 L38 50.5 Z\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"29\" y=\"48\" width=\"10\" height=\"4\" fill=\"#FFFFFF\"/><text x=\"36\" y=\"42\" font-size=\"28\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#F26A1B\">?</text></svg>",
+              "alt": {
+                "ta": "ஒரு பாட்டி ஒரு டச்சுப் பெண்ணிடம் உதவி கேட்கிறார்",
+                "en": "A grandmother asks a Dutch woman for help"
+              }
+            },
+            "audio": {
+              "file": "kunt-u-mij-helpen.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "ik-spreek-geen-nederlands",
+            "kind": "sentence",
+            "dutch": "Ik spreek geen Nederlands.",
+            "meaning": {
+              "ta": "எனக்கு டச்சு பேசத் தெரியாது.",
+              "en": "I don't speak Dutch."
+            },
+            "pronunciation": {
+              "ta": "இக் ஸ்ப்ரேக் ஃகேன் நேடெர்லான்ட்ஸ்.",
+              "latin": "ik sprayk KHAYN NAY-der-lahnts"
+            },
+            "tip": {
+              "ta": "\"geen\" என்றால் \"இல்லை\".",
+              "en": "\"geen\" means \"no\" or \"not any\"."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF1D6\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#F3D9A4\"/><g transform=\"translate(64 84) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-5 8 H5\" stroke=\"#14262A\" stroke-width=\"2\" stroke-linecap=\"round\"/></g><rect x=\"118\" y=\"40\" width=\"60\" height=\"13.200000000000001\" fill=\"#AE1C28\"/><rect x=\"118\" y=\"53.2\" width=\"60\" height=\"13.200000000000001\" fill=\"#FFFFFF\"/><rect x=\"118\" y=\"66.4\" width=\"60\" height=\"13.200000000000001\" fill=\"#21468B\"/><rect x=\"118\" y=\"40\" width=\"60\" height=\"39.6\" fill=\"none\" stroke=\"#9E9E9E\" stroke-width=\"1\"/><circle cx=\"166\" cy=\"92\" r=\"18\" fill=\"#D32F2F\"/><path d=\"M159.16 85.16 L172.84 98.84 M172.84 85.16 L159.16 98.84\" stroke=\"#FFFFFF\" stroke-width=\"4.5\" stroke-linecap=\"round\"/></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் தலையசைக்கிறார், அருகில் பெருக்கல் குறியுடன் டச்சுக் கொடி",
+                "en": "A woman shakes her head next to a Dutch flag with a cross"
+              }
+            },
+            "audio": {
+              "file": "ik-spreek-geen-nederlands.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "spreekt-u-engels",
+            "kind": "sentence",
+            "dutch": "Spreekt u Engels?",
+            "meaning": {
+              "ta": "நீங்கள் ஆங்கிலம் பேசுவீர்களா?",
+              "en": "Do you speak English?"
+            },
+            "pronunciation": {
+              "ta": "ஸ்ப்ரேக்ட் யூ எங்ஙெல்ஸ்?",
+              "latin": "spraykt uu ENG-uls?"
+            },
+            "tip": {
+              "ta": "பல டச்சு மக்கள் ஆங்கிலம் நன்றாகப் பேசுவார்கள்.",
+              "en": "Many Dutch people speak English well."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#DFF1F7\"/><path d=\"M0 170 H200 V176 A24 24 0 0 1 176 200 H24 A24 24 0 0 1 0 176 Z\" fill=\"#BFE3C6\"/><g transform=\"translate(64 84) scale(1.05)\"><path d=\"M-12 16 L-22 86 L22 86 L12 16 Z\" fill=\"#E0457B\"/><path d=\"M-21 78 H21 L22 86 H-22 Z\" fill=\"#2E8B57\"/><path d=\"M-12 16 L12 16 L-4 46 Z\" fill=\"#B0174F\"/><rect x=\"-5\" y=\"8\" width=\"10\" height=\"10\" fill=\"#8D5524\"/><path d=\"M-12 22 L-18 52\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"-18\" cy=\"52\" r=\"5\" fill=\"#8D5524\"/><path d=\"M12 22 L38 20\" stroke=\"#8D5524\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"20\" r=\"5\" fill=\"#8D5524\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#8D5524\"/><path d=\"M-16 -2 A16 16 0 0 1 16 -2 Q0 -12 -16 -2 Z\" fill=\"#2B1B10\"/><circle cx=\"-15\" cy=\"-9\" r=\"6\" fill=\"#2B1B10\"/><circle cx=\"0\" cy=\"-7\" r=\"1.8\" fill=\"#D32F2F\"/><circle cx=\"-6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><circle cx=\"6\" cy=\"1\" r=\"1.9\" fill=\"#14262A\"/><path d=\"M-6 7 Q0 12 6 7\" stroke=\"#14262A\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></g><rect x=\"96\" y=\"18\" width=\"86\" height=\"56\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\"/><path d=\"M114 72.5 L108 88 L124 72.5 Z\" fill=\"#FFFFFF\" stroke=\"#0B5D5E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"115\" y=\"70\" width=\"10\" height=\"4\" fill=\"#FFFFFF\"/><text x=\"126\" y=\"60\" font-size=\"36\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#1E88E5\">A</text><text x=\"162\" y=\"58\" font-size=\"28\" font-weight=\"900\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#F26A1B\">?</text></svg>",
+              "alt": {
+                "ta": "ஒரு பெண் கேள்வி கேட்கிறார், குமிழில் ஆங்கில எழுத்து A",
+                "en": "A woman asks a question, with the letter A for English in her bubble"
+              }
+            },
+            "audio": {
+              "file": "spreekt-u-engels.mp3",
+              "source": null
+            }
+          },
+          {
+            "id": "dit-is-mijn-adres",
+            "kind": "sentence",
+            "dutch": "Dit is mijn adres.",
+            "meaning": {
+              "ta": "இது என் முகவரி.",
+              "en": "This is my address."
+            },
+            "pronunciation": {
+              "ta": "டிட் இஸ் மேய்ன் அட்ரெஸ்.",
+              "latin": "dit is mayn ah-DRES"
+            },
+            "tip": {
+              "ta": "உங்கள் முகவரியை ஒரு அட்டையில் எழுதிப் பையில் வைத்திருங்கள்.",
+              "en": "Keep your address written on a card in your bag."
+            },
+            "image": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" rx=\"24\" fill=\"#FFF6E6\"/><g transform=\"translate(100 92) scale(1.3)\"><rect x=\"-60\" y=\"-38\" width=\"120\" height=\"76\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#90A4AE\" stroke-width=\"3\"/><path d=\"M-60 -38 L0 6 L60 -38\" stroke=\"#90A4AE\" stroke-width=\"3\" fill=\"none\"/><path d=\"M-44 14 H6 M-44 26 H18\" stroke=\"#0B5D5E\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"34\" y=\"-28\" width=\"18\" height=\"22\" fill=\"#F26A1B\"/></g><g transform=\"translate(42 150) scale(0.4)\"><path d=\"M-24 60 V0 L0 -24 L24 0 V60 Z\" fill=\"#C46B4E\"/><rect x=\"-14\" y=\"6\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"4\" y=\"6\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"-14\" y=\"26\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"4\" y=\"26\" width=\"10\" height=\"12\" fill=\"#FFF3C4\"/><rect x=\"-6\" y=\"44\" width=\"12\" height=\"16\" fill=\"#5D4037\"/></g></svg>",
+              "alt": {
+                "ta": "முகவரி எழுதிய ஒரு உறை",
+                "en": "An envelope with an address written on it"
+              }
+            },
+            "audio": {
+              "file": "dit-is-mijn-adres.mp3",
               "source": null
             }
           }

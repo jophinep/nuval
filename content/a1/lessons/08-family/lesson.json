@@ -1,0 +1,260 @@
+{
+  "id": "a1-08-family",
+  "title": {
+    "ta": "குடும்பம்",
+    "en": "Family"
+  },
+  "intro": {
+    "ta": "அம்மா, அப்பா, பிள்ளைகள், தாத்தா பாட்டி.",
+    "en": "Mother, father, children and grandparents."
+  },
+  "items": [
+    {
+      "id": "moeder",
+      "kind": "word",
+      "dutch": "de moeder",
+      "meaning": {
+        "ta": "அம்மா",
+        "en": "the mother"
+      },
+      "pronunciation": {
+        "ta": "டெ மூடெர்",
+        "latin": "duh MOO-der"
+      },
+      "tip": {
+        "ta": "\"de\" என்றால் \"அந்த\". பெரும்பாலான சொற்களுக்கு \"de\" வரும்.",
+        "en": "\"de\" means \"the\". Most words use \"de\"."
+      },
+      "image": {
+        "file": "moeder.svg",
+        "alt": {
+          "ta": "ஒரு அம்மா, அருகில் அவருடைய சிறு மகள்",
+          "en": "A mother, with her little daughter beside her"
+        }
+      },
+      "audio": "moeder.mp3"
+    },
+    {
+      "id": "vader",
+      "kind": "word",
+      "dutch": "de vader",
+      "meaning": {
+        "ta": "அப்பா",
+        "en": "the father"
+      },
+      "pronunciation": {
+        "ta": "டெ ஃபாடெர்",
+        "latin": "duh VAH-der"
+      },
+      "image": {
+        "file": "vader.svg",
+        "alt": {
+          "ta": "ஒரு அப்பா, அருகில் அவருடைய சிறு மகன்",
+          "en": "A father, with his little son beside him"
+        }
+      },
+      "audio": "vader.mp3"
+    },
+    {
+      "id": "zoon",
+      "kind": "word",
+      "dutch": "de zoon",
+      "meaning": {
+        "ta": "மகன்",
+        "en": "the son"
+      },
+      "pronunciation": {
+        "ta": "டெ ஸோன்",
+        "latin": "duh ZOHN"
+      },
+      "image": {
+        "file": "zoon.svg",
+        "alt": {
+          "ta": "ஒரு சிறுவன், பின்னால் அவனுடைய அப்பா",
+          "en": "A little boy, with his father behind him"
+        }
+      },
+      "audio": "zoon.mp3"
+    },
+    {
+      "id": "dochter",
+      "kind": "word",
+      "dutch": "de dochter",
+      "meaning": {
+        "ta": "மகள்",
+        "en": "the daughter"
+      },
+      "pronunciation": {
+        "ta": "டெ டொஃக்டெர்",
+        "latin": "duh DOKH-ter"
+      },
+      "image": {
+        "file": "dochter.svg",
+        "alt": {
+          "ta": "ஒரு சிறுமி, பின்னால் அவளுடைய அம்மா",
+          "en": "A little girl, with her mother behind her"
+        }
+      },
+      "audio": "dochter.mp3"
+    },
+    {
+      "id": "broer",
+      "kind": "word",
+      "dutch": "de broer",
+      "meaning": {
+        "ta": "சகோதரன் (அண்ணன் / தம்பி)",
+        "en": "the brother"
+      },
+      "pronunciation": {
+        "ta": "டெ ப்ரூர்",
+        "latin": "duh BROOR"
+      },
+      "tip": {
+        "ta": "அண்ணன், தம்பி இருவருக்கும் டச்சில் ஒரே சொல்.",
+        "en": "Dutch uses one word for older and younger brother."
+      },
+      "image": {
+        "file": "broer.svg",
+        "alt": {
+          "ta": "ஒரு சிறுவன் தன் சகோதரியின் அருகில் நிற்கிறான்",
+          "en": "A boy stands next to his sister"
+        }
+      },
+      "audio": "broer.mp3"
+    },
+    {
+      "id": "zus",
+      "kind": "word",
+      "dutch": "de zus",
+      "meaning": {
+        "ta": "சகோதரி (அக்கா / தங்கை)",
+        "en": "the sister"
+      },
+      "pronunciation": {
+        "ta": "டெ ஸுஸ்",
+        "latin": "duh ZUS"
+      },
+      "image": {
+        "file": "zus.svg",
+        "alt": {
+          "ta": "ஒரு சிறுமி தன் சகோதரனின் அருகில் நிற்கிறாள்",
+          "en": "A girl stands next to her brother"
+        }
+      },
+      "audio": "zus.mp3"
+    },
+    {
+      "id": "opa",
+      "kind": "word",
+      "dutch": "de opa",
+      "meaning": {
+        "ta": "தாத்தா",
+        "en": "the grandfather"
+      },
+      "pronunciation": {
+        "ta": "டெ ஓபா",
+        "latin": "duh OH-pah"
+      },
+      "image": {
+        "file": "opa.svg",
+        "alt": {
+          "ta": "கண்ணாடி அணிந்த தாத்தா, அருகில் பேரன்",
+          "en": "A grandfather with glasses, his grandson beside him"
+        }
+      },
+      "audio": "opa.mp3"
+    },
+    {
+      "id": "oma",
+      "kind": "word",
+      "dutch": "de oma",
+      "meaning": {
+        "ta": "பாட்டி",
+        "en": "the grandmother"
+      },
+      "pronunciation": {
+        "ta": "டெ ஓமா",
+        "latin": "duh OH-mah"
+      },
+      "image": {
+        "file": "oma.svg",
+        "alt": {
+          "ta": "நரைத்த முடியுடன் பாட்டி, அருகில் பேத்தி",
+          "en": "A grandmother with grey hair, her granddaughter beside her"
+        }
+      },
+      "audio": "oma.mp3"
+    },
+    {
+      "id": "man",
+      "kind": "word",
+      "dutch": "de man",
+      "meaning": {
+        "ta": "ஆண் / கணவர்",
+        "en": "the man / the husband"
+      },
+      "pronunciation": {
+        "ta": "டெ மன்",
+        "latin": "duh MAHN"
+      },
+      "tip": {
+        "ta": "\"de man\" என்றால் ஆண், கணவர் இரண்டும்.",
+        "en": "\"de man\" means both \"the man\" and \"the husband\"."
+      },
+      "image": {
+        "file": "man.svg",
+        "alt": {
+          "ta": "ஒரு கணவர் தன் மனைவியின் அருகில், நடுவில் இதயம்",
+          "en": "A husband stands next to his wife, a heart between them"
+        }
+      },
+      "audio": "man.mp3"
+    },
+    {
+      "id": "vrouw",
+      "kind": "word",
+      "dutch": "de vrouw",
+      "meaning": {
+        "ta": "பெண் / மனைவி",
+        "en": "the woman / the wife"
+      },
+      "pronunciation": {
+        "ta": "டெ ஃப்ரௌ",
+        "latin": "duh VROW"
+      },
+      "image": {
+        "file": "vrouw.svg",
+        "alt": {
+          "ta": "ஒரு மனைவி தன் கணவரின் அருகில், நடுவில் இதயம்",
+          "en": "A wife stands next to her husband, a heart between them"
+        }
+      },
+      "audio": "vrouw.mp3"
+    },
+    {
+      "id": "kleinkind",
+      "kind": "word",
+      "dutch": "het kleinkind",
+      "meaning": {
+        "ta": "பேரக்குழந்தை",
+        "en": "the grandchild"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் க்லேய்ன்கின்ட்",
+        "latin": "ut KLAYN-kint"
+      },
+      "tip": {
+        "ta": "சில சொற்களுக்கு \"de\" க்குப் பதில் \"het\" வரும். ஒவ்வொரு சொல்லையும் அதன் \"de\" அல்லது \"het\" உடன் கற்றுக்கொள்ளுங்கள்.",
+        "en": "Some words use \"het\" instead of \"de\". Learn each word with its \"de\" or \"het\"."
+      },
+      "image": {
+        "file": "kleinkind.svg",
+        "alt": {
+          "ta": "பாட்டிக்கும் தாத்தாவுக்கும் நடுவில் ஒரு சிறுமி",
+          "en": "A little girl stands between her grandmother and grandfather"
+        }
+      },
+      "audio": "kleinkind.mp3"
+    }
+  ]
+}

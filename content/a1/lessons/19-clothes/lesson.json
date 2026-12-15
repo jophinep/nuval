@@ -1,0 +1,239 @@
+{
+  "id": "a1-19-clothes",
+  "title": {
+    "ta": "உடைகள்",
+    "en": "Clothes"
+  },
+  "intro": {
+    "ta": "அன்றாட உடைகளும் டச்சுக் குளிருக்கான உடைகளும்.",
+    "en": "Clothes for every day and for the cold Dutch weather."
+  },
+  "items": [
+    {
+      "id": "jas",
+      "kind": "word",
+      "dutch": "de jas",
+      "meaning": {
+        "ta": "கோட் (மேலங்கி)",
+        "en": "the coat"
+      },
+      "pronunciation": {
+        "ta": "டெ யஸ்",
+        "latin": "duh YAHS"
+      },
+      "tip": {
+        "ta": "நெதர்லாந்தில் வருடத்தின் பெரும்பகுதி கோட் தேவைப்படும்.",
+        "en": "You need a coat for much of the Dutch year."
+      },
+      "image": {
+        "file": "jas.svg",
+        "alt": {
+          "ta": "பொத்தான்களுடன் ஒரு கதகதப்பான பழுப்பு கோட்",
+          "en": "A warm brown coat with buttons"
+        }
+      },
+      "audio": "jas.mp3"
+    },
+    {
+      "id": "broek",
+      "kind": "word",
+      "dutch": "de broek",
+      "meaning": {
+        "ta": "கால்சட்டை",
+        "en": "the trousers"
+      },
+      "pronunciation": {
+        "ta": "டெ ப்ரூக்",
+        "latin": "duh BROOK"
+      },
+      "image": {
+        "file": "broek.svg",
+        "alt": {
+          "ta": "ஒரு நீலக் கால்சட்டை",
+          "en": "A pair of blue trousers"
+        }
+      },
+      "audio": "broek.mp3"
+    },
+    {
+      "id": "jurk",
+      "kind": "word",
+      "dutch": "de jurk",
+      "meaning": {
+        "ta": "கவுன் (பெண்கள் உடை)",
+        "en": "the dress"
+      },
+      "pronunciation": {
+        "ta": "டெ யுர்க்",
+        "latin": "duh YURK"
+      },
+      "image": {
+        "file": "jurk.svg",
+        "alt": {
+          "ta": "ஒரு இளஞ்சிவப்பு கவுன்",
+          "en": "A pink dress"
+        }
+      },
+      "audio": "jurk.mp3"
+    },
+    {
+      "id": "sari",
+      "kind": "word",
+      "dutch": "de sari",
+      "meaning": {
+        "ta": "சேலை",
+        "en": "the saree"
+      },
+      "pronunciation": {
+        "ta": "டெ ஸாரி",
+        "latin": "duh SAH-ree"
+      },
+      "tip": {
+        "ta": "டச்சு மக்களுக்கும் \"sari\" என்ற சொல் தெரியும்.",
+        "en": "Dutch people also know the word \"sari\"."
+      },
+      "image": {
+        "file": "sari.svg",
+        "alt": {
+          "ta": "பளிச்சென்ற சேலை அணிந்த பெண்",
+          "en": "A woman wearing a bright saree"
+        }
+      },
+      "audio": "sari.mp3"
+    },
+    {
+      "id": "schoenen",
+      "kind": "word",
+      "dutch": "de schoenen",
+      "meaning": {
+        "ta": "காலணிகள் (ஷூ)",
+        "en": "the shoes"
+      },
+      "pronunciation": {
+        "ta": "டெ ஸ்ஃகூனென்",
+        "latin": "duh SKHOO-nun"
+      },
+      "tip": {
+        "ta": "\"sch\" என்பது \"ஸ்\" உடன் தொண்டையிலிருந்து வரும் \"ஃக\" ஒலி.",
+        "en": "\"sch\" is \"s\" plus the soft throat sound."
+      },
+      "image": {
+        "file": "schoenen.svg",
+        "alt": {
+          "ta": "ஒரு ஜோடி பழுப்பு ஷூ",
+          "en": "A pair of brown shoes"
+        }
+      },
+      "audio": "schoenen.mp3"
+    },
+    {
+      "id": "sokken",
+      "kind": "word",
+      "dutch": "de sokken",
+      "meaning": {
+        "ta": "காலுறைகள் (சாக்ஸ்)",
+        "en": "the socks"
+      },
+      "pronunciation": {
+        "ta": "டெ ஸொக்கென்",
+        "latin": "duh SOK-kun"
+      },
+      "image": {
+        "file": "sokken.svg",
+        "alt": {
+          "ta": "ஒரு ஜோடி சிவப்புக் காலுறைகள்",
+          "en": "A pair of red socks"
+        }
+      },
+      "audio": "sokken.mp3"
+    },
+    {
+      "id": "trui",
+      "kind": "word",
+      "dutch": "de trui",
+      "meaning": {
+        "ta": "ஸ்வெட்டர்",
+        "en": "the jumper"
+      },
+      "pronunciation": {
+        "ta": "டெ ட்ரௌ",
+        "latin": "duh TROW"
+      },
+      "image": {
+        "file": "trui.svg",
+        "alt": {
+          "ta": "ஒரு பச்சைக் கம்பளி ஸ்வெட்டர்",
+          "en": "A green woollen jumper"
+        }
+      },
+      "audio": "trui.mp3"
+    },
+    {
+      "id": "sjaal",
+      "kind": "word",
+      "dutch": "de sjaal",
+      "meaning": {
+        "ta": "கழுத்துத் துண்டு (ஸ்கார்ஃப்)",
+        "en": "the scarf"
+      },
+      "pronunciation": {
+        "ta": "டெ ஷால்",
+        "latin": "duh SHAHL"
+      },
+      "image": {
+        "file": "sjaal.svg",
+        "alt": {
+          "ta": "கோடுகள் உள்ள சிவப்பு ஸ்கார்ஃப்",
+          "en": "A red striped scarf"
+        }
+      },
+      "audio": "sjaal.mp3"
+    },
+    {
+      "id": "muts",
+      "kind": "word",
+      "dutch": "de muts",
+      "meaning": {
+        "ta": "கம்பளிக் குல்லா",
+        "en": "the woolly hat"
+      },
+      "pronunciation": {
+        "ta": "டெ முட்ஸ்",
+        "latin": "duh MUTS"
+      },
+      "image": {
+        "file": "muts.svg",
+        "alt": {
+          "ta": "வெள்ளைப் பந்துடன் ஒரு நீலக் கம்பளிக் குல்லா",
+          "en": "A blue woolly hat with a white bobble"
+        }
+      },
+      "audio": "muts.mp3"
+    },
+    {
+      "id": "handschoenen",
+      "kind": "word",
+      "dutch": "de handschoenen",
+      "meaning": {
+        "ta": "கையுறைகள்",
+        "en": "the gloves"
+      },
+      "pronunciation": {
+        "ta": "டெ ஹன்ட்ஸ்ஃகூனென்",
+        "latin": "duh HAHNT-skhoo-nun"
+      },
+      "tip": {
+        "ta": "இதன் பொருள் \"கை ஷூ\"!",
+        "en": "It means \"hand shoes\"!"
+      },
+      "image": {
+        "file": "handschoenen.svg",
+        "alt": {
+          "ta": "ஒரு ஜோடி ஆரஞ்சுக் கையுறைகள்",
+          "en": "A pair of orange gloves"
+        }
+      },
+      "audio": "handschoenen.mp3"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": "a1-15-today-and-tomorrow",
+  "title": {
+    "ta": "இன்றும் நாளையும்",
+    "en": "Today and tomorrow"
+  },
+  "intro": {
+    "ta": "நேற்று, இன்று, நாளை, ஒரு நாளின் பகுதிகள்.",
+    "en": "Yesterday, today, tomorrow and the parts of the day."
+  },
+  "items": [
+    {
+      "id": "vandaag",
+      "kind": "word",
+      "dutch": "vandaag",
+      "meaning": {
+        "ta": "இன்று",
+        "en": "today"
+      },
+      "pronunciation": {
+        "ta": "ஃபன்டாஃக்",
+        "latin": "vahn-DAHKH"
+      },
+      "image": {
+        "file": "vandaag.svg",
+        "alt": {
+          "ta": "மூன்று நாட்காட்டி நாள்கள், நடுவில் உள்ள இன்றைய நாள் பெரிதாக",
+          "en": "Three calendar days with the middle one, today, made big"
+        }
+      },
+      "audio": "vandaag.mp3"
+    },
+    {
+      "id": "morgen",
+      "kind": "word",
+      "dutch": "morgen",
+      "meaning": {
+        "ta": "நாளை",
+        "en": "tomorrow"
+      },
+      "pronunciation": {
+        "ta": "மோர்ஃகென்",
+        "latin": "MOR-khun"
+      },
+      "tip": {
+        "ta": "\"de morgen\" என்றால் \"காலை\" என்றும் பொருள் உண்டு.",
+        "en": "\"de morgen\" can also mean \"the morning\"."
+      },
+      "image": {
+        "file": "morgen.svg",
+        "alt": {
+          "ta": "மூன்று நாட்காட்டி நாள்கள், கடைசியில் உள்ள நாளைய நாள் பெரிதாக",
+          "en": "Three calendar days with the last one, tomorrow, made big"
+        }
+      },
+      "audio": "morgen.mp3"
+    },
+    {
+      "id": "gisteren",
+      "kind": "word",
+      "dutch": "gisteren",
+      "meaning": {
+        "ta": "நேற்று",
+        "en": "yesterday"
+      },
+      "pronunciation": {
+        "ta": "ஃகிஸ்டெரென்",
+        "latin": "KHIS-tuh-run"
+      },
+      "image": {
+        "file": "gisteren.svg",
+        "alt": {
+          "ta": "மூன்று நாட்காட்டி நாள்கள், முதலில் உள்ள நேற்றைய நாள் பெரிதாக",
+          "en": "Three calendar days with the first one, yesterday, made big"
+        }
+      },
+      "audio": "gisteren.mp3"
+    },
+    {
+      "id": "nu",
+      "kind": "word",
+      "dutch": "nu",
+      "meaning": {
+        "ta": "இப்போது",
+        "en": "now"
+      },
+      "pronunciation": {
+        "ta": "நூ",
+        "latin": "nuu"
+      },
+      "image": {
+        "file": "nu.svg",
+        "alt": {
+          "ta": "ஒரு பெண் கடிகாரத்தைச் சுட்டிக்காட்டுகிறார்: இப்போது",
+          "en": "A woman points at a clock: now"
+        }
+      },
+      "audio": "nu.mp3"
+    },
+    {
+      "id": "ochtend",
+      "kind": "word",
+      "dutch": "de ochtend",
+      "meaning": {
+        "ta": "காலை",
+        "en": "the morning"
+      },
+      "pronunciation": {
+        "ta": "டெ ஒஃக்டென்ட்",
+        "latin": "duh OKH-tunt"
+      },
+      "image": {
+        "file": "ochtend.svg",
+        "alt": {
+          "ta": "கிராம வீட்டின் மேல் சூரியன் உதிக்கிறது",
+          "en": "The sun rises over a village house"
+        }
+      },
+      "audio": "ochtend.mp3"
+    },
+    {
+      "id": "middag",
+      "kind": "word",
+      "dutch": "de middag",
+      "meaning": {
+        "ta": "மதியம்",
+        "en": "the afternoon"
+      },
+      "pronunciation": {
+        "ta": "டெ மிடாஃக்",
+        "latin": "duh MID-ahkh"
+      },
+      "image": {
+        "file": "middag.svg",
+        "alt": {
+          "ta": "கிராம வீட்டின் மேல் சூரியன் உச்சியில் இருக்கிறது",
+          "en": "The sun is high above a village house"
+        }
+      },
+      "audio": "middag.mp3"
+    },
+    {
+      "id": "avond",
+      "kind": "word",
+      "dutch": "de avond",
+      "meaning": {
+        "ta": "மாலை",
+        "en": "the evening"
+      },
+      "pronunciation": {
+        "ta": "டெ ஆஃபொன்ட்",
+        "latin": "duh AH-vont"
+      },
+      "image": {
+        "file": "avond.svg",
+        "alt": {
+          "ta": "ஆரஞ்சு வானில் கிராம வீட்டின் பின்னால் சூரியன் மறைகிறது",
+          "en": "The sun sets in an orange sky behind a village house"
+        }
+      },
+      "audio": "avond.mp3"
+    },
+    {
+      "id": "nacht",
+      "kind": "word",
+      "dutch": "de nacht",
+      "meaning": {
+        "ta": "இரவு",
+        "en": "the night"
+      },
+      "pronunciation": {
+        "ta": "டெ நஃக்ட்",
+        "latin": "duh NAHKHT"
+      },
+      "image": {
+        "file": "nacht.svg",
+        "alt": {
+          "ta": "கிராம வீட்டின் மேல் நிலாவும் நட்சத்திரங்களும்",
+          "en": "The moon and stars above a village house"
+        }
+      },
+      "audio": "nacht.mp3"
+    },
+    {
+      "id": "week",
+      "kind": "word",
+      "dutch": "de week",
+      "meaning": {
+        "ta": "வாரம்",
+        "en": "the week"
+      },
+      "pronunciation": {
+        "ta": "டெ வேக்",
+        "latin": "duh VAYK"
+      },
+      "tip": {
+        "ta": "\"ee\" என்பது நீண்ட \"ஏ\" ஒலி.",
+        "en": "\"ee\" sounds like a long \"ay\"."
+      },
+      "image": {
+        "file": "week.svg",
+        "alt": {
+          "ta": "வாரத்தின் ஏழு நாள்களும் குறிக்கப்பட்டுள்ளன",
+          "en": "All seven days of the week marked"
+        }
+      },
+      "audio": "week.mp3"
+    }
+  ]
+}

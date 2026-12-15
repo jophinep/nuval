@@ -45,6 +45,22 @@ describe('bundled A1 content', () => {
     expect(findLesson('a1-01-greetings')?.lesson.order).toBe(1);
   });
 
+  it('covers many everyday topics, in order', () => {
+    const a1 = courses[0].lessons;
+    expect(a1.length).toBeGreaterThanOrEqual(25);
+    expect(a1.map((lesson) => lesson.order)).toEqual(a1.map((_, i) => i + 1));
+    a1.forEach((lesson) => {
+      expect(lesson.title.ta).toMatch(TAMIL);
+      expect(lesson.intro.ta).toMatch(TAMIL);
+      expect(lesson.items.length).toBeGreaterThanOrEqual(5);
+    });
+  });
+
+  it('never repeats an item id, so each recording has one home', () => {
+    const ids = items.map((item) => item.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
   it('keeps lessons short', () => {
     lessons.forEach((lesson) => expect(lesson.items.length).toBeLessThanOrEqual(12));
   });

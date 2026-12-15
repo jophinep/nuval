@@ -1,0 +1,214 @@
+{
+  "id": "a1-24-feelings-and-health",
+  "title": {
+    "ta": "உணர்வுகளும் உடல்நலமும்",
+    "en": "Feelings and health"
+  },
+  "intro": {
+    "ta": "உங்கள் உணர்வைச் சொல்லுங்கள், மருத்துவரிடம் பேசுங்கள்.",
+    "en": "Say how you feel, and talk to the doctor."
+  },
+  "items": [
+    {
+      "id": "blij",
+      "kind": "word",
+      "dutch": "blij",
+      "meaning": {
+        "ta": "மகிழ்ச்சி",
+        "en": "happy"
+      },
+      "pronunciation": {
+        "ta": "ப்ளேய்",
+        "latin": "blay"
+      },
+      "image": {
+        "file": "blij.svg",
+        "alt": {
+          "ta": "பெரிய மகிழ்ச்சியான புன்னகையுடன் ஒரு பெண்",
+          "en": "A woman with a big happy smile"
+        }
+      },
+      "audio": "blij.mp3"
+    },
+    {
+      "id": "verdrietig",
+      "kind": "word",
+      "dutch": "verdrietig",
+      "meaning": {
+        "ta": "வருத்தம்",
+        "en": "sad"
+      },
+      "pronunciation": {
+        "ta": "ஃபெர்ட்ரீடிஃக்",
+        "latin": "ver-DREE-tukh"
+      },
+      "image": {
+        "file": "verdrietig.svg",
+        "alt": {
+          "ta": "கண்ணீருடன் வருத்தமான முகம் கொண்ட பெண்",
+          "en": "A woman with a sad face and a tear"
+        }
+      },
+      "audio": "verdrietig.mp3"
+    },
+    {
+      "id": "moe",
+      "kind": "word",
+      "dutch": "moe",
+      "meaning": {
+        "ta": "களைப்பு",
+        "en": "tired"
+      },
+      "pronunciation": {
+        "ta": "மூ",
+        "latin": "moo"
+      },
+      "image": {
+        "file": "moe.svg",
+        "alt": {
+          "ta": "தூக்கக் கலக்கத்தில் ஒரு தாத்தா",
+          "en": "A sleepy grandfather yawning"
+        }
+      },
+      "audio": "moe.mp3"
+    },
+    {
+      "id": "ziek",
+      "kind": "word",
+      "dutch": "ziek",
+      "meaning": {
+        "ta": "உடம்பு சரியில்லை",
+        "en": "ill"
+      },
+      "pronunciation": {
+        "ta": "ஸீக்",
+        "latin": "zeek"
+      },
+      "image": {
+        "file": "ziek.svg",
+        "alt": {
+          "ta": "காய்ச்சலுடன் கட்டிலில் படுத்திருக்கும் ஒருவர்",
+          "en": "A sick man in bed with a thermometer"
+        }
+      },
+      "audio": "ziek.mp3"
+    },
+    {
+      "id": "ik-heb-dorst",
+      "kind": "sentence",
+      "dutch": "Ik heb dorst.",
+      "meaning": {
+        "ta": "எனக்குத் தாகமாக இருக்கிறது.",
+        "en": "I am thirsty."
+      },
+      "pronunciation": {
+        "ta": "இக் ஹெப் டொர்ஸ்ட்.",
+        "latin": "ik hep DORST"
+      },
+      "image": {
+        "file": "ik-heb-dorst.svg",
+        "alt": {
+          "ta": "ஒரு சிறுவன் ஒரு டம்ளர் தண்ணீரை நினைக்கிறான்",
+          "en": "A boy thinks of a glass of water"
+        }
+      },
+      "audio": "ik-heb-dorst.mp3"
+    },
+    {
+      "id": "ik-heb-pijn",
+      "kind": "sentence",
+      "dutch": "Ik heb pijn.",
+      "meaning": {
+        "ta": "எனக்கு வலிக்கிறது.",
+        "en": "I am in pain."
+      },
+      "pronunciation": {
+        "ta": "இக் ஹெப் பேய்ன்.",
+        "latin": "ik hep PAYN"
+      },
+      "tip": {
+        "ta": "எங்கே வலிக்கிறது என்று சொல்லுங்கள்: \"Ik heb pijn in mijn buik\" (என் வயிற்றில்).",
+        "en": "Say where it hurts: \"Ik heb pijn in mijn buik\" (my belly)."
+      },
+      "image": {
+        "file": "ik-heb-pijn.svg",
+        "alt": {
+          "ta": "ஒரு பெண் வலியால் வயிற்றைப் பிடித்துக்கொண்டிருக்கிறார்",
+          "en": "A woman holds her belly in pain"
+        }
+      },
+      "audio": "ik-heb-pijn.mp3"
+    },
+    {
+      "id": "ik-heb-hoofdpijn",
+      "kind": "sentence",
+      "dutch": "Ik heb hoofdpijn.",
+      "meaning": {
+        "ta": "எனக்குத் தலைவலி.",
+        "en": "I have a headache."
+      },
+      "pronunciation": {
+        "ta": "இக் ஹெப் ஹோஃப்ட்பேய்ன்.",
+        "latin": "ik hep HOHFT-payn"
+      },
+      "tip": {
+        "ta": "\"hoofd\" (தலை) + \"pijn\" (வலி).",
+        "en": "\"hoofd\" (head) + \"pijn\" (pain)."
+      },
+      "image": {
+        "file": "ik-heb-hoofdpijn.svg",
+        "alt": {
+          "ta": "ஒருவர் வலியால் தலையைப் பிடித்துக்கொண்டிருக்கிறார்",
+          "en": "A man holds his head in pain"
+        }
+      },
+      "audio": "ik-heb-hoofdpijn.mp3"
+    },
+    {
+      "id": "dokter",
+      "kind": "word",
+      "dutch": "de dokter",
+      "meaning": {
+        "ta": "மருத்துவர்",
+        "en": "the doctor"
+      },
+      "pronunciation": {
+        "ta": "டெ டொக்டெர்",
+        "latin": "duh DOK-ter"
+      },
+      "tip": {
+        "ta": "முதலில் உங்கள் குடும்ப மருத்துவரிடம் செல்லுங்கள்: \"de huisarts\".",
+        "en": "First go to your own family doctor: \"de huisarts\"."
+      },
+      "image": {
+        "file": "dokter.svg",
+        "alt": {
+          "ta": "வெள்ளைக் கோட்டும் ஸ்டெதஸ்கோப்பும் அணிந்த மருத்துவர்",
+          "en": "A doctor in a white coat with a stethoscope"
+        }
+      },
+      "audio": "dokter.mp3"
+    },
+    {
+      "id": "medicijn",
+      "kind": "word",
+      "dutch": "het medicijn",
+      "meaning": {
+        "ta": "மருந்து",
+        "en": "the medicine"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் மேடிசேய்ன்",
+        "latin": "ut may-dee-SAYN"
+      },
+      "image": {
+        "file": "medicijn.svg",
+        "alt": {
+          "ta": "மாத்திரைப் புட்டியும் சில மாத்திரைகளும்",
+          "en": "A bottle of pills and some tablets"
+        }
+      },
+      "audio": "medicijn.mp3"
+    }
+  ]
+}

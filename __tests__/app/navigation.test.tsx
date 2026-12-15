@@ -4,12 +4,14 @@ import { fireEvent, renderRouter, screen, testRouter, waitFor } from 'expo-route
 import { StyleSheet } from 'react-native';
 
 import { resetDutchVoiceLookup } from '../../src/audio/dutchVoice';
+import { getCourses } from '../../src/content';
 import { typeScale } from '../../src/theme/tokens';
 import { PROGRESS_KEY, SETTINGS_KEY } from '../../src/state/storage';
 
 const { __VOICES: VOICES } = jest.requireMock('expo-speech') as { __VOICES: unknown[] };
 
 const LESSON = 'a1-01-greetings';
+const LESSON_COUNT = getCourses()[0].lessons.length;
 const ITEMS = [
   'hallo',
   'goedemorgen',
@@ -53,7 +55,7 @@ it('first launch in Tamil: pick a language, finish lesson 1, see it marked done'
   // Home, in Tamil.
   expect(await screen.findByTestId('home-screen')).toBeTruthy();
   expect(await storedJson(SETTINGS_KEY)).toEqual({ language: 'ta', theme: 'system', textSize: 17 });
-  expect(screen.getAllByText('1 பாடங்களில் 0 முடிந்தது').length).toBeGreaterThan(0);
+  expect(screen.getAllByText(`${LESSON_COUNT} பாடங்களில் 0 முடிந்தது`).length).toBeGreaterThan(0);
   expect(screen.getByText('இங்கே தொடங்குங்கள்')).toBeTruthy();
   await press('start-next');
 
@@ -89,11 +91,16 @@ it('first launch in Tamil: pick a language, finish lesson 1, see it marked done'
   expect(screen.getByText('அருமை! பாடம் முடிந்தது.')).toBeTruthy();
   expect(Object.keys(await storedJson(PROGRESS_KEY))).toEqual([LESSON]);
 
-  await press('lesson-to-list');
+  // Lesson 1 leads straight on to lesson 2.
+  expect(screen.queryByTestId('lesson-to-list')).toBeNull();
+  await press('lesson-next-lesson');
+  expect(await screen.findByTestId('lesson-item-hoe-heet-je')).toBeTruthy();
+
+  await press('lesson-back');
   expect(await screen.findByTestId('home-screen')).toBeTruthy();
   expect(screen.getByText('முடிந்தது')).toBeTruthy();
-  expect(screen.getAllByText('1 பாடங்களில் 1 முடிந்தது').length).toBeGreaterThan(0);
-  expect(screen.queryByTestId('start-next')).toBeNull();
+  expect(screen.getAllByText(`${LESSON_COUNT} பாடங்களில் 1 முடிந்தது`).length).toBeGreaterThan(0);
+  expect(screen.getByTestId('start-next')).toBeTruthy();
 });
 
 it('settings: switch colours and language, then go back', async () => {
@@ -226,7 +233,7 @@ it('the lessons button goes back when there is history', async () => {
   await renderRouter('src/app', { initialUrl: '/' });
   // Home shows the next lesson's intro on its card.
   expect(await screen.findByText('Learn to say hello, ask how someone is, and say goodbye in Dutch.')).toBeTruthy();
-  expect(screen.getByText('8 words')).toBeTruthy();
+  expect(screen.getAllByText('8 words').length).toBeGreaterThan(0);
   await press(`lesson-card-${LESSON}`);
   expect(await screen.findByTestId('lesson-screen')).toBeTruthy();
   await press('lesson-back');

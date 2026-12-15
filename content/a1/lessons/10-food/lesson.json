@@ -1,0 +1,239 @@
+{
+  "id": "a1-10-food",
+  "title": {
+    "ta": "உணவு",
+    "en": "Food"
+  },
+  "intro": {
+    "ta": "அன்றாட உணவு: சோறு, ரொட்டி, முட்டை, மீன் மற்றும் பல.",
+    "en": "Everyday food: rice, bread, eggs, fish and more."
+  },
+  "items": [
+    {
+      "id": "rijst",
+      "kind": "word",
+      "dutch": "de rijst",
+      "meaning": {
+        "ta": "அரிசி / சோறு",
+        "en": "rice"
+      },
+      "pronunciation": {
+        "ta": "டெ ரேய்ஸ்ட்",
+        "latin": "duh RAYST"
+      },
+      "tip": {
+        "ta": "டச்சுப் பல்பொருள் அங்காடிகள் எல்லாவற்றிலும் அரிசி கிடைக்கும்.",
+        "en": "Rice is sold in every Dutch supermarket."
+      },
+      "image": {
+        "file": "rijst.svg",
+        "alt": {
+          "ta": "வாழை இலையில் வெள்ளைச் சோறு",
+          "en": "White rice served on a banana leaf"
+        }
+      },
+      "audio": "rijst.mp3"
+    },
+    {
+      "id": "brood",
+      "kind": "word",
+      "dutch": "het brood",
+      "meaning": {
+        "ta": "ரொட்டி",
+        "en": "bread"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ப்ரோட்",
+        "latin": "ut BROHT"
+      },
+      "tip": {
+        "ta": "பல டச்சு மக்கள் காலையிலும் மதியமும் ரொட்டி சாப்பிடுவார்கள்.",
+        "en": "Many Dutch people eat bread for breakfast and lunch."
+      },
+      "image": {
+        "file": "brood.svg",
+        "alt": {
+          "ta": "ஒரு பழுப்பு ரொட்டி",
+          "en": "A loaf of brown bread"
+        }
+      },
+      "audio": "brood.mp3"
+    },
+    {
+      "id": "ei",
+      "kind": "word",
+      "dutch": "het ei",
+      "meaning": {
+        "ta": "முட்டை",
+        "en": "the egg"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ஏய்",
+        "latin": "ut AY"
+      },
+      "tip": {
+        "ta": "இரண்டு முட்டைகள் என்றால் \"de eieren\".",
+        "en": "Two eggs are \"de eieren\"."
+      },
+      "image": {
+        "file": "ei.svg",
+        "alt": {
+          "ta": "ஒரு முழு முட்டையும் ஒரு பொரித்த முட்டையும்",
+          "en": "A whole egg and a fried egg"
+        }
+      },
+      "audio": "ei.mp3"
+    },
+    {
+      "id": "vis",
+      "kind": "word",
+      "dutch": "de vis",
+      "meaning": {
+        "ta": "மீன்",
+        "en": "the fish"
+      },
+      "pronunciation": {
+        "ta": "டெ ஃபிஸ்",
+        "latin": "duh VIS"
+      },
+      "image": {
+        "file": "vis.svg",
+        "alt": {
+          "ta": "ஒரு நீல மீன்",
+          "en": "A blue fish"
+        }
+      },
+      "audio": "vis.mp3"
+    },
+    {
+      "id": "kip",
+      "kind": "word",
+      "dutch": "de kip",
+      "meaning": {
+        "ta": "கோழி / கோழிக்கறி",
+        "en": "chicken"
+      },
+      "pronunciation": {
+        "ta": "டெ கிப்",
+        "latin": "duh KIP"
+      },
+      "image": {
+        "file": "kip.svg",
+        "alt": {
+          "ta": "தட்டில் சமைத்த கோழிக்கால்",
+          "en": "A cooked chicken leg on a plate"
+        }
+      },
+      "audio": "kip.mp3"
+    },
+    {
+      "id": "groente",
+      "kind": "word",
+      "dutch": "de groente",
+      "meaning": {
+        "ta": "காய்கறி",
+        "en": "vegetables"
+      },
+      "pronunciation": {
+        "ta": "டெ ஃக்ரூன்டெ",
+        "latin": "duh KHROON-tuh"
+      },
+      "image": {
+        "file": "groente.svg",
+        "alt": {
+          "ta": "ஒரு கேரட், ஒரு தக்காளி, ஒரு கத்தரிக்காய்",
+          "en": "A carrot, a tomato and a brinjal"
+        }
+      },
+      "audio": "groente.mp3"
+    },
+    {
+      "id": "soep",
+      "kind": "word",
+      "dutch": "de soep",
+      "meaning": {
+        "ta": "சூப்",
+        "en": "soup"
+      },
+      "pronunciation": {
+        "ta": "டெ ஸூப்",
+        "latin": "duh SOOP"
+      },
+      "image": {
+        "file": "soep.svg",
+        "alt": {
+          "ta": "ஆவி பறக்கும் ஒரு கிண்ணம் சூப்",
+          "en": "A hot bowl of soup with steam rising"
+        }
+      },
+      "audio": "soep.mp3"
+    },
+    {
+      "id": "kaas",
+      "kind": "word",
+      "dutch": "de kaas",
+      "meaning": {
+        "ta": "பாலாடைக்கட்டி (சீஸ்)",
+        "en": "cheese"
+      },
+      "pronunciation": {
+        "ta": "டெ காஸ்",
+        "latin": "duh KAHS"
+      },
+      "tip": {
+        "ta": "நெதர்லாந்து சீஸுக்குப் பெயர் பெற்றது.",
+        "en": "The Netherlands is famous for its cheese."
+      },
+      "image": {
+        "file": "kaas.svg",
+        "alt": {
+          "ta": "துளைகளுள்ள மஞ்சள் சீஸ் துண்டு",
+          "en": "A yellow wedge of cheese with holes"
+        }
+      },
+      "audio": "kaas.mp3"
+    },
+    {
+      "id": "suiker",
+      "kind": "word",
+      "dutch": "de suiker",
+      "meaning": {
+        "ta": "சர்க்கரை",
+        "en": "sugar"
+      },
+      "pronunciation": {
+        "ta": "டெ ஸௌகெர்",
+        "latin": "duh SOW-ker"
+      },
+      "image": {
+        "file": "suiker.svg",
+        "alt": {
+          "ta": "வெள்ளைச் சர்க்கரைக் கட்டிகளின் சிறு குவியல்",
+          "en": "A small pile of white sugar cubes"
+        }
+      },
+      "audio": "suiker.mp3"
+    },
+    {
+      "id": "zout",
+      "kind": "word",
+      "dutch": "het zout",
+      "meaning": {
+        "ta": "உப்பு",
+        "en": "salt"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ஸௌட்",
+        "latin": "ut ZOWT"
+      },
+      "image": {
+        "file": "zout.svg",
+        "alt": {
+          "ta": "ஒரு வெள்ளை உப்பு ஜாடி",
+          "en": "A white salt shaker"
+        }
+      },
+      "audio": "zout.mp3"
+    }
+  ]
+}

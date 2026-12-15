@@ -1,0 +1,235 @@
+{
+  "id": "a1-18-at-home",
+  "title": {
+    "ta": "வீட்டில்",
+    "en": "At home"
+  },
+  "intro": {
+    "ta": "வீட்டின் அறைகளும் பொருள்களும்.",
+    "en": "Rooms and things in the house."
+  },
+  "items": [
+    {
+      "id": "huis",
+      "kind": "word",
+      "dutch": "het huis",
+      "meaning": {
+        "ta": "வீடு",
+        "en": "the house"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ஹௌஸ்",
+        "latin": "ut HOWS"
+      },
+      "tip": {
+        "ta": "\"ui\" என்பது \"ஔ\" ஒலி: ஹௌஸ்.",
+        "en": "\"ui\" sounds like \"ow\": h-ow-s."
+      },
+      "image": {
+        "file": "huis.svg",
+        "alt": {
+          "ta": "ஒரு கிராம வீடும் ஒரு உயரமான டச்சு வீடும் அருகருகே",
+          "en": "A village house and a tall Dutch house side by side"
+        }
+      },
+      "audio": "huis.mp3"
+    },
+    {
+      "id": "keuken",
+      "kind": "word",
+      "dutch": "de keuken",
+      "meaning": {
+        "ta": "சமையலறை",
+        "en": "the kitchen"
+      },
+      "pronunciation": {
+        "ta": "டெ கேகென்",
+        "latin": "duh KUH-kun"
+      },
+      "image": {
+        "file": "keuken.svg",
+        "alt": {
+          "ta": "அடுப்பின் மேல் ஒரு சமையல் பாத்திரம்",
+          "en": "A stove with a cooking pot on it"
+        }
+      },
+      "audio": "keuken.mp3"
+    },
+    {
+      "id": "slaapkamer",
+      "kind": "word",
+      "dutch": "de slaapkamer",
+      "meaning": {
+        "ta": "படுக்கையறை",
+        "en": "the bedroom"
+      },
+      "pronunciation": {
+        "ta": "டெ ஸ்லாப்காமெர்",
+        "latin": "duh SLAHP-kah-mer"
+      },
+      "tip": {
+        "ta": "\"kamer\" என்றால் அறை. \"slaap\" என்றால் தூக்கம்: தூங்கும் அறை.",
+        "en": "\"kamer\" means room. \"slaap\" means sleep: the sleep room."
+      },
+      "image": {
+        "file": "slaapkamer.svg",
+        "alt": {
+          "ta": "நிலா தெரியும் சன்னலுக்குக் கீழே ஒரு கட்டில்",
+          "en": "A bed under a window with the moon outside"
+        }
+      },
+      "audio": "slaapkamer.mp3"
+    },
+    {
+      "id": "badkamer",
+      "kind": "word",
+      "dutch": "de badkamer",
+      "meaning": {
+        "ta": "குளியலறை",
+        "en": "the bathroom"
+      },
+      "pronunciation": {
+        "ta": "டெ பட்காமெர்",
+        "latin": "duh BAHT-kah-mer"
+      },
+      "image": {
+        "file": "badkamer.svg",
+        "alt": {
+          "ta": "சோப்பு நுரையுடன் ஒரு குளியல் தொட்டி",
+          "en": "A bathtub with soap bubbles"
+        }
+      },
+      "audio": "badkamer.mp3"
+    },
+    {
+      "id": "toilet",
+      "kind": "word",
+      "dutch": "het toilet",
+      "meaning": {
+        "ta": "கழிப்பறை",
+        "en": "the toilet"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ட்வாலெட்",
+        "latin": "ut twah-LET"
+      },
+      "tip": {
+        "ta": "\"de wc\" (வே-ஸே) என்றும் சொல்வார்கள்.",
+        "en": "People also say \"de wc\" (say \"vay-say\")."
+      },
+      "image": {
+        "file": "toilet.svg",
+        "alt": {
+          "ta": "ஒரு வெள்ளைக் கழிப்பறை",
+          "en": "A white toilet"
+        }
+      },
+      "audio": "toilet.mp3"
+    },
+    {
+      "id": "deur",
+      "kind": "word",
+      "dutch": "de deur",
+      "meaning": {
+        "ta": "கதவு",
+        "en": "the door"
+      },
+      "pronunciation": {
+        "ta": "டெ டேர்",
+        "latin": "duh DUHR"
+      },
+      "image": {
+        "file": "deur.svg",
+        "alt": {
+          "ta": "ஒரு பழுப்பு மரக் கதவு",
+          "en": "A brown wooden door"
+        }
+      },
+      "audio": "deur.mp3"
+    },
+    {
+      "id": "raam",
+      "kind": "word",
+      "dutch": "het raam",
+      "meaning": {
+        "ta": "ஜன்னல்",
+        "en": "the window"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ராம்",
+        "latin": "ut RAHM"
+      },
+      "image": {
+        "file": "raam.svg",
+        "alt": {
+          "ta": "வெளியே நீல வானம் தெரியும் ஜன்னல்",
+          "en": "A window with a blue sky outside"
+        }
+      },
+      "audio": "raam.mp3"
+    },
+    {
+      "id": "tafel",
+      "kind": "word",
+      "dutch": "de tafel",
+      "meaning": {
+        "ta": "மேசை",
+        "en": "the table"
+      },
+      "pronunciation": {
+        "ta": "டெ டாஃபெல்",
+        "latin": "duh TAH-ful"
+      },
+      "image": {
+        "file": "tafel.svg",
+        "alt": {
+          "ta": "ஒரு மர மேசை",
+          "en": "A wooden table"
+        }
+      },
+      "audio": "tafel.mp3"
+    },
+    {
+      "id": "stoel",
+      "kind": "word",
+      "dutch": "de stoel",
+      "meaning": {
+        "ta": "நாற்காலி",
+        "en": "the chair"
+      },
+      "pronunciation": {
+        "ta": "டெ ஸ்டூல்",
+        "latin": "duh STOOL"
+      },
+      "image": {
+        "file": "stoel.svg",
+        "alt": {
+          "ta": "ஒரு மர நாற்காலி",
+          "en": "A wooden chair"
+        }
+      },
+      "audio": "stoel.mp3"
+    },
+    {
+      "id": "bed",
+      "kind": "word",
+      "dutch": "het bed",
+      "meaning": {
+        "ta": "கட்டில்",
+        "en": "the bed"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் பெட்",
+        "latin": "ut BET"
+      },
+      "image": {
+        "file": "bed.svg",
+        "alt": {
+          "ta": "தலையணையும் போர்வையும் உள்ள கட்டில்",
+          "en": "A bed with a pillow and a blanket"
+        }
+      },
+      "audio": "bed.mp3"
+    }
+  ]
+}

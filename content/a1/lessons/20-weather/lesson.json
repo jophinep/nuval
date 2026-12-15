@@ -1,0 +1,206 @@
+{
+  "id": "a1-20-weather",
+  "title": {
+    "ta": "வானிலை",
+    "en": "The weather"
+  },
+  "intro": {
+    "ta": "வெயில், மழை, காற்று, பனி. டச்சு வானிலை பற்றிப் பேசுவோம்.",
+    "en": "Sun, rain, wind and snow. Talk about the Dutch weather."
+  },
+  "items": [
+    {
+      "id": "zon",
+      "kind": "word",
+      "dutch": "de zon",
+      "meaning": {
+        "ta": "சூரியன்",
+        "en": "the sun"
+      },
+      "pronunciation": {
+        "ta": "டெ ஸொன்",
+        "latin": "duh ZON"
+      },
+      "image": {
+        "file": "zon.svg",
+        "alt": {
+          "ta": "நீல வானில் பிரகாசமான மஞ்சள் சூரியன்",
+          "en": "A bright yellow sun in a blue sky"
+        }
+      },
+      "audio": "zon.mp3"
+    },
+    {
+      "id": "regen",
+      "kind": "word",
+      "dutch": "de regen",
+      "meaning": {
+        "ta": "மழை",
+        "en": "the rain"
+      },
+      "pronunciation": {
+        "ta": "டெ ரேஃகென்",
+        "latin": "duh RAY-khun"
+      },
+      "tip": {
+        "ta": "நெதர்லாந்தில் அடிக்கடி மழை பெய்யும். குடையைக் கையில் வைத்திருங்கள்.",
+        "en": "It rains often in the Netherlands. Keep an umbrella with you."
+      },
+      "image": {
+        "file": "regen.svg",
+        "alt": {
+          "ta": "மழை பொழியும் சாம்பல் மேகம்",
+          "en": "A grey cloud with rain falling"
+        }
+      },
+      "audio": "regen.mp3"
+    },
+    {
+      "id": "wind",
+      "kind": "word",
+      "dutch": "de wind",
+      "meaning": {
+        "ta": "காற்று",
+        "en": "the wind"
+      },
+      "pronunciation": {
+        "ta": "டெ வின்ட்",
+        "latin": "duh VINT"
+      },
+      "image": {
+        "file": "wind.svg",
+        "alt": {
+          "ta": "காற்று ஒரு மரத்தை ஒரு பக்கமாகச் சாய்க்கிறது",
+          "en": "Wind lines blowing a tree to one side"
+        }
+      },
+      "audio": "wind.mp3"
+    },
+    {
+      "id": "sneeuw",
+      "kind": "word",
+      "dutch": "de sneeuw",
+      "meaning": {
+        "ta": "பனி",
+        "en": "the snow"
+      },
+      "pronunciation": {
+        "ta": "டெ ஸ்னேவ்",
+        "latin": "duh SNAYW"
+      },
+      "image": {
+        "file": "sneeuw.svg",
+        "alt": {
+          "ta": "வெள்ளைத் தரையில் விழும் பனித்துகள்கள்",
+          "en": "Snowflakes falling on white ground"
+        }
+      },
+      "audio": "sneeuw.mp3"
+    },
+    {
+      "id": "wolk",
+      "kind": "word",
+      "dutch": "de wolk",
+      "meaning": {
+        "ta": "மேகம்",
+        "en": "the cloud"
+      },
+      "pronunciation": {
+        "ta": "டெ வொல்க்",
+        "latin": "duh VOLK"
+      },
+      "image": {
+        "file": "wolk.svg",
+        "alt": {
+          "ta": "நீல வானில் வெள்ளை மேகங்கள்",
+          "en": "White clouds in a blue sky"
+        }
+      },
+      "audio": "wolk.mp3"
+    },
+    {
+      "id": "het-is-koud",
+      "kind": "sentence",
+      "dutch": "Het is koud.",
+      "meaning": {
+        "ta": "குளிராக இருக்கிறது.",
+        "en": "It is cold."
+      },
+      "pronunciation": {
+        "ta": "ஹெட் இஸ் கௌட்.",
+        "latin": "ut is KOWT"
+      },
+      "image": {
+        "file": "het-is-koud.svg",
+        "alt": {
+          "ta": "கோட் அணிந்த பெண் குளிரில் நடுங்குகிறார், அருகில் தாழ்ந்த வெப்பமானி",
+          "en": "A woman in a coat shivers next to a low thermometer and snowflakes"
+        }
+      },
+      "audio": "het-is-koud.mp3"
+    },
+    {
+      "id": "het-is-warm",
+      "kind": "sentence",
+      "dutch": "Het is warm.",
+      "meaning": {
+        "ta": "வெப்பமாக இருக்கிறது.",
+        "en": "It is warm."
+      },
+      "pronunciation": {
+        "ta": "ஹெட் இஸ் வர்ம்.",
+        "latin": "ut is VARM"
+      },
+      "image": {
+        "file": "het-is-warm.svg",
+        "alt": {
+          "ta": "சுட்டெரிக்கும் சூரியனுக்குக் கீழே ஒருவர், அருகில் உயர்ந்த வெப்பமானி",
+          "en": "A man under a hot sun next to a high thermometer"
+        }
+      },
+      "audio": "het-is-warm.mp3"
+    },
+    {
+      "id": "het-regent",
+      "kind": "sentence",
+      "dutch": "Het regent.",
+      "meaning": {
+        "ta": "மழை பெய்கிறது.",
+        "en": "It is raining."
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ரேஃகென்ட்.",
+        "latin": "ut RAY-khunt"
+      },
+      "image": {
+        "file": "het-regent.svg",
+        "alt": {
+          "ta": "மழையில் ஒரு பெண் குடை பிடித்திருக்கிறார்",
+          "en": "A woman holds an umbrella in the rain"
+        }
+      },
+      "audio": "het-regent.mp3"
+    },
+    {
+      "id": "paraplu",
+      "kind": "word",
+      "dutch": "de paraplu",
+      "meaning": {
+        "ta": "குடை",
+        "en": "the umbrella"
+      },
+      "pronunciation": {
+        "ta": "டெ பராப்லூ",
+        "latin": "duh pah-rah-PLUU"
+      },
+      "image": {
+        "file": "paraplu.svg",
+        "alt": {
+          "ta": "ஒரு சிவப்புக் குடை",
+          "en": "A red umbrella"
+        }
+      },
+      "audio": "paraplu.mp3"
+    }
+  ]
+}

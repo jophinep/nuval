@@ -1,0 +1,260 @@
+{
+  "id": "a1-05-numbers-0-10",
+  "title": {
+    "ta": "எண்கள் 0 முதல் 10 வரை",
+    "en": "Numbers 0 to 10"
+  },
+  "intro": {
+    "ta": "பூஜ்ஜியத்திலிருந்து பத்து வரை எண்ணுவோம்.",
+    "en": "Count from zero to ten."
+  },
+  "items": [
+    {
+      "id": "nul-zero",
+      "kind": "word",
+      "dutch": "nul",
+      "meaning": {
+        "ta": "பூஜ்ஜியம்",
+        "en": "zero"
+      },
+      "pronunciation": {
+        "ta": "நுல்",
+        "latin": "nul"
+      },
+      "image": {
+        "file": "nul-zero.svg",
+        "alt": {
+          "ta": "எண் 0, கீழே ஒரு வெற்று வட்டம்",
+          "en": "The number 0 above an empty circle"
+        }
+      },
+      "audio": "nul-zero.mp3"
+    },
+    {
+      "id": "een",
+      "kind": "word",
+      "dutch": "één",
+      "meaning": {
+        "ta": "ஒன்று",
+        "en": "one"
+      },
+      "pronunciation": {
+        "ta": "ஏன்",
+        "latin": "ayn"
+      },
+      "tip": {
+        "ta": "உச்சரிப்புக் குறிகள் இல்லாத \"een\" என்றால் \"ஒரு\".",
+        "en": "Without the accents, \"een\" means \"a\"."
+      },
+      "image": {
+        "file": "een.svg",
+        "alt": {
+          "ta": "எண் 1, ஒரு புள்ளிகளுடன்",
+          "en": "The number 1 with 1 dots"
+        }
+      },
+      "audio": "een.mp3"
+    },
+    {
+      "id": "twee",
+      "kind": "word",
+      "dutch": "twee",
+      "meaning": {
+        "ta": "இரண்டு",
+        "en": "two"
+      },
+      "pronunciation": {
+        "ta": "ட்வே",
+        "latin": "tvay"
+      },
+      "image": {
+        "file": "twee.svg",
+        "alt": {
+          "ta": "எண் 2, இரண்டு புள்ளிகளுடன்",
+          "en": "The number 2 with 2 dots"
+        }
+      },
+      "audio": "twee.mp3"
+    },
+    {
+      "id": "drie",
+      "kind": "word",
+      "dutch": "drie",
+      "meaning": {
+        "ta": "மூன்று",
+        "en": "three"
+      },
+      "pronunciation": {
+        "ta": "ட்ரீ",
+        "latin": "dree"
+      },
+      "image": {
+        "file": "drie.svg",
+        "alt": {
+          "ta": "எண் 3, மூன்று புள்ளிகளுடன்",
+          "en": "The number 3 with 3 dots"
+        }
+      },
+      "audio": "drie.mp3"
+    },
+    {
+      "id": "vier",
+      "kind": "word",
+      "dutch": "vier",
+      "meaning": {
+        "ta": "நான்கு",
+        "en": "four"
+      },
+      "pronunciation": {
+        "ta": "ஃபீர்",
+        "latin": "veer"
+      },
+      "tip": {
+        "ta": "டச்சு \"v\" ஏறக்குறைய \"ஃப\" போல ஒலிக்கும்.",
+        "en": "Dutch \"v\" sounds close to \"f\"."
+      },
+      "image": {
+        "file": "vier.svg",
+        "alt": {
+          "ta": "எண் 4, நான்கு புள்ளிகளுடன்",
+          "en": "The number 4 with 4 dots"
+        }
+      },
+      "audio": "vier.mp3"
+    },
+    {
+      "id": "vijf",
+      "kind": "word",
+      "dutch": "vijf",
+      "meaning": {
+        "ta": "ஐந்து",
+        "en": "five"
+      },
+      "pronunciation": {
+        "ta": "ஃபேய்ஃப்",
+        "latin": "vayf"
+      },
+      "tip": {
+        "ta": "\"ij\" என்பது \"ஏய்\" போல ஒலிக்கும்.",
+        "en": "\"ij\" sounds like \"ay\" in \"day\"."
+      },
+      "image": {
+        "file": "vijf.svg",
+        "alt": {
+          "ta": "எண் 5, ஐந்து புள்ளிகளுடன்",
+          "en": "The number 5 with 5 dots"
+        }
+      },
+      "audio": "vijf.mp3"
+    },
+    {
+      "id": "zes",
+      "kind": "word",
+      "dutch": "zes",
+      "meaning": {
+        "ta": "ஆறு",
+        "en": "six"
+      },
+      "pronunciation": {
+        "ta": "ஸெஸ்",
+        "latin": "zes"
+      },
+      "image": {
+        "file": "zes.svg",
+        "alt": {
+          "ta": "எண் 6, ஆறு புள்ளிகளுடன்",
+          "en": "The number 6 with 6 dots"
+        }
+      },
+      "audio": "zes.mp3"
+    },
+    {
+      "id": "zeven",
+      "kind": "word",
+      "dutch": "zeven",
+      "meaning": {
+        "ta": "ஏழு",
+        "en": "seven"
+      },
+      "pronunciation": {
+        "ta": "ஸேஃபென்",
+        "latin": "ZAY-vun"
+      },
+      "image": {
+        "file": "zeven.svg",
+        "alt": {
+          "ta": "எண் 7, ஏழு புள்ளிகளுடன்",
+          "en": "The number 7 with 7 dots"
+        }
+      },
+      "audio": "zeven.mp3"
+    },
+    {
+      "id": "acht",
+      "kind": "word",
+      "dutch": "acht",
+      "meaning": {
+        "ta": "எட்டு",
+        "en": "eight"
+      },
+      "pronunciation": {
+        "ta": "அஃக்ட்",
+        "latin": "ahkht"
+      },
+      "tip": {
+        "ta": "\"ch\" என்பதும் \"g\" போலத் தொண்டையிலிருந்து வரும் \"ஃக\" ஒலி.",
+        "en": "\"ch\" is the same soft throat sound as \"g\"."
+      },
+      "image": {
+        "file": "acht.svg",
+        "alt": {
+          "ta": "எண் 8, எட்டு புள்ளிகளுடன்",
+          "en": "The number 8 with 8 dots"
+        }
+      },
+      "audio": "acht.mp3"
+    },
+    {
+      "id": "negen",
+      "kind": "word",
+      "dutch": "negen",
+      "meaning": {
+        "ta": "ஒன்பது",
+        "en": "nine"
+      },
+      "pronunciation": {
+        "ta": "நேஃகென்",
+        "latin": "NAY-khun"
+      },
+      "image": {
+        "file": "negen.svg",
+        "alt": {
+          "ta": "எண் 9, ஒன்பது புள்ளிகளுடன்",
+          "en": "The number 9 with 9 dots"
+        }
+      },
+      "audio": "negen.mp3"
+    },
+    {
+      "id": "tien",
+      "kind": "word",
+      "dutch": "tien",
+      "meaning": {
+        "ta": "பத்து",
+        "en": "ten"
+      },
+      "pronunciation": {
+        "ta": "டீன்",
+        "latin": "teen"
+      },
+      "image": {
+        "file": "tien.svg",
+        "alt": {
+          "ta": "எண் 10, பத்து புள்ளிகளுடன்",
+          "en": "The number 10 with 10 dots"
+        }
+      },
+      "audio": "tien.mp3"
+    }
+  ]
+}

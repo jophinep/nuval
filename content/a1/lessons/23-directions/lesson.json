@@ -1,0 +1,210 @@
+{
+  "id": "a1-23-directions",
+  "title": {
+    "ta": "வழி கேட்பது",
+    "en": "Finding the way"
+  },
+  "intro": {
+    "ta": "இடது, வலது, நேராக, எங்கே என்று கேட்பது.",
+    "en": "Left, right, straight on, and asking where things are."
+  },
+  "items": [
+    {
+      "id": "waar-is-de-wc",
+      "kind": "sentence",
+      "dutch": "Waar is de wc?",
+      "meaning": {
+        "ta": "கழிப்பறை எங்கே?",
+        "en": "Where is the toilet?"
+      },
+      "pronunciation": {
+        "ta": "வார் இஸ் டெ வே-ஸே?",
+        "latin": "vahr is duh vay-SAY?"
+      },
+      "tip": {
+        "ta": "மிகவும் பயனுள்ளது! கடைகளிலும் நிலையங்களிலும் கழிப்பறைக்குச் சில நேரம் 50 சென்ட் கட்டணம்.",
+        "en": "Very useful! Toilets in shops and stations sometimes cost 50 cents."
+      },
+      "image": {
+        "file": "waar-is-de-wc.svg",
+        "alt": {
+          "ta": "WC என்ற பலகையை நோக்கி ஒரு பெண் வழி கேட்கிறார்",
+          "en": "A woman asks the way to a sign that says WC"
+        }
+      },
+      "audio": "waar-is-de-wc.mp3"
+    },
+    {
+      "id": "links",
+      "kind": "word",
+      "dutch": "links",
+      "meaning": {
+        "ta": "இடது",
+        "en": "left"
+      },
+      "pronunciation": {
+        "ta": "லின்க்ஸ்",
+        "latin": "links"
+      },
+      "image": {
+        "file": "links.svg",
+        "alt": {
+          "ta": "இடது பக்கம் காட்டும் பெரிய அம்புக்குறி",
+          "en": "A big arrow pointing left"
+        }
+      },
+      "audio": "links.mp3"
+    },
+    {
+      "id": "rechts",
+      "kind": "word",
+      "dutch": "rechts",
+      "meaning": {
+        "ta": "வலது",
+        "en": "right"
+      },
+      "pronunciation": {
+        "ta": "ரெஃக்ட்ஸ்",
+        "latin": "rekhts"
+      },
+      "image": {
+        "file": "rechts.svg",
+        "alt": {
+          "ta": "வலது பக்கம் காட்டும் பெரிய அம்புக்குறி",
+          "en": "A big arrow pointing right"
+        }
+      },
+      "audio": "rechts.mp3"
+    },
+    {
+      "id": "rechtdoor",
+      "kind": "word",
+      "dutch": "rechtdoor",
+      "meaning": {
+        "ta": "நேராக",
+        "en": "straight on"
+      },
+      "pronunciation": {
+        "ta": "ரெஃக்ட்டோர்",
+        "latin": "rekht-DOHR"
+      },
+      "image": {
+        "file": "rechtdoor.svg",
+        "alt": {
+          "ta": "நேராகக் காட்டும் பெரிய அம்புக்குறி",
+          "en": "A big arrow pointing straight ahead"
+        }
+      },
+      "audio": "rechtdoor.mp3"
+    },
+    {
+      "id": "hier",
+      "kind": "word",
+      "dutch": "hier",
+      "meaning": {
+        "ta": "இங்கே",
+        "en": "here"
+      },
+      "pronunciation": {
+        "ta": "ஹீர்",
+        "latin": "heer"
+      },
+      "image": {
+        "file": "hier.svg",
+        "alt": {
+          "ta": "ஒரு பெண் தன் அருகில் தரையில் உள்ள குறியைச் சுட்டிக்காட்டுகிறார்",
+          "en": "A woman points at a pin on the ground next to her"
+        }
+      },
+      "audio": "hier.mp3"
+    },
+    {
+      "id": "daar",
+      "kind": "word",
+      "dutch": "daar",
+      "meaning": {
+        "ta": "அங்கே",
+        "en": "there"
+      },
+      "pronunciation": {
+        "ta": "டார்",
+        "latin": "dahr"
+      },
+      "image": {
+        "file": "daar.svg",
+        "alt": {
+          "ta": "ஒரு பெண் தொலைவில் உள்ள வீட்டைச் சுட்டிக்காட்டுகிறார்",
+          "en": "A woman points at a house far away"
+        }
+      },
+      "audio": "daar.mp3"
+    },
+    {
+      "id": "dichtbij",
+      "kind": "word",
+      "dutch": "dichtbij",
+      "meaning": {
+        "ta": "அருகில்",
+        "en": "near"
+      },
+      "pronunciation": {
+        "ta": "டிஃக்ட்பேய்",
+        "latin": "dikht-BAY"
+      },
+      "image": {
+        "file": "dichtbij.svg",
+        "alt": {
+          "ta": "ஒரு பெண் ஒரு கடையின் அருகிலேயே நிற்கிறார்",
+          "en": "A woman stands right next to a shop"
+        }
+      },
+      "audio": "dichtbij.mp3"
+    },
+    {
+      "id": "ver",
+      "kind": "word",
+      "dutch": "ver",
+      "meaning": {
+        "ta": "தூரம்",
+        "en": "far"
+      },
+      "pronunciation": {
+        "ta": "ஃபெர்",
+        "latin": "ver"
+      },
+      "image": {
+        "file": "ver.svg",
+        "alt": {
+          "ta": "நீண்ட சாலை தொலைவில் உள்ள சிறிய வீட்டுக்குச் செல்கிறது",
+          "en": "A long road leads to a tiny house far away"
+        }
+      },
+      "audio": "ver.mp3"
+    },
+    {
+      "id": "ik-ben-de-weg-kwijt",
+      "kind": "sentence",
+      "dutch": "Ik ben de weg kwijt.",
+      "meaning": {
+        "ta": "நான் வழி தவறிவிட்டேன்.",
+        "en": "I am lost."
+      },
+      "pronunciation": {
+        "ta": "இக் பென் டெ வெஃக் க்வேய்ட்.",
+        "latin": "ik ben duh vekh KVAYT"
+      },
+      "tip": {
+        "ta": "உங்கள் முகவரி அட்டையைக் காட்டி உதவி கேளுங்கள்.",
+        "en": "Show your address card and ask for help."
+      },
+      "image": {
+        "file": "ik-ben-de-weg-kwijt.svg",
+        "alt": {
+          "ta": "ஒரு பெண் சந்திப்பில் வழி தெரியாமல் சுற்றிப் பார்க்கிறார்",
+          "en": "A woman at a crossroads looks around, not knowing the way"
+        }
+      },
+      "audio": "ik-ben-de-weg-kwijt.mp3"
+    }
+  ]
+}

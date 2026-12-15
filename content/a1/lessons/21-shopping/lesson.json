@@ -1,0 +1,239 @@
+{
+  "id": "a1-21-shopping",
+  "title": {
+    "ta": "கடைக்குப் போவோம்",
+    "en": "Shopping"
+  },
+  "intro": {
+    "ta": "கடைகள், பணம், விலை கேட்பது.",
+    "en": "Shops, money and asking the price."
+  },
+  "items": [
+    {
+      "id": "winkel",
+      "kind": "word",
+      "dutch": "de winkel",
+      "meaning": {
+        "ta": "கடை",
+        "en": "the shop"
+      },
+      "pronunciation": {
+        "ta": "டெ வின்கெல்",
+        "latin": "duh VIN-kul"
+      },
+      "image": {
+        "file": "winkel.svg",
+        "alt": {
+          "ta": "கோடுபோட்ட மேற்கூரையுடன் ஒரு சிறிய கடை",
+          "en": "A small shop with a striped awning"
+        }
+      },
+      "audio": "winkel.mp3"
+    },
+    {
+      "id": "markt",
+      "kind": "word",
+      "dutch": "de markt",
+      "meaning": {
+        "ta": "சந்தை",
+        "en": "the market"
+      },
+      "pronunciation": {
+        "ta": "டெ மர்க்ட்",
+        "latin": "duh MARKT"
+      },
+      "tip": {
+        "ta": "பல டச்சு ஊர்களில் வாரம் ஒருமுறை சந்தை கூடும்.",
+        "en": "Many Dutch towns have a market once a week."
+      },
+      "image": {
+        "file": "markt.svg",
+        "alt": {
+          "ta": "பழங்களும் காய்கறிகளும் உள்ள சந்தைக் கடை",
+          "en": "A market stall with fruit and vegetables"
+        }
+      },
+      "audio": "markt.mp3"
+    },
+    {
+      "id": "geld",
+      "kind": "word",
+      "dutch": "het geld",
+      "meaning": {
+        "ta": "பணம்",
+        "en": "money"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ஃகெல்ட்",
+        "latin": "ut KHELT"
+      },
+      "image": {
+        "file": "geld.svg",
+        "alt": {
+          "ta": "ஒரு பணத் தாளும் நாணயங்களும்",
+          "en": "A banknote and coins"
+        }
+      },
+      "audio": "geld.mp3"
+    },
+    {
+      "id": "euro",
+      "kind": "word",
+      "dutch": "de euro",
+      "meaning": {
+        "ta": "யூரோ (டச்சுப் பணம்)",
+        "en": "the euro"
+      },
+      "pronunciation": {
+        "ta": "டெ ஏரோ",
+        "latin": "duh UH-roh"
+      },
+      "tip": {
+        "ta": "ஒரு யூரோவுக்கு 100 சென்ட்.",
+        "en": "One euro has 100 cents."
+      },
+      "image": {
+        "file": "euro.svg",
+        "alt": {
+          "ta": "ஒரு பெரிய யூரோ நாணயம்",
+          "en": "A large euro coin"
+        }
+      },
+      "audio": "euro.mp3"
+    },
+    {
+      "id": "hoeveel-kost-het",
+      "kind": "sentence",
+      "dutch": "Hoeveel kost het?",
+      "meaning": {
+        "ta": "இது என்ன விலை?",
+        "en": "How much does it cost?"
+      },
+      "pronunciation": {
+        "ta": "ஹூஃபேல் கொஸ்ட் ஹெட்?",
+        "latin": "hoo-VAYL kost ut?"
+      },
+      "image": {
+        "file": "hoeveel-kost-het.svg",
+        "alt": {
+          "ta": "ஒரு பெண் ரொட்டியின் விலையைக் கேட்கிறார்",
+          "en": "A woman asks the price of a loaf of bread"
+        }
+      },
+      "audio": "hoeveel-kost-het.mp3"
+    },
+    {
+      "id": "duur",
+      "kind": "word",
+      "dutch": "duur",
+      "meaning": {
+        "ta": "விலை அதிகம்",
+        "en": "expensive"
+      },
+      "pronunciation": {
+        "ta": "டூர்",
+        "latin": "duur"
+      },
+      "image": {
+        "file": "duur.svg",
+        "alt": {
+          "ta": "அதிக விலை எழுதிய விலைச்சீட்டு",
+          "en": "A price tag with a high price"
+        }
+      },
+      "audio": "duur.mp3"
+    },
+    {
+      "id": "goedkoop",
+      "kind": "word",
+      "dutch": "goedkoop",
+      "meaning": {
+        "ta": "விலை குறைவு (மலிவு)",
+        "en": "cheap"
+      },
+      "pronunciation": {
+        "ta": "ஃகூட்கோப்",
+        "latin": "khoot-KOHP"
+      },
+      "image": {
+        "file": "goedkoop.svg",
+        "alt": {
+          "ta": "குறைந்த விலை எழுதிய விலைச்சீட்டு",
+          "en": "A price tag with a low price"
+        }
+      },
+      "audio": "goedkoop.mp3"
+    },
+    {
+      "id": "ik-wil-graag-een-brood",
+      "kind": "sentence",
+      "dutch": "Ik wil graag een brood.",
+      "meaning": {
+        "ta": "எனக்கு ஒரு ரொட்டி வேண்டும்.",
+        "en": "I would like a loaf of bread."
+      },
+      "pronunciation": {
+        "ta": "இக் வில் ஃக்ராஃக் என் ப்ரோட்.",
+        "latin": "ik vil KHRAHKH un BROHT"
+      },
+      "tip": {
+        "ta": "\"graag\" சேர்த்தால் மரியாதையாக இருக்கும். எதைக் கேட்கும்போதும் பயன்படுத்துங்கள்.",
+        "en": "\"graag\" makes it polite. Use it to ask for anything."
+      },
+      "image": {
+        "file": "ik-wil-graag-een-brood.svg",
+        "alt": {
+          "ta": "ஒரு பெண் ரொட்டிக் கடைக்காரரிடம் ரொட்டி கேட்கிறார்",
+          "en": "A woman asks the baker for a loaf of bread"
+        }
+      },
+      "audio": "ik-wil-graag-een-brood.mp3"
+    },
+    {
+      "id": "kassa",
+      "kind": "word",
+      "dutch": "de kassa",
+      "meaning": {
+        "ta": "பணம் செலுத்தும் இடம்",
+        "en": "the checkout"
+      },
+      "pronunciation": {
+        "ta": "டெ கஸ்ஸா",
+        "latin": "duh KAHS-sah"
+      },
+      "image": {
+        "file": "kassa.svg",
+        "alt": {
+          "ta": "பணம் செலுத்தும் இடத்தில் ஒரு பணப்பெட்டி",
+          "en": "A cash register at the checkout"
+        }
+      },
+      "audio": "kassa.mp3"
+    },
+    {
+      "id": "tas",
+      "kind": "word",
+      "dutch": "de tas",
+      "meaning": {
+        "ta": "பை",
+        "en": "the bag"
+      },
+      "pronunciation": {
+        "ta": "டெ டஸ்",
+        "latin": "duh TAHS"
+      },
+      "tip": {
+        "ta": "உங்கள் சொந்தப் பையைக் கொண்டு செல்லுங்கள். கடையில் பைக்குப் பணம் கேட்பார்கள்.",
+        "en": "Bring your own bag. Shop bags cost money."
+      },
+      "image": {
+        "file": "tas.svg",
+        "alt": {
+          "ta": "ஒரு கடைப் பை",
+          "en": "A shopping bag"
+        }
+      },
+      "audio": "tas.mp3"
+    }
+  ]
+}

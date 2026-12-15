@@ -1,0 +1,281 @@
+{
+  "id": "a1-17-months",
+  "title": {
+    "ta": "ஆண்டின் மாதங்கள்",
+    "en": "Months of the year"
+  },
+  "intro": {
+    "ta": "ஜனவரி முதல் டிசம்பர் வரை பன்னிரண்டு மாதங்கள்.",
+    "en": "The twelve months, from January to December."
+  },
+  "items": [
+    {
+      "id": "januari",
+      "kind": "word",
+      "dutch": "januari",
+      "meaning": {
+        "ta": "ஜனவரி",
+        "en": "January"
+      },
+      "pronunciation": {
+        "ta": "யனுவாரி",
+        "latin": "yah-nuu-AH-ree"
+      },
+      "tip": {
+        "ta": "மாதங்களின் பெயர்கள் சிறிய எழுத்தில் தொடங்கும்: januari.",
+        "en": "Months are written with a small letter: januari, not Januari."
+      },
+      "image": {
+        "file": "januari.svg",
+        "alt": {
+          "ta": "1வது மாதத்தின் நாட்காட்டித் தாள், குளிர்காலத்துக்குப் பனித்துகள்",
+          "en": "A calendar page for month 1, with a snowflake for winter"
+        }
+      },
+      "audio": "januari.mp3"
+    },
+    {
+      "id": "februari",
+      "kind": "word",
+      "dutch": "februari",
+      "meaning": {
+        "ta": "பிப்ரவரி",
+        "en": "February"
+      },
+      "pronunciation": {
+        "ta": "ஃபேப்ருவாரி",
+        "latin": "fay-bruu-AH-ree"
+      },
+      "image": {
+        "file": "februari.svg",
+        "alt": {
+          "ta": "2வது மாதத்தின் நாட்காட்டித் தாள், குளிர்காலத்துக்குப் பனித்துகள்",
+          "en": "A calendar page for month 2, with a snowflake for winter"
+        }
+      },
+      "audio": "februari.mp3"
+    },
+    {
+      "id": "maart",
+      "kind": "word",
+      "dutch": "maart",
+      "meaning": {
+        "ta": "மார்ச்",
+        "en": "March"
+      },
+      "pronunciation": {
+        "ta": "மார்ட்",
+        "latin": "mahrt"
+      },
+      "image": {
+        "file": "maart.svg",
+        "alt": {
+          "ta": "3வது மாதத்தின் நாட்காட்டித் தாள், வசந்த காலத்துக்கு ஒரு டியூலிப் பூ",
+          "en": "A calendar page for month 3, with a tulip for spring"
+        }
+      },
+      "audio": "maart.mp3"
+    },
+    {
+      "id": "april",
+      "kind": "word",
+      "dutch": "april",
+      "meaning": {
+        "ta": "ஏப்ரல்",
+        "en": "April"
+      },
+      "pronunciation": {
+        "ta": "அப்ரில்",
+        "latin": "ah-PRIL"
+      },
+      "tip": {
+        "ta": "நெதர்லாந்தில் ஏப்ரலில் டியூலிப் பூக்கள் பூக்கும்.",
+        "en": "In the Netherlands, tulips flower in April."
+      },
+      "image": {
+        "file": "april.svg",
+        "alt": {
+          "ta": "4வது மாதத்தின் நாட்காட்டித் தாள், வசந்த காலத்துக்கு ஒரு டியூலிப் பூ",
+          "en": "A calendar page for month 4, with a tulip for spring"
+        }
+      },
+      "audio": "april.mp3"
+    },
+    {
+      "id": "mei",
+      "kind": "word",
+      "dutch": "mei",
+      "meaning": {
+        "ta": "மே",
+        "en": "May"
+      },
+      "pronunciation": {
+        "ta": "மேய்",
+        "latin": "may"
+      },
+      "image": {
+        "file": "mei.svg",
+        "alt": {
+          "ta": "5வது மாதத்தின் நாட்காட்டித் தாள், வசந்த காலத்துக்கு ஒரு டியூலிப் பூ",
+          "en": "A calendar page for month 5, with a tulip for spring"
+        }
+      },
+      "audio": "mei.mp3"
+    },
+    {
+      "id": "juni",
+      "kind": "word",
+      "dutch": "juni",
+      "meaning": {
+        "ta": "ஜூன்",
+        "en": "June"
+      },
+      "pronunciation": {
+        "ta": "யூனி",
+        "latin": "YUU-nee"
+      },
+      "image": {
+        "file": "juni.svg",
+        "alt": {
+          "ta": "6வது மாதத்தின் நாட்காட்டித் தாள், கோடைக்காலத்துக்குச் சூரியன்",
+          "en": "A calendar page for month 6, with a sun for summer"
+        }
+      },
+      "audio": "juni.mp3"
+    },
+    {
+      "id": "juli",
+      "kind": "word",
+      "dutch": "juli",
+      "meaning": {
+        "ta": "ஜூலை",
+        "en": "July"
+      },
+      "pronunciation": {
+        "ta": "யூலி",
+        "latin": "YUU-lee"
+      },
+      "tip": {
+        "ta": "கவனமாகக் கேளுங்கள்: \"juni\", \"juli\" இரண்டும் ஒரே மாதிரி ஒலிக்கும்.",
+        "en": "Listen closely: \"juni\" and \"juli\" sound alike."
+      },
+      "image": {
+        "file": "juli.svg",
+        "alt": {
+          "ta": "7வது மாதத்தின் நாட்காட்டித் தாள், கோடைக்காலத்துக்குச் சூரியன்",
+          "en": "A calendar page for month 7, with a sun for summer"
+        }
+      },
+      "audio": "juli.mp3"
+    },
+    {
+      "id": "augustus",
+      "kind": "word",
+      "dutch": "augustus",
+      "meaning": {
+        "ta": "ஆகஸ்ட்",
+        "en": "August"
+      },
+      "pronunciation": {
+        "ta": "ஔஃகுஸ்டுஸ்",
+        "latin": "ow-KHUS-tus"
+      },
+      "image": {
+        "file": "augustus.svg",
+        "alt": {
+          "ta": "8வது மாதத்தின் நாட்காட்டித் தாள், கோடைக்காலத்துக்குச் சூரியன்",
+          "en": "A calendar page for month 8, with a sun for summer"
+        }
+      },
+      "audio": "augustus.mp3"
+    },
+    {
+      "id": "september",
+      "kind": "word",
+      "dutch": "september",
+      "meaning": {
+        "ta": "செப்டம்பர்",
+        "en": "September"
+      },
+      "pronunciation": {
+        "ta": "ஸெப்டெம்பெர்",
+        "latin": "sep-TEM-ber"
+      },
+      "image": {
+        "file": "september.svg",
+        "alt": {
+          "ta": "9வது மாதத்தின் நாட்காட்டித் தாள், இலையுதிர் காலத்துக்குக் குடை",
+          "en": "A calendar page for month 9, with an umbrella for autumn"
+        }
+      },
+      "audio": "september.mp3"
+    },
+    {
+      "id": "oktober",
+      "kind": "word",
+      "dutch": "oktober",
+      "meaning": {
+        "ta": "அக்டோபர்",
+        "en": "October"
+      },
+      "pronunciation": {
+        "ta": "ஒக்டோபெர்",
+        "latin": "ok-TOH-ber"
+      },
+      "image": {
+        "file": "oktober.svg",
+        "alt": {
+          "ta": "10வது மாதத்தின் நாட்காட்டித் தாள், இலையுதிர் காலத்துக்குக் குடை",
+          "en": "A calendar page for month 10, with an umbrella for autumn"
+        }
+      },
+      "audio": "oktober.mp3"
+    },
+    {
+      "id": "november",
+      "kind": "word",
+      "dutch": "november",
+      "meaning": {
+        "ta": "நவம்பர்",
+        "en": "November"
+      },
+      "pronunciation": {
+        "ta": "நோஃபெம்பெர்",
+        "latin": "noh-VEM-ber"
+      },
+      "image": {
+        "file": "november.svg",
+        "alt": {
+          "ta": "11வது மாதத்தின் நாட்காட்டித் தாள், இலையுதிர் காலத்துக்குக் குடை",
+          "en": "A calendar page for month 11, with an umbrella for autumn"
+        }
+      },
+      "audio": "november.mp3"
+    },
+    {
+      "id": "december",
+      "kind": "word",
+      "dutch": "december",
+      "meaning": {
+        "ta": "டிசம்பர்",
+        "en": "December"
+      },
+      "pronunciation": {
+        "ta": "டேசெம்பெர்",
+        "latin": "day-SEM-ber"
+      },
+      "tip": {
+        "ta": "டிசம்பர் 5 அன்று டச்சுக் குடும்பங்கள் \"சின்டர்கிளாஸ்\" கொண்டாடுவார்கள்.",
+        "en": "On 5 December, Dutch families celebrate Sinterklaas."
+      },
+      "image": {
+        "file": "december.svg",
+        "alt": {
+          "ta": "12வது மாதத்தின் நாட்காட்டித் தாள், குளிர்காலத்துக்குப் பனித்துகள்",
+          "en": "A calendar page for month 12, with a snowflake for winter"
+        }
+      },
+      "audio": "december.mp3"
+    }
+  ]
+}

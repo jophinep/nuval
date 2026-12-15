@@ -1,0 +1,210 @@
+{
+  "id": "a1-25-everyday-actions",
+  "title": {
+    "ta": "அன்றாடச் செயல்கள்",
+    "en": "Everyday actions"
+  },
+  "intro": {
+    "ta": "சாப்பிடுவது, குடிப்பது, தூங்குவது, நடப்பது: உங்கள் முதல் டச்சு வினைச்சொற்கள்.",
+    "en": "Eat, drink, sleep, walk and more: your first Dutch verbs."
+  },
+  "items": [
+    {
+      "id": "eten",
+      "kind": "word",
+      "dutch": "eten",
+      "meaning": {
+        "ta": "சாப்பிடுவது",
+        "en": "to eat"
+      },
+      "pronunciation": {
+        "ta": "ஏடென்",
+        "latin": "AY-tun"
+      },
+      "tip": {
+        "ta": "பெரும்பாலான டச்சு வினைச்சொற்கள் -en இல் முடியும். \"Ik eet\" என்றால் \"நான் சாப்பிடுகிறேன்\".",
+        "en": "Most Dutch verbs end in -en. \"Ik eet\" means \"I eat\"."
+      },
+      "image": {
+        "file": "eten.svg",
+        "alt": {
+          "ta": "ஒரு சிறுவன் வாழை இலையில் சோறு சாப்பிடுகிறான்",
+          "en": "A boy eats rice from a banana leaf"
+        }
+      },
+      "audio": "eten.mp3"
+    },
+    {
+      "id": "drinken",
+      "kind": "word",
+      "dutch": "drinken",
+      "meaning": {
+        "ta": "குடிப்பது",
+        "en": "to drink"
+      },
+      "pronunciation": {
+        "ta": "ட்ரின்கென்",
+        "latin": "DRING-kun"
+      },
+      "image": {
+        "file": "drinken.svg",
+        "alt": {
+          "ta": "ஒரு பெண் டம்ளரில் தண்ணீர் குடிக்கிறார்",
+          "en": "A woman drinks a glass of water"
+        }
+      },
+      "audio": "drinken.mp3"
+    },
+    {
+      "id": "slapen",
+      "kind": "word",
+      "dutch": "slapen",
+      "meaning": {
+        "ta": "தூங்குவது",
+        "en": "to sleep"
+      },
+      "pronunciation": {
+        "ta": "ஸ்லாபென்",
+        "latin": "SLAH-pun"
+      },
+      "image": {
+        "file": "slapen.svg",
+        "alt": {
+          "ta": "இரவில் கட்டிலில் தூங்கும் ஒருவர்",
+          "en": "Someone sleeping in bed at night"
+        }
+      },
+      "audio": "slapen.mp3"
+    },
+    {
+      "id": "lopen",
+      "kind": "word",
+      "dutch": "lopen",
+      "meaning": {
+        "ta": "நடப்பது",
+        "en": "to walk"
+      },
+      "pronunciation": {
+        "ta": "லோபென்",
+        "latin": "LOH-pun"
+      },
+      "image": {
+        "file": "lopen.svg",
+        "alt": {
+          "ta": "ஒரு தாத்தா பாதையில் நடக்கிறார்",
+          "en": "A grandfather walks along a path"
+        }
+      },
+      "audio": "lopen.mp3"
+    },
+    {
+      "id": "lezen",
+      "kind": "word",
+      "dutch": "lezen",
+      "meaning": {
+        "ta": "படிப்பது",
+        "en": "to read"
+      },
+      "pronunciation": {
+        "ta": "லேஸென்",
+        "latin": "LAY-zun"
+      },
+      "image": {
+        "file": "lezen.svg",
+        "alt": {
+          "ta": "ஒரு பாட்டி புத்தகம் படிக்கிறார்",
+          "en": "A grandmother reads a book"
+        }
+      },
+      "audio": "lezen.mp3"
+    },
+    {
+      "id": "koken",
+      "kind": "word",
+      "dutch": "koken",
+      "meaning": {
+        "ta": "சமைப்பது",
+        "en": "to cook"
+      },
+      "pronunciation": {
+        "ta": "கோகென்",
+        "latin": "KOH-kun"
+      },
+      "image": {
+        "file": "koken.svg",
+        "alt": {
+          "ta": "ஒரு பெண் அடுப்பில் சமைக்கிறார்",
+          "en": "A woman cooks at the stove"
+        }
+      },
+      "audio": "koken.mp3"
+    },
+    {
+      "id": "werken",
+      "kind": "word",
+      "dutch": "werken",
+      "meaning": {
+        "ta": "வேலை செய்வது",
+        "en": "to work"
+      },
+      "pronunciation": {
+        "ta": "வெர்கென்",
+        "latin": "VER-kun"
+      },
+      "image": {
+        "file": "werken.svg",
+        "alt": {
+          "ta": "ஒருவர் மேசையில் மடிக்கணினியில் வேலை செய்கிறார்",
+          "en": "A man works on a laptop at a table"
+        }
+      },
+      "audio": "werken.mp3"
+    },
+    {
+      "id": "bellen",
+      "kind": "word",
+      "dutch": "bellen",
+      "meaning": {
+        "ta": "தொலைபேசியில் அழைப்பது",
+        "en": "to phone"
+      },
+      "pronunciation": {
+        "ta": "பெல்லென்",
+        "latin": "BEL-lun"
+      },
+      "tip": {
+        "ta": "\"Ik bel je\" என்றால் \"உன்னை அழைக்கிறேன்\".",
+        "en": "\"Ik bel je\" means \"I will call you\"."
+      },
+      "image": {
+        "file": "bellen.svg",
+        "alt": {
+          "ta": "ஒரு பாட்டி தொலைபேசியில் பேசுகிறார்",
+          "en": "A grandmother talks on the phone"
+        }
+      },
+      "audio": "bellen.mp3"
+    },
+    {
+      "id": "schrijven",
+      "kind": "word",
+      "dutch": "schrijven",
+      "meaning": {
+        "ta": "எழுதுவது",
+        "en": "to write"
+      },
+      "pronunciation": {
+        "ta": "ஸ்ஃக்ரேய்ஃபென்",
+        "latin": "SKHRAY-vun"
+      },
+      "image": {
+        "file": "schrijven.svg",
+        "alt": {
+          "ta": "ஒரு தாளில் எழுதும் பேனா",
+          "en": "A pen writing on a sheet of paper"
+        }
+      },
+      "audio": "schrijven.mp3"
+    }
+  ]
+}

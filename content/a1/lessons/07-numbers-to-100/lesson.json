@@ -1,0 +1,214 @@
+{
+  "id": "a1-07-numbers-to-100",
+  "title": {
+    "ta": "100 வரை எண்கள்",
+    "en": "Numbers to 100"
+  },
+  "intro": {
+    "ta": "முப்பது முதல் நூறு வரை பத்துகள்.",
+    "en": "Tens from thirty to one hundred."
+  },
+  "items": [
+    {
+      "id": "eenentwintig",
+      "kind": "word",
+      "dutch": "eenentwintig",
+      "meaning": {
+        "ta": "இருபத்தொன்று",
+        "en": "twenty-one"
+      },
+      "pronunciation": {
+        "ta": "ஏனென்ட்வின்டிஃக்",
+        "latin": "AYN-un-TVIN-tukh"
+      },
+      "tip": {
+        "ta": "டச்சில் ஒன்றை முதலில் சொல்வார்கள்: \"ஒன்றும்-இருபதும்\".",
+        "en": "Dutch says the ones first: \"one-and-twenty\"."
+      },
+      "image": {
+        "file": "eenentwintig.svg",
+        "alt": {
+          "ta": "எண் 21, பத்துப் பத்தாகக் கோடுகளுடன்",
+          "en": "The number 21, shown with bars of ten"
+        }
+      },
+      "audio": "eenentwintig.mp3"
+    },
+    {
+      "id": "dertig",
+      "kind": "word",
+      "dutch": "dertig",
+      "meaning": {
+        "ta": "முப்பது",
+        "en": "thirty"
+      },
+      "pronunciation": {
+        "ta": "டெர்டிஃக்",
+        "latin": "DER-tukh"
+      },
+      "tip": {
+        "ta": "கடைசியில் வரும் \"-tig\" என்றால் பத்துகள்.",
+        "en": "\"-tig\" at the end means tens."
+      },
+      "image": {
+        "file": "dertig.svg",
+        "alt": {
+          "ta": "எண் 30, பத்துப் பத்தாகக் கோடுகளுடன்",
+          "en": "The number 30, shown with bars of ten"
+        }
+      },
+      "audio": "dertig.mp3"
+    },
+    {
+      "id": "veertig",
+      "kind": "word",
+      "dutch": "veertig",
+      "meaning": {
+        "ta": "நாற்பது",
+        "en": "forty"
+      },
+      "pronunciation": {
+        "ta": "ஃபேர்டிஃக்",
+        "latin": "VAYR-tukh"
+      },
+      "image": {
+        "file": "veertig.svg",
+        "alt": {
+          "ta": "எண் 40, பத்துப் பத்தாகக் கோடுகளுடன்",
+          "en": "The number 40, shown with bars of ten"
+        }
+      },
+      "audio": "veertig.mp3"
+    },
+    {
+      "id": "vijftig",
+      "kind": "word",
+      "dutch": "vijftig",
+      "meaning": {
+        "ta": "ஐம்பது",
+        "en": "fifty"
+      },
+      "pronunciation": {
+        "ta": "ஃபேய்ஃப்டிஃக்",
+        "latin": "VAYF-tukh"
+      },
+      "image": {
+        "file": "vijftig.svg",
+        "alt": {
+          "ta": "எண் 50, பத்துப் பத்தாகக் கோடுகளுடன்",
+          "en": "The number 50, shown with bars of ten"
+        }
+      },
+      "audio": "vijftig.mp3"
+    },
+    {
+      "id": "zestig",
+      "kind": "word",
+      "dutch": "zestig",
+      "meaning": {
+        "ta": "அறுபது",
+        "en": "sixty"
+      },
+      "pronunciation": {
+        "ta": "ஸெஸ்டிஃக்",
+        "latin": "ZES-tukh"
+      },
+      "image": {
+        "file": "zestig.svg",
+        "alt": {
+          "ta": "எண் 60, பத்துப் பத்தாகக் கோடுகளுடன்",
+          "en": "The number 60, shown with bars of ten"
+        }
+      },
+      "audio": "zestig.mp3"
+    },
+    {
+      "id": "zeventig",
+      "kind": "word",
+      "dutch": "zeventig",
+      "meaning": {
+        "ta": "எழுபது",
+        "en": "seventy"
+      },
+      "pronunciation": {
+        "ta": "ஸேஃபென்டிஃக்",
+        "latin": "ZAY-vun-tukh"
+      },
+      "image": {
+        "file": "zeventig.svg",
+        "alt": {
+          "ta": "எண் 70, பத்துப் பத்தாகக் கோடுகளுடன்",
+          "en": "The number 70, shown with bars of ten"
+        }
+      },
+      "audio": "zeventig.mp3"
+    },
+    {
+      "id": "tachtig",
+      "kind": "word",
+      "dutch": "tachtig",
+      "meaning": {
+        "ta": "எண்பது",
+        "en": "eighty"
+      },
+      "pronunciation": {
+        "ta": "டஃக்டிஃக்",
+        "latin": "TAHKH-tukh"
+      },
+      "tip": {
+        "ta": "இது \"t\" யில் தொடங்கும்: tachtig.",
+        "en": "It starts with \"t\": tachtig, not \"achtig\"."
+      },
+      "image": {
+        "file": "tachtig.svg",
+        "alt": {
+          "ta": "எண் 80, பத்துப் பத்தாகக் கோடுகளுடன்",
+          "en": "The number 80, shown with bars of ten"
+        }
+      },
+      "audio": "tachtig.mp3"
+    },
+    {
+      "id": "negentig",
+      "kind": "word",
+      "dutch": "negentig",
+      "meaning": {
+        "ta": "தொண்ணூறு",
+        "en": "ninety"
+      },
+      "pronunciation": {
+        "ta": "நேஃகென்டிஃக்",
+        "latin": "NAY-khun-tukh"
+      },
+      "image": {
+        "file": "negentig.svg",
+        "alt": {
+          "ta": "எண் 90, பத்துப் பத்தாகக் கோடுகளுடன்",
+          "en": "The number 90, shown with bars of ten"
+        }
+      },
+      "audio": "negentig.mp3"
+    },
+    {
+      "id": "honderd",
+      "kind": "word",
+      "dutch": "honderd",
+      "meaning": {
+        "ta": "நூறு",
+        "en": "one hundred"
+      },
+      "pronunciation": {
+        "ta": "ஹொன்டெர்ட்",
+        "latin": "HON-dert"
+      },
+      "image": {
+        "file": "honderd.svg",
+        "alt": {
+          "ta": "எண் 100, கீழே பத்து ஆரஞ்சுக் கோடுகள்",
+          "en": "The number 100 above ten orange bars"
+        }
+      },
+      "audio": "honderd.mp3"
+    }
+  ]
+}

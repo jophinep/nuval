@@ -1,0 +1,201 @@
+{
+  "id": "a1-26-asking-for-help",
+  "title": {
+    "ta": "உதவி கேட்பது",
+    "en": "Asking for help"
+  },
+  "intro": {
+    "ta": "அவசர நேரத்திலும் உதவி தேவைப்படும்போதும் பயன்படும் சொற்கள்.",
+    "en": "Words for an emergency, and for when you need help."
+  },
+  "items": [
+    {
+      "id": "help",
+      "kind": "sentence",
+      "dutch": "Help!",
+      "meaning": {
+        "ta": "உதவி!",
+        "en": "Help!"
+      },
+      "pronunciation": {
+        "ta": "ஹெல்ப்!",
+        "latin": "help"
+      },
+      "image": {
+        "file": "help.svg",
+        "alt": {
+          "ta": "ஒரு பெண் கைகளை உயர்த்தி உதவி கேட்கிறார்",
+          "en": "A woman calls for help with her arms raised"
+        }
+      },
+      "audio": "help.mp3"
+    },
+    {
+      "id": "bel-112",
+      "kind": "sentence",
+      "dutch": "Bel 112!",
+      "meaning": {
+        "ta": "112-க்கு அழையுங்கள்!",
+        "en": "Call 112!"
+      },
+      "pronunciation": {
+        "ta": "பெல் ஏன்-ஏன்-ட்வே!",
+        "latin": "bel AYN-AYN-TVAY"
+      },
+      "tip": {
+        "ta": "112 என்பது காவல்துறை, தீயணைப்பு, ஆம்புலன்ஸுக்கான அவசர எண். கட்டணம் இல்லை.",
+        "en": "112 is the emergency number for police, fire and ambulance. It is free."
+      },
+      "image": {
+        "file": "bel-112.svg",
+        "alt": {
+          "ta": "அவசர எண் 112 காட்டும் தொலைபேசி",
+          "en": "A phone showing the emergency number 112"
+        }
+      },
+      "audio": "bel-112.mp3"
+    },
+    {
+      "id": "politie",
+      "kind": "word",
+      "dutch": "de politie",
+      "meaning": {
+        "ta": "காவல்துறை",
+        "en": "the police"
+      },
+      "pronunciation": {
+        "ta": "டெ பொலீட்ஸி",
+        "latin": "duh poh-LEET-see"
+      },
+      "image": {
+        "file": "politie.svg",
+        "alt": {
+          "ta": "ஒரு டச்சுக் காவல்துறை கார்",
+          "en": "A Dutch police car"
+        }
+      },
+      "audio": "politie.mp3"
+    },
+    {
+      "id": "ambulance",
+      "kind": "word",
+      "dutch": "de ambulance",
+      "meaning": {
+        "ta": "ஆம்புலன்ஸ்",
+        "en": "the ambulance"
+      },
+      "pronunciation": {
+        "ta": "டெ அம்பூலன்ஸெ",
+        "latin": "duh ahm-buu-LAHN-suh"
+      },
+      "tip": {
+        "ta": "டச்சு ஆம்புலன்ஸ்கள் பளிச்சென்ற மஞ்சள் நிறம்.",
+        "en": "Dutch ambulances are bright yellow."
+      },
+      "image": {
+        "file": "ambulance.svg",
+        "alt": {
+          "ta": "ஒரு மஞ்சள் ஆம்புலன்ஸ்",
+          "en": "A yellow ambulance"
+        }
+      },
+      "audio": "ambulance.mp3"
+    },
+    {
+      "id": "kunt-u-mij-helpen",
+      "kind": "sentence",
+      "dutch": "Kunt u mij helpen?",
+      "meaning": {
+        "ta": "எனக்கு உதவ முடியுமா?",
+        "en": "Can you help me?"
+      },
+      "pronunciation": {
+        "ta": "குன்ட் யூ மேய் ஹெல்பென்?",
+        "latin": "kunt uu may HEL-pun?"
+      },
+      "image": {
+        "file": "kunt-u-mij-helpen.svg",
+        "alt": {
+          "ta": "ஒரு பாட்டி ஒரு டச்சுப் பெண்ணிடம் உதவி கேட்கிறார்",
+          "en": "A grandmother asks a Dutch woman for help"
+        }
+      },
+      "audio": "kunt-u-mij-helpen.mp3"
+    },
+    {
+      "id": "ik-spreek-geen-nederlands",
+      "kind": "sentence",
+      "dutch": "Ik spreek geen Nederlands.",
+      "meaning": {
+        "ta": "எனக்கு டச்சு பேசத் தெரியாது.",
+        "en": "I don't speak Dutch."
+      },
+      "pronunciation": {
+        "ta": "இக் ஸ்ப்ரேக் ஃகேன் நேடெர்லான்ட்ஸ்.",
+        "latin": "ik sprayk KHAYN NAY-der-lahnts"
+      },
+      "tip": {
+        "ta": "\"geen\" என்றால் \"இல்லை\".",
+        "en": "\"geen\" means \"no\" or \"not any\"."
+      },
+      "image": {
+        "file": "ik-spreek-geen-nederlands.svg",
+        "alt": {
+          "ta": "ஒரு பெண் தலையசைக்கிறார், அருகில் பெருக்கல் குறியுடன் டச்சுக் கொடி",
+          "en": "A woman shakes her head next to a Dutch flag with a cross"
+        }
+      },
+      "audio": "ik-spreek-geen-nederlands.mp3"
+    },
+    {
+      "id": "spreekt-u-engels",
+      "kind": "sentence",
+      "dutch": "Spreekt u Engels?",
+      "meaning": {
+        "ta": "நீங்கள் ஆங்கிலம் பேசுவீர்களா?",
+        "en": "Do you speak English?"
+      },
+      "pronunciation": {
+        "ta": "ஸ்ப்ரேக்ட் யூ எங்ஙெல்ஸ்?",
+        "latin": "spraykt uu ENG-uls?"
+      },
+      "tip": {
+        "ta": "பல டச்சு மக்கள் ஆங்கிலம் நன்றாகப் பேசுவார்கள்.",
+        "en": "Many Dutch people speak English well."
+      },
+      "image": {
+        "file": "spreekt-u-engels.svg",
+        "alt": {
+          "ta": "ஒரு பெண் கேள்வி கேட்கிறார், குமிழில் ஆங்கில எழுத்து A",
+          "en": "A woman asks a question, with the letter A for English in her bubble"
+        }
+      },
+      "audio": "spreekt-u-engels.mp3"
+    },
+    {
+      "id": "dit-is-mijn-adres",
+      "kind": "sentence",
+      "dutch": "Dit is mijn adres.",
+      "meaning": {
+        "ta": "இது என் முகவரி.",
+        "en": "This is my address."
+      },
+      "pronunciation": {
+        "ta": "டிட் இஸ் மேய்ன் அட்ரெஸ்.",
+        "latin": "dit is mayn ah-DRES"
+      },
+      "tip": {
+        "ta": "உங்கள் முகவரியை ஒரு அட்டையில் எழுதிப் பையில் வைத்திருங்கள்.",
+        "en": "Keep your address written on a card in your bag."
+      },
+      "image": {
+        "file": "dit-is-mijn-adres.svg",
+        "alt": {
+          "ta": "முகவரி எழுதிய ஒரு உறை",
+          "en": "An envelope with an address written on it"
+        }
+      },
+      "audio": "dit-is-mijn-adres.mp3"
+    }
+  ]
+}

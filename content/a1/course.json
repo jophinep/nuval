@@ -6,8 +6,35 @@
     "en": "Beginner (A1)"
   },
   "description": {
-    "ta": "முதல் டச்சுச் சொற்கள்: வணக்கம், எண்கள், குடும்பம், உணவு.",
-    "en": "Your first Dutch words: greetings, numbers, family and food."
+    "ta": "அன்றாட டச்சு: வணக்கம், எண்கள், குடும்பம், உணவு, நேரம், கடை, பயணம், உடல்நலம், உதவி.",
+    "en": "Everyday Dutch: greetings, numbers, family, food, time, shopping, travel, health and getting help."
   },
-  "lessons": ["01-greetings"]
+  "lessons": [
+    "01-greetings",
+    "02-about-me",
+    "03-polite-words",
+    "04-words-of-love",
+    "05-numbers-0-10",
+    "06-numbers-11-20",
+    "07-numbers-to-100",
+    "08-family",
+    "09-body",
+    "10-food",
+    "11-drinks-and-meals",
+    "12-fruit-and-vegetables",
+    "13-colours",
+    "14-days-of-the-week",
+    "15-today-and-tomorrow",
+    "16-telling-the-time",
+    "17-months",
+    "18-at-home",
+    "19-clothes",
+    "20-weather",
+    "21-shopping",
+    "22-getting-around",
+    "23-directions",
+    "24-feelings-and-health",
+    "25-everyday-actions",
+    "26-asking-for-help"
+  ]
 }

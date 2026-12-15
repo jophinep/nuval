@@ -1,0 +1,193 @@
+{
+  "id": "a1-16-telling-the-time",
+  "title": {
+    "ta": "நேரம் சொல்வது",
+    "en": "Telling the time"
+  },
+  "intro": {
+    "ta": "மணி கேட்கவும் கடிகாரம் பார்க்கவும் கற்போம்.",
+    "en": "Ask the time and read the clock."
+  },
+  "items": [
+    {
+      "id": "hoe-laat-is-het",
+      "kind": "sentence",
+      "dutch": "Hoe laat is het?",
+      "meaning": {
+        "ta": "மணி என்ன?",
+        "en": "What time is it?"
+      },
+      "pronunciation": {
+        "ta": "ஹூ லாட் இஸ் ஹெட்?",
+        "latin": "hoo LAHT is ut?"
+      },
+      "image": {
+        "file": "hoe-laat-is-het.svg",
+        "alt": {
+          "ta": "ஒருவர் கடிகாரத்தைப் பார்த்து மணி என்ன என்று யோசிக்கிறார்",
+          "en": "A man looks at a clock and wonders what time it is"
+        }
+      },
+      "audio": "hoe-laat-is-het.mp3"
+    },
+    {
+      "id": "het-is-een-uur",
+      "kind": "sentence",
+      "dutch": "Het is één uur.",
+      "meaning": {
+        "ta": "மணி ஒன்று.",
+        "en": "It is one o'clock."
+      },
+      "pronunciation": {
+        "ta": "ஹெட் இஸ் ஏன் ஊர்.",
+        "latin": "ut is AYN uur"
+      },
+      "tip": {
+        "ta": "\"uur\" என்றால் \"மணி\".",
+        "en": "\"uur\" means \"o'clock\" or \"hour\"."
+      },
+      "image": {
+        "file": "het-is-een-uur.svg",
+        "alt": {
+          "ta": "ஒரு மணி காட்டும் கடிகாரம்",
+          "en": "A clock showing one o'clock"
+        }
+      },
+      "audio": "het-is-een-uur.mp3"
+    },
+    {
+      "id": "het-is-drie-uur",
+      "kind": "sentence",
+      "dutch": "Het is drie uur.",
+      "meaning": {
+        "ta": "மணி மூன்று.",
+        "en": "It is three o'clock."
+      },
+      "pronunciation": {
+        "ta": "ஹெட் இஸ் ட்ரீ ஊர்.",
+        "latin": "ut is DREE uur"
+      },
+      "image": {
+        "file": "het-is-drie-uur.svg",
+        "alt": {
+          "ta": "மூன்று மணி காட்டும் கடிகாரம்",
+          "en": "A clock showing three o'clock"
+        }
+      },
+      "audio": "het-is-drie-uur.mp3"
+    },
+    {
+      "id": "kwart-over-drie",
+      "kind": "phrase",
+      "dutch": "kwart over drie",
+      "meaning": {
+        "ta": "மூன்றே கால் (3:15)",
+        "en": "quarter past three (3:15)"
+      },
+      "pronunciation": {
+        "ta": "க்வர்ட் ஓஃபெர் ட்ரீ",
+        "latin": "kvart OH-ver DREE"
+      },
+      "image": {
+        "file": "kwart-over-drie.svg",
+        "alt": {
+          "ta": "மூன்றே கால் காட்டும் கடிகாரம், கால் பகுதி குறிக்கப்பட்டுள்ளது",
+          "en": "A clock showing quarter past three, a quarter of the face marked"
+        }
+      },
+      "audio": "kwart-over-drie.mp3"
+    },
+    {
+      "id": "half-vier",
+      "kind": "phrase",
+      "dutch": "half vier",
+      "meaning": {
+        "ta": "மூன்றரை (3:30)",
+        "en": "half past three (3:30)"
+      },
+      "pronunciation": {
+        "ta": "ஹல்ஃப் ஃபீர்",
+        "latin": "hahlf VEER"
+      },
+      "tip": {
+        "ta": "கவனம்: 3:30 க்கு டச்சில் \"half vier\" (அரை நான்கு) என்பார்கள். நான்கு மணிக்கு அரை மணி நேரம் முன்பு என்று பொருள்.",
+        "en": "Careful: Dutch says \"half four\" for 3:30. It means half an hour before four."
+      },
+      "image": {
+        "file": "half-vier.svg",
+        "alt": {
+          "ta": "மூன்றரை மணி காட்டும் கடிகாரம்",
+          "en": "A clock showing half past three"
+        }
+      },
+      "audio": "half-vier.mp3"
+    },
+    {
+      "id": "kwart-voor-vier",
+      "kind": "phrase",
+      "dutch": "kwart voor vier",
+      "meaning": {
+        "ta": "நான்குக்குக் கால் குறைவு (3:45)",
+        "en": "quarter to four (3:45)"
+      },
+      "pronunciation": {
+        "ta": "க்வர்ட் ஃபோர் ஃபீர்",
+        "latin": "kvart vohr VEER"
+      },
+      "tip": {
+        "ta": "\"over\" என்றால் \"கடந்து\", \"voor\" என்றால் \"முன்பு\".",
+        "en": "\"over\" means \"past\" and \"voor\" means \"to\"."
+      },
+      "image": {
+        "file": "kwart-voor-vier.svg",
+        "alt": {
+          "ta": "நான்குக்குக் கால் குறைவு காட்டும் கடிகாரம்",
+          "en": "A clock showing quarter to four"
+        }
+      },
+      "audio": "kwart-voor-vier.mp3"
+    },
+    {
+      "id": "het-uur",
+      "kind": "word",
+      "dutch": "het uur",
+      "meaning": {
+        "ta": "மணி நேரம்",
+        "en": "the hour"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ஊர்",
+        "latin": "ut UUR"
+      },
+      "image": {
+        "file": "het-uur.svg",
+        "alt": {
+          "ta": "முழு வட்டம் குறிக்கப்பட்ட கடிகாரம்: ஒரு மணி நேரம்",
+          "en": "A clock with a full circle marked: one hour"
+        }
+      },
+      "audio": "het-uur.mp3"
+    },
+    {
+      "id": "minuut",
+      "kind": "word",
+      "dutch": "de minuut",
+      "meaning": {
+        "ta": "நிமிடம்",
+        "en": "the minute"
+      },
+      "pronunciation": {
+        "ta": "டெ மினூட்",
+        "latin": "duh mee-NUUT"
+      },
+      "image": {
+        "file": "minuut.svg",
+        "alt": {
+          "ta": "நீண்ட முள்ளின் ஒரு சிறு அடி குறிக்கப்பட்ட கடிகாரம்: ஒரு நிமிடம்",
+          "en": "A clock with one small step of the long hand marked: one minute"
+        }
+      },
+      "audio": "minuut.mp3"
+    }
+  ]
+}

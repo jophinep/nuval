@@ -1,0 +1,231 @@
+{
+  "id": "a1-22-getting-around",
+  "title": {
+    "ta": "பயணமும் இடங்களும்",
+    "en": "Getting around"
+  },
+  "intro": {
+    "ta": "பேருந்து, ரயில், சைக்கிள், ஊரின் முக்கிய இடங்கள்.",
+    "en": "Bus, train, bicycle and important places in town."
+  },
+  "items": [
+    {
+      "id": "bus",
+      "kind": "word",
+      "dutch": "de bus",
+      "meaning": {
+        "ta": "பேருந்து",
+        "en": "the bus"
+      },
+      "pronunciation": {
+        "ta": "டெ புஸ்",
+        "latin": "duh BUS"
+      },
+      "image": {
+        "file": "bus.svg",
+        "alt": {
+          "ta": "சாலையில் ஒரு மஞ்சள் பேருந்து",
+          "en": "A yellow bus on the road"
+        }
+      },
+      "audio": "bus.mp3"
+    },
+    {
+      "id": "trein",
+      "kind": "word",
+      "dutch": "de trein",
+      "meaning": {
+        "ta": "ரயில்",
+        "en": "the train"
+      },
+      "pronunciation": {
+        "ta": "டெ ட்ரேய்ன்",
+        "latin": "duh TRAYN"
+      },
+      "image": {
+        "file": "trein.svg",
+        "alt": {
+          "ta": "மஞ்சளும் நீலமும் உள்ள டச்சு ரயில்",
+          "en": "A yellow and blue Dutch train"
+        }
+      },
+      "audio": "trein.mp3"
+    },
+    {
+      "id": "fiets",
+      "kind": "word",
+      "dutch": "de fiets",
+      "meaning": {
+        "ta": "சைக்கிள் (மிதிவண்டி)",
+        "en": "the bicycle"
+      },
+      "pronunciation": {
+        "ta": "டெ ஃபீட்ஸ்",
+        "latin": "duh FEETS"
+      },
+      "tip": {
+        "ta": "நெதர்லாந்தில் மக்களை விட சைக்கிள்கள் அதிகம்!",
+        "en": "The Netherlands has more bicycles than people!"
+      },
+      "image": {
+        "file": "fiets.svg",
+        "alt": {
+          "ta": "ஒரு சிவப்புச் சைக்கிள்",
+          "en": "A red bicycle"
+        }
+      },
+      "audio": "fiets.mp3"
+    },
+    {
+      "id": "auto",
+      "kind": "word",
+      "dutch": "de auto",
+      "meaning": {
+        "ta": "கார்",
+        "en": "the car"
+      },
+      "pronunciation": {
+        "ta": "டெ ஔடோ",
+        "latin": "duh OW-toh"
+      },
+      "image": {
+        "file": "auto.svg",
+        "alt": {
+          "ta": "சாலையில் ஒரு நீலக் கார்",
+          "en": "A blue car on the road"
+        }
+      },
+      "audio": "auto.mp3"
+    },
+    {
+      "id": "vliegtuig",
+      "kind": "word",
+      "dutch": "het vliegtuig",
+      "meaning": {
+        "ta": "விமானம்",
+        "en": "the aeroplane"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ஃப்லீஃக்டௌஃக்",
+        "latin": "ut VLEEKH-towkh"
+      },
+      "image": {
+        "file": "vliegtuig.svg",
+        "alt": {
+          "ta": "மேகங்களுக்கு நடுவே பறக்கும் விமானம்",
+          "en": "An aeroplane flying between clouds"
+        }
+      },
+      "audio": "vliegtuig.mp3"
+    },
+    {
+      "id": "station",
+      "kind": "word",
+      "dutch": "het station",
+      "meaning": {
+        "ta": "ரயில் நிலையம்",
+        "en": "the railway station"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ஸ்டாஷொன்",
+        "latin": "ut stah-SHON"
+      },
+      "image": {
+        "file": "station.svg",
+        "alt": {
+          "ta": "பெரிய கடிகாரத்துடன் ரயில் நிலையக் கட்டடமும் ரயிலும்",
+          "en": "A station building with a big clock and a train"
+        }
+      },
+      "audio": "station.mp3"
+    },
+    {
+      "id": "halte",
+      "kind": "word",
+      "dutch": "de halte",
+      "meaning": {
+        "ta": "பேருந்து நிறுத்தம்",
+        "en": "the bus stop"
+      },
+      "pronunciation": {
+        "ta": "டெ ஹல்டெ",
+        "latin": "duh HAHL-tuh"
+      },
+      "image": {
+        "file": "halte.svg",
+        "alt": {
+          "ta": "பேருந்துப் படம் உள்ள நிறுத்தப் பலகை",
+          "en": "A bus stop sign with a picture of a bus"
+        }
+      },
+      "audio": "halte.mp3"
+    },
+    {
+      "id": "ziekenhuis",
+      "kind": "word",
+      "dutch": "het ziekenhuis",
+      "meaning": {
+        "ta": "மருத்துவமனை",
+        "en": "the hospital"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ஸீகென்ஹௌஸ்",
+        "latin": "ut ZEE-kun-hows"
+      },
+      "tip": {
+        "ta": "\"ziek\" என்றால் நோய், \"huis\" என்றால் வீடு: நோயாளிகளுக்கான வீடு.",
+        "en": "\"ziek\" means ill and \"huis\" means house: the house for the ill."
+      },
+      "image": {
+        "file": "ziekenhuis.svg",
+        "alt": {
+          "ta": "சிவப்புச் சிலுவையுடன் வெள்ளை மருத்துவமனைக் கட்டடம்",
+          "en": "A white hospital building with a red cross"
+        }
+      },
+      "audio": "ziekenhuis.mp3"
+    },
+    {
+      "id": "apotheek",
+      "kind": "word",
+      "dutch": "de apotheek",
+      "meaning": {
+        "ta": "மருந்துக்கடை",
+        "en": "the pharmacy"
+      },
+      "pronunciation": {
+        "ta": "டெ அபோடேக்",
+        "latin": "duh ah-poh-TAYK"
+      },
+      "image": {
+        "file": "apotheek.svg",
+        "alt": {
+          "ta": "பச்சைச் சிலுவையும் மருந்துகளும் உள்ள மருந்துக்கடை",
+          "en": "A pharmacy with a green cross and medicine"
+        }
+      },
+      "audio": "apotheek.mp3"
+    },
+    {
+      "id": "supermarkt",
+      "kind": "word",
+      "dutch": "de supermarkt",
+      "meaning": {
+        "ta": "பல்பொருள் அங்காடி",
+        "en": "the supermarket"
+      },
+      "pronunciation": {
+        "ta": "டெ ஸூபெர்மர்க்ட்",
+        "latin": "duh SUU-per-markt"
+      },
+      "image": {
+        "file": "supermarkt.svg",
+        "alt": {
+          "ta": "உணவுப் பொருள்கள் நிறைந்த தள்ளுவண்டி",
+          "en": "A shopping trolley full of food"
+        }
+      },
+      "audio": "supermarkt.mp3"
+    }
+  ]
+}

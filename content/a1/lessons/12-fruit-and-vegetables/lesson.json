@@ -1,0 +1,214 @@
+{
+  "id": "a1-12-fruit-and-vegetables",
+  "title": {
+    "ta": "பழங்களும் காய்கறிகளும்",
+    "en": "Fruit and vegetables"
+  },
+  "intro": {
+    "ta": "சந்தையில் வாங்கும் பழங்களும் காய்கறிகளும்.",
+    "en": "Fruit and vegetables from the market."
+  },
+  "items": [
+    {
+      "id": "appel",
+      "kind": "word",
+      "dutch": "de appel",
+      "meaning": {
+        "ta": "ஆப்பிள்",
+        "en": "the apple"
+      },
+      "pronunciation": {
+        "ta": "டெ அப்பெல்",
+        "latin": "duh AH-pul"
+      },
+      "image": {
+        "file": "appel.svg",
+        "alt": {
+          "ta": "ஒரு சிவப்பு ஆப்பிள்",
+          "en": "A red apple"
+        }
+      },
+      "audio": "appel.mp3"
+    },
+    {
+      "id": "banaan",
+      "kind": "word",
+      "dutch": "de banaan",
+      "meaning": {
+        "ta": "வாழைப்பழம்",
+        "en": "the banana"
+      },
+      "pronunciation": {
+        "ta": "டெ பனான்",
+        "latin": "duh bah-NAHN"
+      },
+      "image": {
+        "file": "banaan.svg",
+        "alt": {
+          "ta": "ஒரு மஞ்சள் வாழைப்பழம்",
+          "en": "A yellow banana"
+        }
+      },
+      "audio": "banaan.mp3"
+    },
+    {
+      "id": "mango",
+      "kind": "word",
+      "dutch": "de mango",
+      "meaning": {
+        "ta": "மாம்பழம்",
+        "en": "the mango"
+      },
+      "pronunciation": {
+        "ta": "டெ மங்கோ",
+        "latin": "duh MAHNG-goh"
+      },
+      "tip": {
+        "ta": "டச்சுக் கடைகளிலும் மாம்பழம் கிடைக்கும்.",
+        "en": "You can buy mangoes in Dutch shops too."
+      },
+      "image": {
+        "file": "mango.svg",
+        "alt": {
+          "ta": "ஒரு பழுத்த மாம்பழம்",
+          "en": "A ripe mango"
+        }
+      },
+      "audio": "mango.mp3"
+    },
+    {
+      "id": "sinaasappel",
+      "kind": "word",
+      "dutch": "de sinaasappel",
+      "meaning": {
+        "ta": "ஆரஞ்சுப் பழம்",
+        "en": "the orange"
+      },
+      "pronunciation": {
+        "ta": "டெ ஸினாஸ்அப்பெல்",
+        "latin": "duh SEE-nahs-ah-pul"
+      },
+      "tip": {
+        "ta": "இந்தப் பெயருக்கு \"சீன ஆப்பிள்\" என்று பொருள்.",
+        "en": "The name means \"China apple\"."
+      },
+      "image": {
+        "file": "sinaasappel.svg",
+        "alt": {
+          "ta": "ஒரு ஆரஞ்சுப் பழம்",
+          "en": "An orange"
+        }
+      },
+      "audio": "sinaasappel.mp3"
+    },
+    {
+      "id": "tomaat",
+      "kind": "word",
+      "dutch": "de tomaat",
+      "meaning": {
+        "ta": "தக்காளி",
+        "en": "the tomato"
+      },
+      "pronunciation": {
+        "ta": "டெ டொமாட்",
+        "latin": "duh toh-MAHT"
+      },
+      "image": {
+        "file": "tomaat.svg",
+        "alt": {
+          "ta": "ஒரு சிவப்புத் தக்காளி",
+          "en": "A red tomato"
+        }
+      },
+      "audio": "tomaat.mp3"
+    },
+    {
+      "id": "ui",
+      "kind": "word",
+      "dutch": "de ui",
+      "meaning": {
+        "ta": "வெங்காயம்",
+        "en": "the onion"
+      },
+      "pronunciation": {
+        "ta": "டெ ஔ",
+        "latin": "duh OW"
+      },
+      "image": {
+        "file": "ui.svg",
+        "alt": {
+          "ta": "ஒரு சிவப்பு வெங்காயம்",
+          "en": "A red onion"
+        }
+      },
+      "audio": "ui.mp3"
+    },
+    {
+      "id": "aardappel",
+      "kind": "word",
+      "dutch": "de aardappel",
+      "meaning": {
+        "ta": "உருளைக்கிழங்கு",
+        "en": "the potato"
+      },
+      "pronunciation": {
+        "ta": "டெ ஆர்ட்அப்பெல்",
+        "latin": "duh AHRT-ah-pul"
+      },
+      "tip": {
+        "ta": "இந்தப் பெயருக்கு \"மண் ஆப்பிள்\" என்று பொருள்.",
+        "en": "The name means \"earth apple\"."
+      },
+      "image": {
+        "file": "aardappel.svg",
+        "alt": {
+          "ta": "ஒரு பழுப்பு உருளைக்கிழங்கு",
+          "en": "A brown potato"
+        }
+      },
+      "audio": "aardappel.mp3"
+    },
+    {
+      "id": "wortel",
+      "kind": "word",
+      "dutch": "de wortel",
+      "meaning": {
+        "ta": "கேரட்",
+        "en": "the carrot"
+      },
+      "pronunciation": {
+        "ta": "டெ வொர்டெல்",
+        "latin": "duh VOR-tul"
+      },
+      "image": {
+        "file": "wortel.svg",
+        "alt": {
+          "ta": "பச்சை இலைகளுடன் ஒரு ஆரஞ்சுக் கேரட்",
+          "en": "An orange carrot with green leaves"
+        }
+      },
+      "audio": "wortel.mp3"
+    },
+    {
+      "id": "fruit",
+      "kind": "word",
+      "dutch": "het fruit",
+      "meaning": {
+        "ta": "பழங்கள்",
+        "en": "fruit"
+      },
+      "pronunciation": {
+        "ta": "ஹெட் ஃப்ரௌட்",
+        "latin": "ut FROWT"
+      },
+      "image": {
+        "file": "fruit.svg",
+        "alt": {
+          "ta": "ஒரு ஆப்பிள், ஒரு வாழைப்பழம், ஒரு ஆரஞ்சு ஒன்றாக",
+          "en": "An apple, a banana and an orange together"
+        }
+      },
+      "audio": "fruit.mp3"
+    }
+  ]
+}

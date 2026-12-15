@@ -1,0 +1,227 @@
+{
+  "id": "a1-13-colours",
+  "title": {
+    "ta": "நிறங்கள்",
+    "en": "Colours"
+  },
+  "intro": {
+    "ta": "உங்களுக்குத் தெரிந்த பொருள்களுடன் பத்து நிறங்கள்.",
+    "en": "Ten colours, each with something you know."
+  },
+  "items": [
+    {
+      "id": "rood",
+      "kind": "word",
+      "dutch": "rood",
+      "meaning": {
+        "ta": "சிவப்பு",
+        "en": "red"
+      },
+      "pronunciation": {
+        "ta": "ரோட்",
+        "latin": "roht"
+      },
+      "image": {
+        "file": "rood.svg",
+        "alt": {
+          "ta": "ஒரு சிவப்புத் தக்காளி, கீழே சிவப்பு நிறப் பட்டை",
+          "en": "A red tomato, with a red colour bar below"
+        }
+      },
+      "audio": "rood.mp3"
+    },
+    {
+      "id": "blauw",
+      "kind": "word",
+      "dutch": "blauw",
+      "meaning": {
+        "ta": "நீலம்",
+        "en": "blue"
+      },
+      "pronunciation": {
+        "ta": "ப்ளௌ",
+        "latin": "blow"
+      },
+      "image": {
+        "file": "blauw.svg",
+        "alt": {
+          "ta": "ஒரு நீலத் தண்ணீர்த் துளி, கீழே நீலம் நிறப் பட்டை",
+          "en": "A blue drop of water, with a blue colour bar below"
+        }
+      },
+      "audio": "blauw.mp3"
+    },
+    {
+      "id": "geel",
+      "kind": "word",
+      "dutch": "geel",
+      "meaning": {
+        "ta": "மஞ்சள்",
+        "en": "yellow"
+      },
+      "pronunciation": {
+        "ta": "ஃகேல்",
+        "latin": "khayl"
+      },
+      "image": {
+        "file": "geel.svg",
+        "alt": {
+          "ta": "ஒரு மஞ்சள் வாழைப்பழம், கீழே மஞ்சள் நிறப் பட்டை",
+          "en": "A yellow banana, with a yellow colour bar below"
+        }
+      },
+      "audio": "geel.mp3"
+    },
+    {
+      "id": "groen",
+      "kind": "word",
+      "dutch": "groen",
+      "meaning": {
+        "ta": "பச்சை",
+        "en": "green"
+      },
+      "pronunciation": {
+        "ta": "ஃக்ரூன்",
+        "latin": "khroon"
+      },
+      "image": {
+        "file": "groen.svg",
+        "alt": {
+          "ta": "ஒரு பச்சை இலை, கீழே பச்சை நிறப் பட்டை",
+          "en": "A green leaf, with a green colour bar below"
+        }
+      },
+      "audio": "groen.mp3"
+    },
+    {
+      "id": "wit",
+      "kind": "word",
+      "dutch": "wit",
+      "meaning": {
+        "ta": "வெள்ளை",
+        "en": "white"
+      },
+      "pronunciation": {
+        "ta": "விட்",
+        "latin": "vit"
+      },
+      "image": {
+        "file": "wit.svg",
+        "alt": {
+          "ta": "ஒரு வெள்ளை மல்லிகைப் பூ, கீழே வெள்ளை நிறப் பட்டை",
+          "en": "A white jasmine flower, with a white colour bar below"
+        }
+      },
+      "audio": "wit.mp3"
+    },
+    {
+      "id": "zwart",
+      "kind": "word",
+      "dutch": "zwart",
+      "meaning": {
+        "ta": "கருப்பு",
+        "en": "black"
+      },
+      "pronunciation": {
+        "ta": "ஸ்வர்ட்",
+        "latin": "zvart"
+      },
+      "image": {
+        "file": "zwart.svg",
+        "alt": {
+          "ta": "ஒரு கருப்புக் காகம், கீழே கருப்பு நிறப் பட்டை",
+          "en": "A black crow, with a black colour bar below"
+        }
+      },
+      "audio": "zwart.mp3"
+    },
+    {
+      "id": "oranje",
+      "kind": "word",
+      "dutch": "oranje",
+      "meaning": {
+        "ta": "ஆரஞ்சு",
+        "en": "orange"
+      },
+      "pronunciation": {
+        "ta": "ஒரன்யெ",
+        "latin": "oh-RAHN-yuh"
+      },
+      "tip": {
+        "ta": "ஆரஞ்சு டச்சு அரச குடும்பத்தின் நிறம். மன்னர் தினத்தில் மக்கள் ஆரஞ்சு உடை அணிவார்கள்.",
+        "en": "Orange is the Dutch royal colour. On King's Day, people wear orange."
+      },
+      "image": {
+        "file": "oranje.svg",
+        "alt": {
+          "ta": "ஒரு ஆரஞ்சுப் பழம், கீழே ஆரஞ்சு நிறப் பட்டை",
+          "en": "An orange fruit, with a orange colour bar below"
+        }
+      },
+      "audio": "oranje.mp3"
+    },
+    {
+      "id": "bruin",
+      "kind": "word",
+      "dutch": "bruin",
+      "meaning": {
+        "ta": "பழுப்பு",
+        "en": "brown"
+      },
+      "pronunciation": {
+        "ta": "ப்ரௌன்",
+        "latin": "brown"
+      },
+      "image": {
+        "file": "bruin.svg",
+        "alt": {
+          "ta": "ஒரு பழுப்புத் தேங்காய், கீழே பழுப்பு நிறப் பட்டை",
+          "en": "A brown coconut, with a brown colour bar below"
+        }
+      },
+      "audio": "bruin.mp3"
+    },
+    {
+      "id": "roze",
+      "kind": "word",
+      "dutch": "roze",
+      "meaning": {
+        "ta": "இளஞ்சிவப்பு",
+        "en": "pink"
+      },
+      "pronunciation": {
+        "ta": "ரோஸெ",
+        "latin": "ROH-zuh"
+      },
+      "image": {
+        "file": "roze.svg",
+        "alt": {
+          "ta": "ஒரு இளஞ்சிவப்புத் தாமரைப் பூ, கீழே இளஞ்சிவப்பு நிறப் பட்டை",
+          "en": "A pink lotus flower, with a pink colour bar below"
+        }
+      },
+      "audio": "roze.mp3"
+    },
+    {
+      "id": "paars",
+      "kind": "word",
+      "dutch": "paars",
+      "meaning": {
+        "ta": "ஊதா",
+        "en": "purple"
+      },
+      "pronunciation": {
+        "ta": "பார்ஸ்",
+        "latin": "pahrs"
+      },
+      "image": {
+        "file": "paars.svg",
+        "alt": {
+          "ta": "ஒரு ஊதா நிறக் கத்தரிக்காய், கீழே ஊதா நிறப் பட்டை",
+          "en": "A purple brinjal, with a purple colour bar below"
+        }
+      },
+      "audio": "paars.mp3"
+    }
+  ]
+}

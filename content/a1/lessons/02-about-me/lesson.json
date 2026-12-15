@@ -1,0 +1,197 @@
+{
+  "id": "a1-02-about-me",
+  "title": {
+    "ta": "என்னைப் பற்றி",
+    "en": "About me"
+  },
+  "intro": {
+    "ta": "உங்கள் பெயர், ஊர், வசிக்கும் இடம் பற்றிச் சொல்லுங்கள்.",
+    "en": "Say your name, where you come from and where you live."
+  },
+  "items": [
+    {
+      "id": "hoe-heet-je",
+      "kind": "sentence",
+      "dutch": "Hoe heet je?",
+      "meaning": {
+        "ta": "உங்கள் பெயர் என்ன?",
+        "en": "What is your name?"
+      },
+      "pronunciation": {
+        "ta": "ஹூ ஹேட் யெ?",
+        "latin": "hoo HAYT yuh?"
+      },
+      "tip": {
+        "ta": "டச்சு மொழியில் \"j\" என்பது \"ய\" ஒலி.",
+        "en": "In Dutch, \"j\" sounds like the \"y\" in \"yes\"."
+      },
+      "image": {
+        "file": "hoe-heet-je.svg",
+        "alt": {
+          "ta": "ஒரு டச்சுப் பெண், சேலை அணிந்த பெண்ணிடம் பெயர் கேட்கிறார்",
+          "en": "A Dutch woman asks a woman in a saree her name"
+        }
+      },
+      "audio": "hoe-heet-je.mp3"
+    },
+    {
+      "id": "ik-heet-meena",
+      "kind": "sentence",
+      "dutch": "Ik heet Meena.",
+      "meaning": {
+        "ta": "என் பெயர் மீனா.",
+        "en": "My name is Meena."
+      },
+      "pronunciation": {
+        "ta": "இக் ஹேட் மீனா.",
+        "latin": "ik HAYT MEE-nah"
+      },
+      "tip": {
+        "ta": "மீனா என்பதற்குப் பதில் உங்கள் பெயரைச் சொல்லுங்கள்.",
+        "en": "Say your own name instead of Meena."
+      },
+      "image": {
+        "file": "ik-heet-meena.svg",
+        "alt": {
+          "ta": "சேலை அணிந்த பெண் தன்னைச் சுட்டிக்காட்டித் தன் பெயரைச் சொல்கிறார்",
+          "en": "A woman in a saree points to herself and says her name"
+        }
+      },
+      "audio": "ik-heet-meena.mp3"
+    },
+    {
+      "id": "ik-kom-uit-india",
+      "kind": "sentence",
+      "dutch": "Ik kom uit India.",
+      "meaning": {
+        "ta": "நான் இந்தியாவிலிருந்து வருகிறேன்.",
+        "en": "I come from India."
+      },
+      "pronunciation": {
+        "ta": "இக் கொம் ஔட் இந்தியா.",
+        "latin": "ik KOM owt IN-dee-ah"
+      },
+      "tip": {
+        "ta": "\"ui\" என்பது ஏறக்குறைய \"ஔ\" போல ஒலிக்கும்.",
+        "en": "\"ui\" sounds a little like \"ow\" in \"now\"."
+      },
+      "image": {
+        "file": "ik-kom-uit-india.svg",
+        "alt": {
+          "ta": "சேலை அணிந்த பெண் இந்தியக் கொடியின் அருகில் நிற்கிறார்",
+          "en": "A woman in a saree stands next to the flag of India"
+        }
+      },
+      "audio": "ik-kom-uit-india.mp3"
+    },
+    {
+      "id": "ik-woon-in-nederland",
+      "kind": "sentence",
+      "dutch": "Ik woon in Nederland.",
+      "meaning": {
+        "ta": "நான் நெதர்லாந்தில் வசிக்கிறேன்.",
+        "en": "I live in the Netherlands."
+      },
+      "pronunciation": {
+        "ta": "இக் வோன் இன் நேடர்லாண்ட்.",
+        "latin": "ik VOHN in NAY-der-lahnt"
+      },
+      "image": {
+        "file": "ik-woon-in-nederland.svg",
+        "alt": {
+          "ta": "உயரமான டச்சு வீடு, அருகில் நெதர்லாந்துக் கொடி",
+          "en": "A tall Dutch house with the Dutch flag beside it"
+        }
+      },
+      "audio": "ik-woon-in-nederland.mp3"
+    },
+    {
+      "id": "waar-kom-je-vandaan",
+      "kind": "sentence",
+      "dutch": "Waar kom je vandaan?",
+      "meaning": {
+        "ta": "நீங்கள் எந்த நாட்டைச் சேர்ந்தவர்?",
+        "en": "Where are you from?"
+      },
+      "pronunciation": {
+        "ta": "வார் கொம் யெ ஃபன்டான்?",
+        "latin": "vahr kom yuh fahn-DAHN?"
+      },
+      "image": {
+        "file": "waar-kom-je-vandaan.svg",
+        "alt": {
+          "ta": "உலக உருண்டையும் ஒரு பெரிய கேள்விக்குறியும்",
+          "en": "A globe with a big question mark"
+        }
+      },
+      "audio": "waar-kom-je-vandaan.mp3"
+    },
+    {
+      "id": "ik-spreek-tamil",
+      "kind": "sentence",
+      "dutch": "Ik spreek Tamil.",
+      "meaning": {
+        "ta": "நான் தமிழ் பேசுவேன்.",
+        "en": "I speak Tamil."
+      },
+      "pronunciation": {
+        "ta": "இக் ஸ்ப்ரேக் டமில்.",
+        "latin": "ik SPRAYK TAH-mil"
+      },
+      "image": {
+        "file": "ik-spreek-tamil.svg",
+        "alt": {
+          "ta": "சேலை அணிந்த பெண் பேசுகிறார், பேச்சுக் குமிழில் \"அ\" எழுத்து",
+          "en": "A woman in a saree speaks, with the Tamil letter அ in her speech bubble"
+        }
+      },
+      "audio": "ik-spreek-tamil.mp3"
+    },
+    {
+      "id": "leuk-je-te-ontmoeten",
+      "kind": "sentence",
+      "dutch": "Leuk je te ontmoeten!",
+      "meaning": {
+        "ta": "உங்களைச் சந்தித்ததில் மகிழ்ச்சி!",
+        "en": "Nice to meet you!"
+      },
+      "pronunciation": {
+        "ta": "லேக் யெ டெ ஒன்ட்மூடென்!",
+        "latin": "LUHK yuh tuh ont-MOO-tun"
+      },
+      "tip": {
+        "ta": "\"eu\" என்பதை உதடுகளைக் குவித்து \"ஏ\" என்று சொல்லுங்கள்.",
+        "en": "\"eu\" is like \"e\" said with round lips."
+      },
+      "image": {
+        "file": "leuk-je-te-ontmoeten.svg",
+        "alt": {
+          "ta": "சேலை அணிந்த பெண்ணும் டச்சுப் பெண்ணும் புன்னகைக்கிறார்கள்",
+          "en": "A woman in a saree and a Dutch woman smile at each other"
+        }
+      },
+      "audio": "leuk-je-te-ontmoeten.mp3"
+    },
+    {
+      "id": "ik-ben-oma",
+      "kind": "sentence",
+      "dutch": "Ik ben oma.",
+      "meaning": {
+        "ta": "நான் ஒரு பாட்டி.",
+        "en": "I am a grandmother."
+      },
+      "pronunciation": {
+        "ta": "இக் பென் ஓமா.",
+        "latin": "ik BEN OH-mah"
+      },
+      "image": {
+        "file": "ik-ben-oma.svg",
+        "alt": {
+          "ta": "நரைத்த முடியுடன் ஒரு பாட்டி தன் பேத்தியுடன் நிற்கிறார்",
+          "en": "A grandmother with grey hair stands with her granddaughter"
+        }
+      },
+      "audio": "ik-ben-oma.mp3"
+    }
+  ]
+}

@@ -24,6 +24,8 @@ const LANGUAGES = ['ta', 'en'];
 const LEVELS = ['A1', 'A2', 'B1', 'B2'];
 const ITEM_KINDS = ['word', 'phrase', 'sentence'];
 const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+// Item files are named after the id, and Windows cannot create files with these names.
+const RESERVED_FILE_NAMES = /^(con|prn|aux|nul|com[0-9]|lpt[0-9])$/;
 const MAX_IMAGE_BYTES = 12 * 1024;
 const AUDIO_EXTENSIONS = ['.mp3', '.m4a', '.aac', '.wav'];
 
@@ -60,6 +62,8 @@ function validateItem(item, where, lessonDir, errors, warnings) {
   const at = `${where} (${item.id || 'no id'})`;
   if (!isNonEmptyString(item.id) || !ID_PATTERN.test(item.id)) {
     errors.push(`${at}: "id" must be lowercase words joined by dashes`);
+  } else if (RESERVED_FILE_NAMES.test(item.id)) {
+    errors.push(`${at}: "id" "${item.id}" cannot be a file name on Windows; add a word, like "${item.id}-word"`);
   }
   if (!ITEM_KINDS.includes(item.kind)) {
     errors.push(`${at}: "kind" must be one of ${ITEM_KINDS.join(', ')}`);
