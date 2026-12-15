@@ -279,6 +279,7 @@ describe('build and main', () => {
   it('the committed generated module matches the content files', () => {
     const result = build({ write: false });
     expect(result.errors).toEqual([]);
-    expect(fs.readFileSync(DEFAULT_OUT_FILE, 'utf8')).toBe(result.source);
+    const onDisk = fs.readFileSync(DEFAULT_OUT_FILE, 'utf8').replace(/\r\n/g, '\n');
+    expect(onDisk).toBe(result.source);
   });
 });
