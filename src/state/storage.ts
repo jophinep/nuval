@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 import { LANGUAGES, type Language } from '../content/types';
 import { THEME_PREFERENCES, type ThemePreference } from '../theme/palette';
-import { DEFAULT_TEXT_SIZE, TEXT_SIZES, type TextSize } from '../theme/tokens';
+import { clampTextSize, DEFAULT_TEXT_SIZE, type TextSize } from '../theme/tokens';
 
 export const SETTINGS_KEY = 'nuval.settings.v1';
 export const PROGRESS_KEY = 'nuval.progress.v1';
@@ -41,9 +41,10 @@ export function parseSettings(raw: string | null): Settings {
   const theme = THEME_PREFERENCES.includes(value.theme as ThemePreference)
     ? (value.theme as ThemePreference)
     : DEFAULT_SETTINGS.theme;
-  const textSize = TEXT_SIZES.includes(value.textSize as TextSize)
-    ? (value.textSize as TextSize)
-    : DEFAULT_SETTINGS.textSize;
+  const textSize =
+    typeof value.textSize === 'number' && Number.isFinite(value.textSize)
+      ? clampTextSize(value.textSize)
+      : DEFAULT_SETTINGS.textSize;
   return { language, theme, textSize };
 }
 

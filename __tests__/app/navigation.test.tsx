@@ -4,7 +4,7 @@ import { fireEvent, renderRouter, screen, testRouter, waitFor } from 'expo-route
 import { StyleSheet } from 'react-native';
 
 import { resetDutchVoiceLookup } from '../../src/audio/dutchVoice';
-import { fontSizes } from '../../src/theme/tokens';
+import { typeScale } from '../../src/theme/tokens';
 import { PROGRESS_KEY, SETTINGS_KEY } from '../../src/state/storage';
 
 const { __VOICES: VOICES } = jest.requireMock('expo-speech') as { __VOICES: unknown[] };
@@ -52,7 +52,7 @@ it('first launch in Tamil: pick a language, finish lesson 1, see it marked done'
 
   // Home, in Tamil.
   expect(await screen.findByTestId('home-screen')).toBeTruthy();
-  expect(await storedJson(SETTINGS_KEY)).toEqual({ language: 'ta', theme: 'system', textSize: 'medium' });
+  expect(await storedJson(SETTINGS_KEY)).toEqual({ language: 'ta', theme: 'system', textSize: 17 });
   expect(screen.getAllByText('1 பாடங்களில் 0 முடிந்தது').length).toBeGreaterThan(0);
   expect(screen.getByText('இங்கே தொடங்குங்கள்')).toBeTruthy();
   await press('start-next');
@@ -106,39 +106,72 @@ it('settings: switch colours and language, then go back', async () => {
   expect(screen.getByRole('radio', { name: 'Light' }).props.accessibilityState.selected).toBe(true);
 
   await press('settings-theme-dark');
-  await waitFor(async () => expect((await storedJson(SETTINGS_KEY)).theme).toBe('dark'));
+  await waitFor(() =>
+    expect(screen.getByRole('radio', { name: 'Dark' }).props.accessibilityState.selected).toBe(true),
+  );
+  expect((await storedJson(SETTINGS_KEY)).theme).toBe('dark');
   await press('settings-theme-system');
   await press('settings-language-en');
   await press('settings-language-ta');
   expect(await screen.findByText('அமைப்புகள்')).toBeTruthy();
   expect(screen.getByText('இரவு வண்ணம்')).toBeTruthy();
-  expect(await storedJson(SETTINGS_KEY)).toEqual({ language: 'ta', theme: 'system', textSize: 'medium' });
+  expect(await storedJson(SETTINGS_KEY)).toEqual({ language: 'ta', theme: 'system', textSize: 17 });
 
   await press('settings-back');
   expect(await screen.findByTestId('home-screen')).toBeTruthy();
   expect(screen.getByText('டச்சு மொழியை படிப்படியாகக் கற்போம்')).toBeTruthy();
 });
 
-it('settings: text size changes every screen and is remembered', async () => {
+it('settings: the text size slider previews while dragging and applies on release', async () => {
   await seedSettings('en');
   await renderRouter('src/app', { initialUrl: '/settings' });
-  const titleSize = () => StyleSheet.flatten(screen.getByText('Settings').props.style).fontSize;
+  const sizeOf = (text: string) => StyleSheet.flatten(screen.getByText(text).props.style).fontSize;
+  const sample = 'Hallo! Lessons will look like this.';
 
   expect(await screen.findByTestId('settings-screen')).toBeTruthy();
-  expect(screen.getByRole('radio', { name: 'Medium' }).props.accessibilityState.selected).toBe(true);
-  expect(titleSize()).toBe(fontSizes.medium.hero);
-  // Each option previews its own size.
-  expect(StyleSheet.flatten(screen.getByText('Large').props.style).fontSize).toBe(fontSizes.large.bodyLarge);
+  const slider = screen.getByTestId('text-size-slider');
+  expect(slider.props.accessibilityValue).toEqual({ min: 14, max: 26, now: 17 });
+  expect(sizeOf('Settings')).toBe(typeScale(17).hero.fontSize);
+  expect(sizeOf(sample)).toBe(17);
 
-  await press('settings-text-small');
-  await waitFor(() => expect(titleSize()).toBe(fontSizes.small.hero));
-  await press('settings-text-large');
-  await waitFor(() => expect(titleSize()).toBe(fontSizes.large.hero));
-  expect((await storedJson(SETTINGS_KEY)).textSize).toBe('large');
+  // Dragging changes only the preview.
+  await fireEvent(slider, 'valueChange', 23.4);
+  expect(sizeOf(sample)).toBe(23);
+  expect(sizeOf('Settings')).toBe(typeScale(17).hero.fontSize);
+
+  // Releasing applies and saves it.
+  await fireEvent(slider, 'slidingComplete', 23.4);
+  await waitFor(() => expect(sizeOf('Settings')).toBe(typeScale(23).hero.fontSize));
+  expect((await storedJson(SETTINGS_KEY)).textSize).toBe(23);
 
   await press('settings-back');
   const tagline = await screen.findByText('Learn Dutch, one step at a time');
-  expect(StyleSheet.flatten(tagline.props.style).fontSize).toBe(fontSizes.large.bodyLarge);
+  expect(StyleSheet.flatten(tagline.props.style).fontSize).toBe(typeScale(23).bodyLarge.fontSize);
+});
+
+it('settings: Smaller and Larger buttons change text size without dragging', async () => {
+  await seedSettings('ta');
+  await renderRouter('src/app', { initialUrl: '/settings' });
+  const sampleSize = () =>
+    StyleSheet.flatten(screen.getByText('Hallo! பாடங்கள் இப்படித் தெரியும்.').props.style).fontSize;
+
+  expect(await screen.findByText('எழுத்து அளவு')).toBeTruthy();
+  await press('text-size-smaller');
+  await waitFor(() => expect(sampleSize()).toBe(16));
+  await press('text-size-larger');
+  await press('text-size-larger');
+  await waitFor(() => expect(sampleSize()).toBe(18));
+  expect((await storedJson(SETTINGS_KEY)).textSize).toBe(18);
+});
+
+it('settings: text size stops at the ends of the range', async () => {
+  await AsyncStorage.setItem(SETTINGS_KEY, JSON.stringify({ language: 'en', theme: 'light', textSize: 26 }));
+  await renderRouter('src/app', { initialUrl: '/settings' });
+  expect(await screen.findByTestId('settings-screen')).toBeTruthy();
+  const writes = (AsyncStorage.setItem as jest.Mock).mock.calls.length;
+  await press('text-size-larger');
+  expect(screen.getByTestId('text-size-slider').props.accessibilityValue.now).toBe(26);
+  expect((AsyncStorage.setItem as jest.Mock).mock.calls.length).toBe(writes);
 });
 
 it('settings opened directly goes back home', async () => {

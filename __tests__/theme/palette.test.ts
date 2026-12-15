@@ -1,10 +1,13 @@
 import { brand, contrastRatio, luminance, palettes, resolveScheme, type ColorScheme } from '../../src/theme/palette';
 import {
+  clampTextSize,
   DEFAULT_TEXT_SIZE,
-  fontSizes,
   lineHeight,
   TAP_TARGET,
-  TEXT_SIZES,
+  TEXT_RATIOS,
+  TEXT_SIZE_MAX,
+  TEXT_SIZE_MIN,
+  TEXT_SIZE_STEP,
   typeScale,
 } from '../../src/theme/tokens';
 
@@ -70,29 +73,37 @@ describe('resolveScheme', () => {
 });
 
 describe('text sizes', () => {
-  it('defaults to Medium, whose body text meets the 20px minimum', () => {
-    expect(DEFAULT_TEXT_SIZE).toBe('medium');
-    expect(fontSizes.medium.body).toBeGreaterThanOrEqual(20);
+  it('defaults to a size inside the slider range', () => {
+    expect(DEFAULT_TEXT_SIZE).toBe(17);
+    expect(DEFAULT_TEXT_SIZE).toBeGreaterThanOrEqual(TEXT_SIZE_MIN);
+    expect(DEFAULT_TEXT_SIZE).toBeLessThanOrEqual(TEXT_SIZE_MAX);
   });
 
-  it('keeps even the Small size readable', () => {
-    Object.values(fontSizes.small).forEach((size) => expect(size).toBeGreaterThanOrEqual(16));
-    expect(fontSizes.small.body).toBeGreaterThanOrEqual(18);
+  it('keeps text readable at the smallest setting', () => {
+    Object.values(typeScale(TEXT_SIZE_MIN)).forEach(({ fontSize }) => expect(fontSize).toBeGreaterThanOrEqual(12));
+    expect(TEXT_SIZE_MIN).toBeGreaterThanOrEqual(14);
   });
 
-  it('grows every role from Small to Medium to Large', () => {
-    (Object.keys(fontSizes.medium) as (keyof typeof fontSizes.medium)[]).forEach((role) => {
-      expect(fontSizes.small[role]).toBeLessThan(fontSizes.medium[role]);
-      expect(fontSizes.medium[role]).toBeLessThan(fontSizes.large[role]);
-    });
+  it('scales every role from the body size, largest for the Dutch word', () => {
+    const scale = typeScale(20);
+    expect(scale.body).toEqual({ fontSize: 20, lineHeight: 28 });
+    expect(scale.caption.fontSize).toBe(18);
+    expect(scale.dutch.fontSize).toBe(38);
+    const order = (Object.keys(TEXT_RATIOS) as (keyof typeof TEXT_RATIOS)[]).map((role) => scale[role].fontSize);
+    expect([...order].sort((a, b) => a - b)).toEqual(order);
   });
 
-  it('builds a type scale with line heights', () => {
-    TEXT_SIZES.forEach((size) => {
-      const scale = typeScale(size);
-      expect(scale.body).toEqual({ fontSize: fontSizes[size].body, lineHeight: lineHeight(fontSizes[size].body) });
-      expect(Object.keys(scale)).toEqual(Object.keys(fontSizes[size]));
-    });
+  it('grows with the slider', () => {
+    for (let size = TEXT_SIZE_MIN; size < TEXT_SIZE_MAX; size += TEXT_SIZE_STEP) {
+      expect(typeScale(size + TEXT_SIZE_STEP).body.fontSize).toBeGreaterThan(typeScale(size).body.fontSize);
+    }
+  });
+
+  it('rounds and clamps sizes into the slider range', () => {
+    expect(clampTextSize(17.4)).toBe(17);
+    expect(clampTextSize(17.6)).toBe(18);
+    expect(clampTextSize(2)).toBe(TEXT_SIZE_MIN);
+    expect(clampTextSize(80)).toBe(TEXT_SIZE_MAX);
   });
 });
 

@@ -2,7 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 
 import type { Language } from '../content/types';
 import type { ThemePreference } from '../theme/palette';
-import type { TextSize } from '../theme/tokens';
+import { clampTextSize, type TextSize } from '../theme/tokens';
 import {
   DEFAULT_SETTINGS,
   loadState,
@@ -56,7 +56,10 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     (theme: ThemePreference) => updateSettings({ theme }),
     [updateSettings],
   );
-  const setTextSize = useCallback((textSize: TextSize) => updateSettings({ textSize }), [updateSettings]);
+  const setTextSize = useCallback(
+    (textSize: TextSize) => updateSettings({ textSize: clampTextSize(textSize) }),
+    [updateSettings],
+  );
 
   const markLessonComplete = useCallback((lessonId: string) => {
     setProgress((current) => {

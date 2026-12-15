@@ -1,7 +1,7 @@
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { useTheme, useThemedStyles } from '../hooks/useTheme';
-import { radius, spacing, TAP_TARGET, type TextToken, type TypeScale } from '../theme/tokens';
+import { radius, spacing, TAP_TARGET, type TypeScale } from '../theme/tokens';
 import { Icon, type IconName } from './Icon';
 
 export interface ChoiceButtonProps {
@@ -9,8 +9,6 @@ export interface ChoiceButtonProps {
   /** A second line, e.g. the language name written in the other language. */
   sublabel?: string;
   icon?: IconName;
-  /** Overrides the label's size, e.g. to preview a text size option. */
-  labelSize?: TextToken;
   selected: boolean;
   selectedLabel: string;
   onPress: () => void;
@@ -22,7 +20,6 @@ export function ChoiceButton({
   label,
   sublabel,
   icon,
-  labelSize,
   selected,
   selectedLabel,
   onPress,
@@ -52,7 +49,7 @@ export function ChoiceButton({
         </View>
       )}
       <View style={styles.text}>
-        <Text style={[styles.label, labelSize, { color: colors.text }]}>{label}</Text>
+        <Text style={[styles.label, { color: colors.text }]}>{label}</Text>
         {sublabel ? <Text style={[styles.sublabel, { color: colors.textMuted }]}>{sublabel}</Text> : null}
       </View>
       {selected && (

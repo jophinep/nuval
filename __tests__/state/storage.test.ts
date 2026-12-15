@@ -25,13 +25,17 @@ describe('parseSettings', () => {
   });
 
   it('keeps valid values and drops unknown ones', () => {
-    expect(parseSettings(JSON.stringify({ language: 'ta', theme: 'dark', textSize: 'large' }))).toEqual({
+    expect(parseSettings(JSON.stringify({ language: 'ta', theme: 'dark', textSize: 22 }))).toEqual({
       language: 'ta',
       theme: 'dark',
-      textSize: 'large',
+      textSize: 22,
     });
-    expect(parseSettings(JSON.stringify({ language: 'ta', theme: 'dark' })).textSize).toBe('medium');
+    expect(parseSettings(JSON.stringify({ language: 'ta', theme: 'dark' })).textSize).toBe(17);
     expect(parseSettings(JSON.stringify({ language: 'fr', theme: 'pink', textSize: 'huge' }))).toEqual(DEFAULT_SETTINGS);
+    expect(parseSettings(JSON.stringify({ textSize: 'large' })).textSize).toBe(17);
+    expect(parseSettings(JSON.stringify({ textSize: 3 })).textSize).toBe(14);
+    expect(parseSettings(JSON.stringify({ textSize: 99 })).textSize).toBe(26);
+    expect(parseSettings(JSON.stringify({ textSize: 17.6 })).textSize).toBe(18);
   });
 
   it('returns a fresh object each time', () => {
@@ -49,11 +53,11 @@ describe('parseProgress', () => {
 
 describe('loading and saving', () => {
   it('round-trips settings and progress', async () => {
-    await saveSettings({ language: 'en', theme: 'light', textSize: 'small' });
+    await saveSettings({ language: 'en', theme: 'light', textSize: 15 });
     await saveProgress({ lesson: '2026-12-15T00:00:00.000Z' });
-    expect(await AsyncStorage.getItem(SETTINGS_KEY)).toBe('{"language":"en","theme":"light","textSize":"small"}');
+    expect(await AsyncStorage.getItem(SETTINGS_KEY)).toBe('{"language":"en","theme":"light","textSize":15}');
     expect(await loadState()).toEqual({
-      settings: { language: 'en', theme: 'light', textSize: 'small' },
+      settings: { language: 'en', theme: 'light', textSize: 15 },
       progress: { lesson: '2026-12-15T00:00:00.000Z' },
     });
     expect(await AsyncStorage.getItem(PROGRESS_KEY)).toContain('lesson');
