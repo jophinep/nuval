@@ -1,0 +1,13 @@
+{
+  "id": "a1",
+  "level": "A1",
+  "title": {
+    "ta": "தொடக்க நிலை (A1)",
+    "en": "Beginner (A1)"
+  },
+  "description": {
+    "ta": "முதல் டச்சுச் சொற்கள்: வணக்கம், எண்கள், குடும்பம், உணவு.",
+    "en": "Your first Dutch words: greetings, numbers, family and food."
+  },
+  "lessons": ["01-greetings"]
+}

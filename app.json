@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "நுவல் Nuval",
+    "slug": "nuval",
+    "scheme": "nuval",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#FFF6E6",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.nuval"
+    },
+    "android": {
+      "package": "app.nuval",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF6E6",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "நுவல் Nuval",
+      "shortName": "Nuval",
+      "lang": "ta",
+      "themeColor": "#0B5D5E",
+      "backgroundColor": "#FFF6E6"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-audio",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "backgroundColor": "#FFF6E6",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#0D1B1E"
+          }
+        }
+      ]
+    ]
+  }
+}

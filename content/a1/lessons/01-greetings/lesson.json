@@ -1,0 +1,145 @@
+{
+  "id": "a1-01-greetings",
+  "title": {
+    "ta": "வணக்கம் சொல்வோம்",
+    "en": "Saying hello"
+  },
+  "intro": {
+    "ta": "டச்சு மொழியில் வணக்கம் சொல்லவும், நலம் விசாரிக்கவும், விடைபெறவும் கற்றுக்கொள்வோம்.",
+    "en": "Learn to say hello, ask how someone is, and say goodbye in Dutch."
+  },
+  "items": [
+    {
+      "id": "hallo",
+      "kind": "word",
+      "dutch": "Hallo",
+      "meaning": { "ta": "வணக்கம்", "en": "Hello" },
+      "pronunciation": { "ta": "ஹ-லோ", "latin": "HAH-loh" },
+      "tip": {
+        "ta": "யாரைப் பார்த்தாலும், எந்த நேரத்திலும் சொல்லலாம்.",
+        "en": "You can say this to anyone, at any time of day."
+      },
+      "image": {
+        "file": "hallo.svg",
+        "alt": {
+          "ta": "சேலை அணிந்த ஒரு பெண்ணும் ஒரு டச்சு மனிதரும் கை அசைத்து வணக்கம் சொல்கிறார்கள்",
+          "en": "A woman in a saree and a Dutch man wave hello to each other"
+        }
+      },
+      "audio": "hallo.mp3"
+    },
+    {
+      "id": "goedemorgen",
+      "kind": "word",
+      "dutch": "Goedemorgen",
+      "meaning": { "ta": "காலை வணக்கம்", "en": "Good morning" },
+      "pronunciation": { "ta": "ஃகூ-டெ-மோர்-ஃகென்", "latin": "KHOO-duh-MOR-khun" },
+      "tip": {
+        "ta": "டச்சு 'g' ஒலி தொண்டையிலிருந்து வரும் மென்மையான 'ஃக' ஒலி.",
+        "en": "The Dutch 'g' is a soft sound from the back of the throat."
+      },
+      "image": {
+        "file": "goedemorgen.svg",
+        "alt": {
+          "ta": "ஓட்டு வீட்டின் முன் கோலம், பின்னால் சூரியன் உதிக்கிறது",
+          "en": "The sun rises behind a village house with a kolam in front"
+        }
+      },
+      "audio": "goedemorgen.mp3"
+    },
+    {
+      "id": "goedemiddag",
+      "kind": "word",
+      "dutch": "Goedemiddag",
+      "meaning": { "ta": "மதிய வணக்கம்", "en": "Good afternoon" },
+      "pronunciation": { "ta": "ஃகூ-டெ-மி-டாஃக்", "latin": "KHOO-duh-MID-dakh" },
+      "image": {
+        "file": "goedemiddag.svg",
+        "alt": {
+          "ta": "உச்சி வெயிலில் வாழை இலையில் மதிய சாப்பாடு",
+          "en": "A midday meal on a banana leaf under the high sun"
+        }
+      },
+      "audio": "goedemiddag.mp3"
+    },
+    {
+      "id": "goedenavond",
+      "kind": "word",
+      "dutch": "Goedenavond",
+      "meaning": { "ta": "மாலை வணக்கம்", "en": "Good evening" },
+      "pronunciation": { "ta": "ஃகூ-டெ-நா-வொன்ட்", "latin": "KHOO-duh-NAH-vont" },
+      "image": {
+        "file": "goedenavond.svg",
+        "alt": {
+          "ta": "இரவில் நிலவு, கால்வாய் ஓரத்தில் விளக்கு எரியும் டச்சு வீடுகள்",
+          "en": "The moon over Dutch canal houses with lit windows"
+        }
+      },
+      "audio": "goedenavond.mp3"
+    },
+    {
+      "id": "hoe-gaat-het",
+      "kind": "phrase",
+      "dutch": "Hoe gaat het?",
+      "meaning": { "ta": "எப்படி இருக்கிறீர்கள்?", "en": "How are you?" },
+      "pronunciation": { "ta": "ஹூ ஃகாட் ஹெட்?", "latin": "hoo KHAHT het?" },
+      "image": {
+        "file": "hoe-gaat-het.svg",
+        "alt": {
+          "ta": "இரண்டு பேர் காபி டம்ளருடன் பேசிக்கொள்கிறார்கள்",
+          "en": "Two friends talk over tumblers of filter coffee"
+        }
+      },
+      "audio": "hoe-gaat-het.mp3"
+    },
+    {
+      "id": "goed-dank-je",
+      "kind": "phrase",
+      "dutch": "Goed, dank je.",
+      "meaning": { "ta": "நன்றாக இருக்கிறேன், நன்றி.", "en": "I'm fine, thank you." },
+      "pronunciation": { "ta": "ஃகூட், டாங்க் யெ.", "latin": "KHOOT, DAHNK yuh." },
+      "image": {
+        "file": "goed-dank-je.svg",
+        "alt": {
+          "ta": "புன்னகைக்கும் பெண், அருகில் பச்சை சரி குறி",
+          "en": "A smiling woman next to a green tick"
+        }
+      },
+      "audio": "goed-dank-je.mp3"
+    },
+    {
+      "id": "dank-je-wel",
+      "kind": "phrase",
+      "dutch": "Dank je wel!",
+      "meaning": { "ta": "மிக்க நன்றி!", "en": "Thank you very much!" },
+      "pronunciation": { "ta": "டாங்க் யெ வெல்!", "latin": "DAHNK yuh vel!" },
+      "tip": {
+        "ta": "பெரியவர்களிடம் மரியாதையாக: 'Dank u wel' (டாங்க் யூ வெல்).",
+        "en": "To be polite with elders, say 'Dank u wel' (DAHNK uu vel)."
+      },
+      "image": {
+        "file": "dank-je-wel.svg",
+        "alt": {
+          "ta": "ஒரு கை மல்லிகைப் பூவைக் கொடுக்கிறது, மேலே இதயம்",
+          "en": "A hand gives a string of jasmine flowers, with a heart above"
+        }
+      },
+      "audio": "dank-je-wel.mp3"
+    },
+    {
+      "id": "tot-ziens",
+      "kind": "phrase",
+      "dutch": "Tot ziens!",
+      "meaning": { "ta": "மீண்டும் சந்திப்போம்!", "en": "Goodbye! See you again!" },
+      "pronunciation": { "ta": "டொட் ஸீன்ஸ்!", "latin": "tot ZEENS!" },
+      "image": {
+        "file": "tot-ziens.svg",
+        "alt": {
+          "ta": "வீட்டு வாசலில் நின்று கை அசைத்து விடைகொடுக்கும் பெண்",
+          "en": "A woman waves goodbye from the doorway of her home"
+        }
+      },
+      "audio": "tot-ziens.mp3"
+    }
+  ]
+}

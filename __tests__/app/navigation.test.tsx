@@ -1,0 +1,180 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import * as Speech from 'expo-speech';
+import { fireEvent, renderRouter, screen, testRouter, waitFor } from 'expo-router/testing-library';
+
+import { PROGRESS_KEY, SETTINGS_KEY } from '../../src/state/storage';
+
+const LESSON = 'a1-01-greetings';
+const ITEMS = [
+  'hallo',
+  'goedemorgen',
+  'goedemiddag',
+  'goedenavond',
+  'hoe-gaat-het',
+  'goed-dank-je',
+  'dank-je-wel',
+  'tot-ziens',
+];
+
+const seedSettings = (language: 'ta' | 'en', theme = 'system') =>
+  AsyncStorage.setItem(SETTINGS_KEY, JSON.stringify({ language, theme }));
+const storedJson = async (key: string) => JSON.parse((await AsyncStorage.getItem(key)) ?? 'null');
+const press = async (testID: string) => fireEvent.press(await screen.findByTestId(testID));
+
+beforeEach(async () => {
+  jest.clearAllMocks();
+  jest.restoreAllMocks();
+  await AsyncStorage.clear();
+});
+
+it('shows the logo while saved data loads', async () => {
+  const never = () => new Promise<string | null>(() => undefined);
+  jest.spyOn(AsyncStorage, 'getItem').mockImplementationOnce(never).mockImplementationOnce(never);
+  await renderRouter('src/app', { initialUrl: '/' });
+  expect(await screen.findByTestId('loading-screen')).toBeTruthy();
+  expect(screen.getByLabelText('நுவல் Nuval')).toBeTruthy();
+});
+
+it('first launch in Tamil: pick a language, finish lesson 1, see it marked done', async () => {
+  await renderRouter('src/app', { initialUrl: '/' });
+
+  // Language picker is bilingual.
+  expect(await screen.findByTestId('language-screen')).toBeTruthy();
+  expect(screen.getByText('Choose your language')).toBeTruthy();
+  await press('choose-ta');
+
+  // Home, in Tamil.
+  expect(await screen.findByTestId('home-screen')).toBeTruthy();
+  expect(await storedJson(SETTINGS_KEY)).toEqual({ language: 'ta', theme: 'system' });
+  expect(screen.getAllByText('1 பாடங்களில் 0 முடிந்தது').length).toBeGreaterThan(0);
+  expect(screen.getByText('இங்கே தொடங்குங்கள்')).toBeTruthy();
+  await press('start-next');
+
+  // First item: Dutch, Tamil pronunciation, Tamil meaning, picture alt text in Tamil.
+  expect(await screen.findByTestId('lesson-item-hallo')).toBeTruthy();
+  expect(screen.getByText('Hallo')).toBeTruthy();
+  expect(screen.getByText('ஹ-லோ')).toBeTruthy();
+  expect(screen.queryByText('HAH-loh')).toBeNull();
+  expect(screen.getByText('வணக்கம்')).toBeTruthy();
+  expect(screen.getByLabelText(/சேலை அணிந்த ஒரு பெண்ணும்/)).toBeTruthy();
+  expect(screen.getByText('8-இல் 1')).toBeTruthy();
+  expect(screen.queryByTestId('lesson-previous')).toBeNull();
+  await waitFor(() => expect(Speech.speak).toHaveBeenCalledWith('Hallo', expect.any(Object)));
+
+  await press('lesson-listen');
+  expect(Speech.speak).toHaveBeenCalledTimes(2);
+
+  // Forward, back, then through to the end.
+  await press('lesson-next');
+  expect(await screen.findByTestId('lesson-item-goedemorgen')).toBeTruthy();
+  await press('lesson-previous');
+  expect(await screen.findByTestId('lesson-item-hallo')).toBeTruthy();
+  for (const id of ITEMS.slice(1)) {
+    await press('lesson-next');
+    expect(await screen.findByTestId(`lesson-item-${id}`)).toBeTruthy();
+  }
+  expect(screen.getByText('முடிக்கவும்')).toBeTruthy();
+  await press('lesson-next');
+
+  expect(await screen.findByTestId('lesson-complete')).toBeTruthy();
+  expect(screen.getByText('அருமை! பாடம் முடிந்தது.')).toBeTruthy();
+  expect(Object.keys(await storedJson(PROGRESS_KEY))).toEqual([LESSON]);
+
+  await press('lesson-to-list');
+  expect(await screen.findByTestId('home-screen')).toBeTruthy();
+  expect(screen.getByText('முடிந்தது')).toBeTruthy();
+  expect(screen.getAllByText('1 பாடங்களில் 1 முடிந்தது').length).toBeGreaterThan(0);
+  expect(screen.queryByTestId('start-next')).toBeNull();
+});
+
+it('settings: switch colours and language, then go back', async () => {
+  await seedSettings('en', 'light');
+  await renderRouter('src/app', { initialUrl: '/' });
+  expect(await screen.findByText('Learn Dutch, one step at a time')).toBeTruthy();
+
+  await press('open-settings');
+  expect(await screen.findByTestId('settings-screen')).toBeTruthy();
+  expect(screen.getByRole('radio', { name: 'Light' }).props.accessibilityState.selected).toBe(true);
+
+  await press('settings-theme-dark');
+  await waitFor(async () => expect((await storedJson(SETTINGS_KEY)).theme).toBe('dark'));
+  await press('settings-theme-system');
+  await press('settings-language-en');
+  await press('settings-language-ta');
+  expect(await screen.findByText('அமைப்புகள்')).toBeTruthy();
+  expect(screen.getByText('இரவு வண்ணம்')).toBeTruthy();
+  expect(await storedJson(SETTINGS_KEY)).toEqual({ language: 'ta', theme: 'system' });
+
+  await press('settings-back');
+  expect(await screen.findByTestId('home-screen')).toBeTruthy();
+  expect(screen.getByText('டச்சு மொழியை படிப்படியாகக் கற்போம்')).toBeTruthy();
+});
+
+it('settings opened directly goes back home', async () => {
+  await seedSettings('en');
+  await renderRouter('src/app', { initialUrl: '/settings' });
+  await press('settings-back');
+  expect(await screen.findByTestId('home-screen')).toBeTruthy();
+});
+
+it('the language screen returns to where it was opened from', async () => {
+  await seedSettings('ta');
+  await renderRouter('src/app', { initialUrl: '/' });
+  expect(await screen.findByTestId('home-screen')).toBeTruthy();
+  await testRouter.push('/language');
+  expect(screen.getByRole('radio', { name: 'தமிழ், Tamil' }).props.accessibilityState.selected).toBe(true);
+  await press('choose-en');
+  expect(await screen.findByText('Learn Dutch, one step at a time')).toBeTruthy();
+});
+
+it('English lesson shows the Latin guide and tips, and can be repeated', async () => {
+  await seedSettings('en');
+  await renderRouter('src/app', { initialUrl: `/lesson/${LESSON}` });
+
+  expect(await screen.findByTestId('lesson-item-hallo')).toBeTruthy();
+  expect(screen.getByText('HAH-loh')).toBeTruthy();
+  expect(screen.getByText('ஹ-லோ')).toBeTruthy();
+  expect(screen.getByText('Hello')).toBeTruthy();
+  expect(screen.getByTestId('lesson-tip')).toBeTruthy();
+  expect(screen.getByText('Learn to say hello, ask how someone is, and say goodbye in Dutch.')).toBeTruthy();
+
+  await press('lesson-next');
+  expect(await screen.findByTestId('lesson-item-goedemorgen')).toBeTruthy();
+  for (let i = 1; i < ITEMS.length; i++) await press('lesson-next');
+  expect(await screen.findByTestId('lesson-complete')).toBeTruthy();
+  expect(screen.getByText('You learned 8 new Dutch words and phrases.')).toBeTruthy();
+
+  await press('lesson-repeat');
+  expect(await screen.findByTestId('lesson-item-hallo')).toBeTruthy();
+
+  // Opened directly, "Lessons" goes home.
+  await press('lesson-back');
+  expect(await screen.findByTestId('home-screen')).toBeTruthy();
+  expect(screen.getByText('Done')).toBeTruthy();
+});
+
+it('the lessons button goes back when there is history', async () => {
+  await seedSettings('en');
+  await renderRouter('src/app', { initialUrl: '/' });
+  await press(`lesson-card-${LESSON}`);
+  expect(await screen.findByTestId('lesson-screen')).toBeTruthy();
+  await press('lesson-back');
+  expect(await screen.findByTestId('home-screen')).toBeTruthy();
+});
+
+it('an unknown lesson shows a friendly message', async () => {
+  await seedSettings('en');
+  await renderRouter('src/app', { initialUrl: '/lesson/does-not-exist' });
+  expect(await screen.findByText('Sorry, this lesson could not be found.')).toBeTruthy();
+  await fireEvent.press(screen.getByRole('button', { name: 'Back to lessons' }));
+  expect(await screen.findByTestId('home-screen')).toBeTruthy();
+});
+
+it('follows the phone in dark mode', async () => {
+  const rn = jest.requireActual('react-native');
+  jest.spyOn(rn, 'useColorScheme').mockReturnValue('dark');
+  await seedSettings('en', 'system');
+  await renderRouter('src/app', { initialUrl: '/' });
+  const home = await screen.findByTestId('home-screen');
+  expect(home.props.style).toEqual(expect.arrayContaining([expect.objectContaining({ backgroundColor: '#0D1B1E' })]));
+});
