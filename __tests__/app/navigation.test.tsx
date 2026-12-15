@@ -2,7 +2,10 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as Speech from 'expo-speech';
 import { fireEvent, renderRouter, screen, testRouter, waitFor } from 'expo-router/testing-library';
 
+import { resetDutchVoiceLookup } from '../../src/audio/dutchVoice';
 import { PROGRESS_KEY, SETTINGS_KEY } from '../../src/state/storage';
+
+const { __VOICES: VOICES } = jest.requireMock('expo-speech') as { __VOICES: unknown[] };
 
 const LESSON = 'a1-01-greetings';
 const ITEMS = [
@@ -24,6 +27,8 @@ const press = async (testID: string) => fireEvent.press(await screen.findByTestI
 beforeEach(async () => {
   jest.clearAllMocks();
   jest.restoreAllMocks();
+  resetDutchVoiceLookup();
+  (Speech.getAvailableVoicesAsync as jest.Mock).mockImplementation(() => Promise.resolve(VOICES));
   await AsyncStorage.clear();
 });
 
@@ -59,10 +64,12 @@ it('first launch in Tamil: pick a language, finish lesson 1, see it marked done'
   expect(screen.getByLabelText(/சேலை அணிந்த ஒரு பெண்ணும்/)).toBeTruthy();
   expect(screen.getByText('8-இல் 1')).toBeTruthy();
   expect(screen.queryByTestId('lesson-previous')).toBeNull();
-  await waitFor(() => expect(Speech.speak).toHaveBeenCalledWith('Hallo', expect.any(Object)));
+  await waitFor(() =>
+    expect(Speech.speak).toHaveBeenCalledWith('Hallo', expect.objectContaining({ voice: 'nl-voice' })),
+  );
 
   await press('lesson-listen');
-  expect(Speech.speak).toHaveBeenCalledTimes(2);
+  await waitFor(() => expect(Speech.speak).toHaveBeenCalledTimes(2));
 
   // Forward, back, then through to the end.
   await press('lesson-next');
@@ -160,6 +167,20 @@ it('the lessons button goes back when there is history', async () => {
   expect(await screen.findByTestId('lesson-screen')).toBeTruthy();
   await press('lesson-back');
   expect(await screen.findByTestId('home-screen')).toBeTruthy();
+});
+
+it('explains, in Tamil, when the device has no Dutch voice', async () => {
+  resetDutchVoiceLookup();
+  (Speech.getAvailableVoicesAsync as jest.Mock).mockImplementation(() =>
+    Promise.resolve([{ identifier: 'en', language: 'en-US', name: 'English', quality: 'Default' }]),
+  );
+  await seedSettings('ta');
+  await renderRouter('src/app', { initialUrl: `/lesson/${LESSON}` });
+  expect(await screen.findByTestId('no-dutch-voice')).toBeTruthy();
+  expect(screen.getByText('ஒலி கிடைக்கவில்லை')).toBeTruthy();
+  expect(screen.queryByTestId('lesson-listen')).toBeNull();
+  expect(Speech.speak).not.toHaveBeenCalled();
+  resetDutchVoiceLookup();
 });
 
 it('an unknown lesson shows a friendly message', async () => {

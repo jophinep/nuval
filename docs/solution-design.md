@@ -11,7 +11,7 @@ This document covers the technology choice, the architecture, the lesson data fo
 | Language picker on first launch, changeable later | `/language` screen (bilingual), plus Language in Settings |
 | Reading lessons: Dutch, meaning, Tamil-script pronunciation | Lesson player shows one item at a time: picture, Dutch, guide, meaning, tip |
 | A picture for every item, with alt text in the chosen language | Validated at build time; inline SVG, under 2 KB each |
-| Audio for every Dutch word and sentence | Bundled recording when present; otherwise the phone's Dutch voice (`nl-NL`, 0.8× speed) |
+| Audio for every Dutch word and sentence | Bundled recording when present; otherwise a Dutch text-to-speech voice picked explicitly (`nl-NL` preferred, 0.8× speed). It never falls back to an English voice; if the device has no Dutch voice, the lesson explains how to add one |
 | A1: about 10 short lessons | Lesson 1 (Greetings, 8 items) built end to end; lessons 2–10 planned in section 9 |
 | Progress tracking | Completed lessons saved on the device |
 | Light and dark mode | Light, Dark or Same as phone, in Settings |
@@ -202,7 +202,7 @@ Home ──► Settings (Language, Colours: Light / Dark / Same as phone)
 
 ## 11. Follow-ups after v1
 
-1. **Recordings:** record a native Dutch speaker for every item into `audio/`. The app already prefers recordings over the phone voice. Some Android phones have no Dutch voice installed, so recordings matter.
+1. **Recordings:** record a native Dutch speaker for every item into `audio/`. The app already prefers recordings. Text-to-speech depends on the device having a Dutch voice: desktop Chrome ("Google Nederlands") and Edge (Microsoft Dutch voices) usually do; many budget Android phones do not until one is installed. Recordings remove that dependency.
 2. **Web offline:** add a service worker (for example with Workbox) so the web version works offline after the first visit.
 3. **Review the content:** a Tamil speaker should check the pronunciation guides, and a Dutch teacher the phrasing. An illustrator could refine the pictures.
 4. **Lessons 2–10** using the format above.

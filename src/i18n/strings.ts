@@ -22,6 +22,9 @@ const en = {
   practiseAgain: 'Practise again',
   listen: 'Listen',
   listenHint: 'Plays the Dutch pronunciation',
+  noDutchVoiceTitle: 'Sound not available',
+  noDutchVoiceBody:
+    'This device has no Dutch voice. Ask a family member to add the "Nederlands" voice in the speech settings, then open the lesson again.',
   next: 'Next',
   previous: 'Previous',
   finish: 'Finish',
@@ -61,6 +64,9 @@ const ta: Record<StringKey, string> = {
   practiseAgain: 'மீண்டும் பயிற்சி',
   listen: 'கேளுங்கள்',
   listenHint: 'டச்சு உச்சரிப்பை ஒலிக்கச் செய்யும்',
+  noDutchVoiceTitle: 'ஒலி கிடைக்கவில்லை',
+  noDutchVoiceBody:
+    'இந்தச் சாதனத்தில் டச்சு குரல் இல்லை. பேச்சு அமைப்புகளில் "Nederlands" குரலைச் சேர்க்க குடும்பத்தினரின் உதவியைக் கேளுங்கள், பிறகு பாடத்தை மீண்டும் திறக்கவும்.',
   next: 'அடுத்து',
   previous: 'முந்தையது',
   finish: 'முடிக்கவும்',

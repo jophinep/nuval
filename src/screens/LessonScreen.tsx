@@ -149,14 +149,24 @@ export default function LessonScreen() {
         <Text style={[styles.dutch, { color: colors.text }]} accessibilityLanguage="nl-NL">
           {current.dutch}
         </Text>
-        <AppButton
-          testID="lesson-listen"
-          variant="secondary"
-          icon="speaker"
-          label={t('listen')}
-          hint={t('listenHint')}
-          onPress={() => play(current)}
-        />
+        {pronunciation.canPlay(current) ? (
+          <AppButton
+            testID="lesson-listen"
+            variant="secondary"
+            icon="speaker"
+            label={t('listen')}
+            hint={t('listenHint')}
+            onPress={() => play(current)}
+          />
+        ) : (
+          <View testID="no-dutch-voice" style={[styles.tip, { backgroundColor: colors.surfaceAlt }]}>
+            <View style={styles.noticeTitle}>
+              <Icon name="speaker" color={colors.text} size={24} />
+              <Text style={[styles.label, { color: colors.text }]}>{t('noDutchVoiceTitle')}</Text>
+            </View>
+            <Text style={[styles.body, { color: colors.text }]}>{t('noDutchVoiceBody')}</Text>
+          </View>
+        )}
 
         <View style={styles.section}>
           <Text style={[styles.label, { color: colors.textMuted }]}>{t('pronunciation')}</Text>
@@ -205,6 +215,7 @@ const styles = StyleSheet.create({
   bodyCenter: { fontSize: fontSize.body, lineHeight: lineHeight(fontSize.body), textAlign: 'center' },
   small: { fontSize: fontSize.small, lineHeight: lineHeight(fontSize.small) },
   tip: { borderRadius: radius.md, padding: spacing.md, gap: spacing.xs },
+  noticeTitle: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   celebrate: {
     borderRadius: radius.lg,
     padding: spacing.xl,

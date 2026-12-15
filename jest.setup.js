@@ -16,7 +16,17 @@ jest.mock('expo-audio', () => {
   return { __player: player, useAudioPlayer: jest.fn(() => player) };
 });
 
-jest.mock('expo-speech', () => ({
-  speak: jest.fn(),
-  stop: jest.fn(() => Promise.resolve()),
-}));
+// A device with an English voice listed first and a Dutch voice after it.
+jest.mock('expo-speech', () => {
+  const VOICES = [
+    { identifier: 'en-voice', language: 'en-US', name: 'English', quality: 'Default' },
+    { identifier: 'nl-voice', language: 'nl-NL', name: 'Nederlands', quality: 'Default' },
+  ];
+  return {
+    __VOICES: VOICES,
+    VoiceQuality: { Default: 'Default', Enhanced: 'Enhanced' },
+    speak: jest.fn(),
+    stop: jest.fn(() => Promise.resolve()),
+    getAvailableVoicesAsync: jest.fn(() => Promise.resolve(VOICES)),
+  };
+});
