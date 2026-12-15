@@ -2,6 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 
 import type { Language } from '../content/types';
 import type { ThemePreference } from '../theme/palette';
+import type { TextSize } from '../theme/tokens';
 import {
   DEFAULT_SETTINGS,
   loadState,
@@ -18,6 +19,7 @@ export interface AppState {
   progress: Progress;
   setLanguage: (language: Language) => void;
   setThemePreference: (theme: ThemePreference) => void;
+  setTextSize: (textSize: TextSize) => void;
   markLessonComplete: (lessonId: string) => void;
 }
 
@@ -54,6 +56,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     (theme: ThemePreference) => updateSettings({ theme }),
     [updateSettings],
   );
+  const setTextSize = useCallback((textSize: TextSize) => updateSettings({ textSize }), [updateSettings]);
 
   const markLessonComplete = useCallback((lessonId: string) => {
     setProgress((current) => {
@@ -65,8 +68,8 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const value = useMemo<AppState>(
-    () => ({ ready, settings, progress, setLanguage, setThemePreference, markLessonComplete }),
-    [ready, settings, progress, setLanguage, setThemePreference, markLessonComplete],
+    () => ({ ready, settings, progress, setLanguage, setThemePreference, setTextSize, markLessonComplete }),
+    [ready, settings, progress, setLanguage, setThemePreference, setTextSize, markLessonComplete],
   );
 
   return <AppStateContext.Provider value={value}>{children}</AppStateContext.Provider>;

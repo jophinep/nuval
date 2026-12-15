@@ -10,14 +10,15 @@ import { ProgressBar } from '../components/ProgressBar';
 import { Screen } from '../components/Screen';
 import { findLesson, localize, type LessonItem } from '../content';
 import { useStrings } from '../hooks/useStrings';
-import { useTheme } from '../hooks/useTheme';
+import { useTheme, useThemedStyles } from '../hooks/useTheme';
 import { useAppState } from '../state/AppState';
-import { fontSize, lineHeight, radius, spacing } from '../theme/tokens';
+import { radius, spacing, type TypeScale } from '../theme/tokens';
 
 export default function LessonScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const router = useRouter();
   const { colors } = useTheme();
+  const styles = useThemedStyles(makeStyles);
   const { t, language } = useStrings();
   const { markLessonComplete } = useAppState();
   const pronunciation = usePronunciation();
@@ -192,41 +193,42 @@ export default function LessonScreen() {
   );
 }
 
-const styles = StyleSheet.create({
-  topBar: { flexDirection: 'row' },
-  heading: { gap: spacing.xs },
-  title: { fontSize: fontSize.title, lineHeight: lineHeight(fontSize.title), fontWeight: '800' },
-  progressRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
-  card: {
-    borderRadius: radius.lg,
-    padding: spacing.lg,
-    gap: spacing.lg,
-    shadowOpacity: 0.12,
-    shadowRadius: 16,
-    shadowOffset: { width: 0, height: 6 },
-    elevation: 4,
-  },
-  dutch: { fontSize: fontSize.dutch, lineHeight: lineHeight(fontSize.dutch), fontWeight: '800', textAlign: 'center' },
-  section: { gap: spacing.xs },
-  label: { fontSize: fontSize.small, lineHeight: lineHeight(fontSize.small), fontWeight: '700' },
-  pronunciation: { fontSize: fontSize.title, lineHeight: lineHeight(fontSize.title), fontWeight: '700' },
-  meaning: { fontSize: fontSize.bodyLarge, lineHeight: lineHeight(fontSize.bodyLarge), fontWeight: '600' },
-  body: { fontSize: fontSize.body, lineHeight: lineHeight(fontSize.body) },
-  bodyCenter: { fontSize: fontSize.body, lineHeight: lineHeight(fontSize.body), textAlign: 'center' },
-  small: { fontSize: fontSize.small, lineHeight: lineHeight(fontSize.small) },
-  tip: { borderRadius: radius.md, padding: spacing.md, gap: spacing.xs },
-  noticeTitle: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
-  celebrate: {
-    borderRadius: radius.lg,
-    padding: spacing.xl,
-    gap: spacing.lg,
-    alignItems: 'center',
-    shadowOpacity: 0.12,
-    shadowRadius: 16,
-    shadowOffset: { width: 0, height: 6 },
-    elevation: 4,
-  },
-  starBubble: { width: 112, height: 112, borderRadius: 56, alignItems: 'center', justifyContent: 'center' },
-  heroText: { fontSize: fontSize.hero, lineHeight: lineHeight(fontSize.hero), fontWeight: '800', textAlign: 'center' },
-  grow: { flex: 1 },
-});
+const makeStyles = (t: TypeScale) =>
+  StyleSheet.create({
+    topBar: { flexDirection: 'row' },
+    heading: { gap: spacing.xs },
+    title: { ...t.title, fontWeight: '800' },
+    progressRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
+    card: {
+      borderRadius: radius.lg,
+      padding: spacing.lg,
+      gap: spacing.lg,
+      shadowOpacity: 0.12,
+      shadowRadius: 16,
+      shadowOffset: { width: 0, height: 6 },
+      elevation: 4,
+    },
+    dutch: { ...t.dutch, fontWeight: '800', textAlign: 'center' },
+    section: { gap: spacing.xs },
+    label: { ...t.caption, fontWeight: '700' },
+    pronunciation: { ...t.title, fontWeight: '700' },
+    meaning: { ...t.bodyLarge, fontWeight: '600' },
+    body: { ...t.body },
+    bodyCenter: { ...t.body, textAlign: 'center' },
+    small: { ...t.caption },
+    tip: { borderRadius: radius.md, padding: spacing.md, gap: spacing.xs },
+    noticeTitle: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+    celebrate: {
+      borderRadius: radius.lg,
+      padding: spacing.xl,
+      gap: spacing.lg,
+      alignItems: 'center',
+      shadowOpacity: 0.12,
+      shadowRadius: 16,
+      shadowOffset: { width: 0, height: 6 },
+      elevation: 4,
+    },
+    starBubble: { width: 112, height: 112, borderRadius: 56, alignItems: 'center', justifyContent: 'center' },
+    heroText: { ...t.hero, fontWeight: '800', textAlign: 'center' },
+    grow: { flex: 1 },
+  });

@@ -25,8 +25,13 @@ describe('parseSettings', () => {
   });
 
   it('keeps valid values and drops unknown ones', () => {
-    expect(parseSettings(JSON.stringify({ language: 'ta', theme: 'dark' }))).toEqual({ language: 'ta', theme: 'dark' });
-    expect(parseSettings(JSON.stringify({ language: 'fr', theme: 'pink' }))).toEqual(DEFAULT_SETTINGS);
+    expect(parseSettings(JSON.stringify({ language: 'ta', theme: 'dark', textSize: 'large' }))).toEqual({
+      language: 'ta',
+      theme: 'dark',
+      textSize: 'large',
+    });
+    expect(parseSettings(JSON.stringify({ language: 'ta', theme: 'dark' })).textSize).toBe('medium');
+    expect(parseSettings(JSON.stringify({ language: 'fr', theme: 'pink', textSize: 'huge' }))).toEqual(DEFAULT_SETTINGS);
   });
 
   it('returns a fresh object each time', () => {
@@ -44,11 +49,11 @@ describe('parseProgress', () => {
 
 describe('loading and saving', () => {
   it('round-trips settings and progress', async () => {
-    await saveSettings({ language: 'en', theme: 'light' });
+    await saveSettings({ language: 'en', theme: 'light', textSize: 'small' });
     await saveProgress({ lesson: '2026-12-15T00:00:00.000Z' });
-    expect(await AsyncStorage.getItem(SETTINGS_KEY)).toBe('{"language":"en","theme":"light"}');
+    expect(await AsyncStorage.getItem(SETTINGS_KEY)).toBe('{"language":"en","theme":"light","textSize":"small"}');
     expect(await loadState()).toEqual({
-      settings: { language: 'en', theme: 'light' },
+      settings: { language: 'en', theme: 'light', textSize: 'small' },
       progress: { lesson: '2026-12-15T00:00:00.000Z' },
     });
     expect(await AsyncStorage.getItem(PROGRESS_KEY)).toContain('lesson');

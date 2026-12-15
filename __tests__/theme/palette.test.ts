@@ -1,5 +1,12 @@
 import { brand, contrastRatio, luminance, palettes, resolveScheme, type ColorScheme } from '../../src/theme/palette';
-import { fontSize, lineHeight, TAP_TARGET } from '../../src/theme/tokens';
+import {
+  DEFAULT_TEXT_SIZE,
+  fontSizes,
+  lineHeight,
+  TAP_TARGET,
+  TEXT_SIZES,
+  typeScale,
+} from '../../src/theme/tokens';
 
 const schemes: ColorScheme[] = ['light', 'dark'];
 
@@ -62,11 +69,34 @@ describe('resolveScheme', () => {
   });
 });
 
-describe('tokens', () => {
-  it('never uses text smaller than 20px', () => {
-    Object.values(fontSize).forEach((size) => expect(size).toBeGreaterThanOrEqual(20));
+describe('text sizes', () => {
+  it('defaults to Medium, whose body text meets the 20px minimum', () => {
+    expect(DEFAULT_TEXT_SIZE).toBe('medium');
+    expect(fontSizes.medium.body).toBeGreaterThanOrEqual(20);
   });
 
+  it('keeps even the Small size readable', () => {
+    Object.values(fontSizes.small).forEach((size) => expect(size).toBeGreaterThanOrEqual(16));
+    expect(fontSizes.small.body).toBeGreaterThanOrEqual(18);
+  });
+
+  it('grows every role from Small to Medium to Large', () => {
+    (Object.keys(fontSizes.medium) as (keyof typeof fontSizes.medium)[]).forEach((role) => {
+      expect(fontSizes.small[role]).toBeLessThan(fontSizes.medium[role]);
+      expect(fontSizes.medium[role]).toBeLessThan(fontSizes.large[role]);
+    });
+  });
+
+  it('builds a type scale with line heights', () => {
+    TEXT_SIZES.forEach((size) => {
+      const scale = typeScale(size);
+      expect(scale.body).toEqual({ fontSize: fontSizes[size].body, lineHeight: lineHeight(fontSizes[size].body) });
+      expect(Object.keys(scale)).toEqual(Object.keys(fontSizes[size]));
+    });
+  });
+});
+
+describe('tokens', () => {
   it('uses generous line height and tap targets', () => {
     expect(lineHeight(20)).toBe(28);
     expect(TAP_TARGET).toBeGreaterThanOrEqual(48);

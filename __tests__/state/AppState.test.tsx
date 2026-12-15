@@ -22,21 +22,22 @@ it('throws a clear error outside the provider', async () => {
 });
 
 it('loads saved settings and progress', async () => {
-  await AsyncStorage.setItem(SETTINGS_KEY, JSON.stringify({ language: 'ta', theme: 'dark' }));
+  await AsyncStorage.setItem(SETTINGS_KEY, JSON.stringify({ language: 'ta', theme: 'dark', textSize: 'large' }));
   await AsyncStorage.setItem(PROGRESS_KEY, JSON.stringify({ l1: '2026-01-01' }));
   const { result } = await renderHook(() => useAppState(), { wrapper });
   await waitFor(() => expect(result.current.ready).toBe(true));
-  expect(result.current.settings).toEqual({ language: 'ta', theme: 'dark' });
+  expect(result.current.settings).toEqual({ language: 'ta', theme: 'dark', textSize: 'large' });
   expect(result.current.progress).toEqual({ l1: '2026-01-01' });
 });
 
-it('saves language and theme changes', async () => {
+it('saves language, theme and text size changes', async () => {
   const { result } = await renderHook(() => useAppState(), { wrapper });
   await waitFor(() => expect(result.current.ready).toBe(true));
   await act(async () => result.current.setLanguage('en'));
   await act(async () => result.current.setThemePreference('dark'));
-  expect(result.current.settings).toEqual({ language: 'en', theme: 'dark' });
-  expect(JSON.parse((await AsyncStorage.getItem(SETTINGS_KEY)) as string)).toEqual({ language: 'en', theme: 'dark' });
+  await act(async () => result.current.setTextSize('small'));
+  expect(result.current.settings).toEqual({ language: 'en', theme: 'dark', textSize: 'small' });
+  expect(JSON.parse((await AsyncStorage.getItem(SETTINGS_KEY)) as string)).toEqual({ language: 'en', theme: 'dark', textSize: 'small' });
 });
 
 it('records a lesson as done once, keeping the first date', async () => {

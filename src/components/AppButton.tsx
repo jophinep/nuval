@@ -1,8 +1,8 @@
 import { Pressable, StyleSheet, Text, View, type StyleProp, type ViewStyle } from 'react-native';
 
-import { useTheme } from '../hooks/useTheme';
+import { useTheme, useThemedStyles } from '../hooks/useTheme';
 import type { Palette } from '../theme/palette';
-import { fontSize, lineHeight, radius, spacing, TAP_TARGET } from '../theme/tokens';
+import { radius, spacing, TAP_TARGET, type TypeScale } from '../theme/tokens';
 import { Icon, type IconName } from './Icon';
 
 export type ButtonVariant = 'primary' | 'secondary' | 'quiet';
@@ -42,6 +42,7 @@ export function AppButton({
   style,
 }: AppButtonProps) {
   const { colors } = useTheme();
+  const styles = useThemedStyles(makeStyles);
   const c = variantColors(colors, variant);
   const iconNode = icon ? <Icon name={icon} color={c.foreground} /> : null;
 
@@ -68,16 +69,17 @@ export function AppButton({
   );
 }
 
-const styles = StyleSheet.create({
-  button: {
-    minHeight: TAP_TARGET,
-    borderRadius: radius.pill,
-    borderWidth: 2,
-    paddingHorizontal: spacing.lg,
-    paddingVertical: spacing.sm,
-    justifyContent: 'center',
-  },
-  pressed: { transform: [{ scale: 0.98 }] },
-  content: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.sm },
-  label: { fontSize: fontSize.body, lineHeight: lineHeight(fontSize.body), fontWeight: '700', flexShrink: 1, textAlign: 'center' },
-});
+const makeStyles = (t: TypeScale) =>
+  StyleSheet.create({
+    button: {
+      minHeight: TAP_TARGET,
+      borderRadius: radius.pill,
+      borderWidth: 2,
+      paddingHorizontal: spacing.lg,
+      paddingVertical: spacing.sm,
+      justifyContent: 'center',
+    },
+    pressed: { transform: [{ scale: 0.98 }] },
+    content: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.sm },
+    label: { ...t.body, fontWeight: '700', flexShrink: 1, textAlign: 'center' },
+  });

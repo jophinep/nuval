@@ -1,7 +1,7 @@
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
-import { useTheme } from '../hooks/useTheme';
-import { fontSize, lineHeight, radius, spacing, TAP_TARGET } from '../theme/tokens';
+import { useTheme, useThemedStyles } from '../hooks/useTheme';
+import { radius, spacing, TAP_TARGET, type TextToken, type TypeScale } from '../theme/tokens';
 import { Icon, type IconName } from './Icon';
 
 export interface ChoiceButtonProps {
@@ -9,6 +9,8 @@ export interface ChoiceButtonProps {
   /** A second line, e.g. the language name written in the other language. */
   sublabel?: string;
   icon?: IconName;
+  /** Overrides the label's size, e.g. to preview a text size option. */
+  labelSize?: TextToken;
   selected: boolean;
   selectedLabel: string;
   onPress: () => void;
@@ -20,12 +22,14 @@ export function ChoiceButton({
   label,
   sublabel,
   icon,
+  labelSize,
   selected,
   selectedLabel,
   onPress,
   testID,
 }: ChoiceButtonProps) {
   const { colors } = useTheme();
+  const styles = useThemedStyles(makeStyles);
   return (
     <Pressable
       accessibilityRole="radio"
@@ -48,7 +52,7 @@ export function ChoiceButton({
         </View>
       )}
       <View style={styles.text}>
-        <Text style={[styles.label, { color: colors.text }]}>{label}</Text>
+        <Text style={[styles.label, labelSize, { color: colors.text }]}>{label}</Text>
         {sublabel ? <Text style={[styles.sublabel, { color: colors.textMuted }]}>{sublabel}</Text> : null}
       </View>
       {selected && (
@@ -61,28 +65,29 @@ export function ChoiceButton({
   );
 }
 
-const styles = StyleSheet.create({
-  choice: {
-    minHeight: TAP_TARGET + 16,
-    borderRadius: radius.lg,
-    borderWidth: 3,
-    padding: spacing.md,
-    flexDirection: 'row',
-    alignItems: 'center',
-    flexWrap: 'wrap',
-    gap: spacing.md,
-  },
-  iconBubble: { width: 48, height: 48, borderRadius: 24, alignItems: 'center', justifyContent: 'center' },
-  text: { flex: 1, minWidth: 140 },
-  label: { fontSize: fontSize.bodyLarge, lineHeight: lineHeight(fontSize.bodyLarge), fontWeight: '700' },
-  sublabel: { fontSize: fontSize.small, lineHeight: lineHeight(fontSize.small) },
-  badge: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.xs,
-    borderRadius: radius.pill,
-    paddingHorizontal: spacing.md,
-    paddingVertical: spacing.xs,
-  },
-  badgeText: { fontSize: fontSize.small, lineHeight: lineHeight(fontSize.small), fontWeight: '700' },
-});
+const makeStyles = (t: TypeScale) =>
+  StyleSheet.create({
+    choice: {
+      minHeight: TAP_TARGET + 16,
+      borderRadius: radius.lg,
+      borderWidth: 3,
+      padding: spacing.md,
+      flexDirection: 'row',
+      alignItems: 'center',
+      flexWrap: 'wrap',
+      gap: spacing.md,
+    },
+    iconBubble: { width: 48, height: 48, borderRadius: 24, alignItems: 'center', justifyContent: 'center' },
+    text: { flex: 1, minWidth: 140 },
+    label: { ...t.bodyLarge, fontWeight: '700' },
+    sublabel: { ...t.caption },
+    badge: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      gap: spacing.xs,
+      borderRadius: radius.pill,
+      paddingHorizontal: spacing.md,
+      paddingVertical: spacing.xs,
+    },
+    badgeText: { ...t.caption, fontWeight: '700' },
+  });

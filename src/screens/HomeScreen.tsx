@@ -9,13 +9,14 @@ import { ProgressBar } from '../components/ProgressBar';
 import { Screen } from '../components/Screen';
 import { getCourses, localize, type Lesson } from '../content';
 import { useStrings } from '../hooks/useStrings';
-import { useTheme } from '../hooks/useTheme';
+import { useTheme, useThemedStyles } from '../hooks/useTheme';
 import { useAppState } from '../state/AppState';
-import { fontSize, lineHeight, radius, spacing, TAP_TARGET } from '../theme/tokens';
+import { radius, spacing, TAP_TARGET, type TypeScale } from '../theme/tokens';
 
 export default function HomeScreen() {
   const { ready, settings, progress } = useAppState();
   const { colors } = useTheme();
+  const styles = useThemedStyles(makeStyles);
   const { t, language } = useStrings();
   const router = useRouter();
 
@@ -97,6 +98,7 @@ interface LessonCardProps {
 
 function LessonCard({ lesson, done, isNext, onPress }: LessonCardProps) {
   const { colors } = useTheme();
+  const styles = useThemedStyles(makeStyles);
   const { t, language } = useStrings();
   const title = localize(lesson.title, language);
   const status = done ? t('done') : isNext ? t('startHere') : t('start');
@@ -142,41 +144,42 @@ function LessonCard({ lesson, done, isNext, onPress }: LessonCardProps) {
   );
 }
 
-const styles = StyleSheet.create({
-  loading: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: spacing.lg },
-  header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: spacing.sm },
-  tagline: { fontSize: fontSize.bodyLarge, lineHeight: lineHeight(fontSize.bodyLarge) },
-  course: { gap: spacing.md },
-  courseTitle: { fontSize: fontSize.title, lineHeight: lineHeight(fontSize.title), fontWeight: '800' },
-  body: { fontSize: fontSize.body, lineHeight: lineHeight(fontSize.body) },
-  small: { fontSize: fontSize.small, lineHeight: lineHeight(fontSize.small) },
-  progressRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, flexWrap: 'wrap' },
-  card: {
-    minHeight: TAP_TARGET * 2,
-    borderRadius: radius.lg,
-    borderWidth: 2,
-    padding: spacing.md,
-    flexDirection: 'row',
-    gap: spacing.md,
-    alignItems: 'center',
-    shadowOpacity: 0.12,
-    shadowRadius: 12,
-    shadowOffset: { width: 0, height: 4 },
-    elevation: 3,
-  },
-  number: { width: 64, height: 64, borderRadius: 32, alignItems: 'center', justifyContent: 'center' },
-  numberText: { fontSize: fontSize.title, fontWeight: '800' },
-  cardText: { flex: 1, gap: spacing.xs, alignItems: 'flex-start' },
-  cardTitle: { fontSize: fontSize.bodyLarge, lineHeight: lineHeight(fontSize.bodyLarge), fontWeight: '700' },
-  chip: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.xs,
-    borderRadius: radius.pill,
-    paddingHorizontal: spacing.md,
-    paddingVertical: spacing.xs,
-    marginTop: spacing.xs,
-  },
-  chipText: { fontSize: fontSize.small, lineHeight: lineHeight(fontSize.small), fontWeight: '700' },
-  grow: { flex: 1 },
-});
+const makeStyles = (t: TypeScale) =>
+  StyleSheet.create({
+    loading: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: spacing.lg },
+    header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: spacing.sm },
+    tagline: { ...t.bodyLarge },
+    course: { gap: spacing.md },
+    courseTitle: { ...t.title, fontWeight: '800' },
+    body: { ...t.body },
+    small: { ...t.caption },
+    progressRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, flexWrap: 'wrap' },
+    card: {
+      minHeight: TAP_TARGET * 2,
+      borderRadius: radius.lg,
+      borderWidth: 2,
+      padding: spacing.md,
+      flexDirection: 'row',
+      gap: spacing.md,
+      alignItems: 'center',
+      shadowOpacity: 0.12,
+      shadowRadius: 12,
+      shadowOffset: { width: 0, height: 4 },
+      elevation: 3,
+    },
+    number: { width: 64, height: 64, borderRadius: 32, alignItems: 'center', justifyContent: 'center' },
+    numberText: { ...t.title, fontWeight: '800' },
+    cardText: { flex: 1, gap: spacing.xs, alignItems: 'flex-start' },
+    cardTitle: { ...t.bodyLarge, fontWeight: '700' },
+    chip: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      gap: spacing.xs,
+      borderRadius: radius.pill,
+      paddingHorizontal: spacing.md,
+      paddingVertical: spacing.xs,
+      marginTop: spacing.xs,
+    },
+    chipText: { ...t.caption, fontWeight: '700' },
+    grow: { flex: 1 },
+  });

@@ -1,8 +1,10 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as Speech from 'expo-speech';
 import { fireEvent, renderRouter, screen, testRouter, waitFor } from 'expo-router/testing-library';
+import { StyleSheet } from 'react-native';
 
 import { resetDutchVoiceLookup } from '../../src/audio/dutchVoice';
+import { fontSizes } from '../../src/theme/tokens';
 import { PROGRESS_KEY, SETTINGS_KEY } from '../../src/state/storage';
 
 const { __VOICES: VOICES } = jest.requireMock('expo-speech') as { __VOICES: unknown[] };
@@ -50,7 +52,7 @@ it('first launch in Tamil: pick a language, finish lesson 1, see it marked done'
 
   // Home, in Tamil.
   expect(await screen.findByTestId('home-screen')).toBeTruthy();
-  expect(await storedJson(SETTINGS_KEY)).toEqual({ language: 'ta', theme: 'system' });
+  expect(await storedJson(SETTINGS_KEY)).toEqual({ language: 'ta', theme: 'system', textSize: 'medium' });
   expect(screen.getAllByText('1 பாடங்களில் 0 முடிந்தது').length).toBeGreaterThan(0);
   expect(screen.getByText('இங்கே தொடங்குங்கள்')).toBeTruthy();
   await press('start-next');
@@ -110,11 +112,33 @@ it('settings: switch colours and language, then go back', async () => {
   await press('settings-language-ta');
   expect(await screen.findByText('அமைப்புகள்')).toBeTruthy();
   expect(screen.getByText('இரவு வண்ணம்')).toBeTruthy();
-  expect(await storedJson(SETTINGS_KEY)).toEqual({ language: 'ta', theme: 'system' });
+  expect(await storedJson(SETTINGS_KEY)).toEqual({ language: 'ta', theme: 'system', textSize: 'medium' });
 
   await press('settings-back');
   expect(await screen.findByTestId('home-screen')).toBeTruthy();
   expect(screen.getByText('டச்சு மொழியை படிப்படியாகக் கற்போம்')).toBeTruthy();
+});
+
+it('settings: text size changes every screen and is remembered', async () => {
+  await seedSettings('en');
+  await renderRouter('src/app', { initialUrl: '/settings' });
+  const titleSize = () => StyleSheet.flatten(screen.getByText('Settings').props.style).fontSize;
+
+  expect(await screen.findByTestId('settings-screen')).toBeTruthy();
+  expect(screen.getByRole('radio', { name: 'Medium' }).props.accessibilityState.selected).toBe(true);
+  expect(titleSize()).toBe(fontSizes.medium.hero);
+  // Each option previews its own size.
+  expect(StyleSheet.flatten(screen.getByText('Large').props.style).fontSize).toBe(fontSizes.large.bodyLarge);
+
+  await press('settings-text-small');
+  await waitFor(() => expect(titleSize()).toBe(fontSizes.small.hero));
+  await press('settings-text-large');
+  await waitFor(() => expect(titleSize()).toBe(fontSizes.large.hero));
+  expect((await storedJson(SETTINGS_KEY)).textSize).toBe('large');
+
+  await press('settings-back');
+  const tagline = await screen.findByText('Learn Dutch, one step at a time');
+  expect(StyleSheet.flatten(tagline.props.style).fontSize).toBe(fontSizes.large.bodyLarge);
 });
 
 it('settings opened directly goes back home', async () => {

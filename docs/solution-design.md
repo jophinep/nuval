@@ -15,6 +15,7 @@ This document covers the technology choice, the architecture, the lesson data fo
 | A1: about 10 short lessons | Lesson 1 (Greetings, 8 items) built end to end; lessons 2–10 planned in section 9 |
 | Progress tracking | Completed lessons saved on the device |
 | Light and dark mode | Light, Dark or Same as phone, in Settings |
+| Adjustable text size | Small, Medium (default) or Large, in Settings; applies to every screen |
 
 ## 2. Technology choice: React Native with Expo
 
@@ -151,7 +152,7 @@ nuval/
 ```
 first launch ─► Language (தமிழ் / English) ─► Home
 Home ──► Lesson ──► item 1 … item N ──► Lesson complete ──► Next lesson / Back to lessons
-Home ──► Settings (Language, Colours: Light / Dark / Same as phone)
+Home ──► Settings (Language, Text size: Small / Medium / Large, Colours: Light / Dark / Same as phone)
 ```
 
 - **Home:** the logo, a Settings button, and the course with "N of M lessons done" and a progress bar. Each lesson card shows its number, title, item count and status: Done, Start here or Start. The single main action, "Start: <next lesson>", is pinned to the bottom.
@@ -162,7 +163,7 @@ Home ──► Settings (Language, Colours: Light / Dark / Same as phone)
 
 | Rule | Implementation |
 |---|---|
-| Body text at least 20px | Type scale 20 / 22 / 26 / 30 / 36 / 44 (the Dutch word is 44); a test enforces the minimum |
+| Body text at least 20px, adjustable | Text size in Settings: Small (18px body), Medium (20px, the default) or Large (24px). The Dutch word is 34 / 38 / 46px. Medium meets the 20px rule; Small is an explicit learner choice. Tap targets stay at least 64px at every size |
 | High contrast | Body text is at least 7:1 (WCAG AAA) and buttons at least 4.5:1, in both light and dark mode; tests compute the ratios |
 | Big tap targets | Every button is at least 64px tall; lesson cards are at least 128px |
 | One main action per screen | A single primary button pinned in the footer |

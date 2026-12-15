@@ -5,9 +5,9 @@ import { ChoiceButton } from '../components/ChoiceButton';
 import { Logo } from '../components/Logo';
 import { Screen } from '../components/Screen';
 import type { Language } from '../content/types';
-import { useTheme } from '../hooks/useTheme';
+import { useTheme, useThemedStyles } from '../hooks/useTheme';
 import { useAppState } from '../state/AppState';
-import { fontSize, lineHeight, spacing } from '../theme/tokens';
+import { spacing, type TypeScale } from '../theme/tokens';
 
 /**
  * First-launch language picker. It is written in both languages because the
@@ -16,6 +16,7 @@ import { fontSize, lineHeight, spacing } from '../theme/tokens';
 export default function LanguageScreen() {
   const router = useRouter();
   const { colors } = useTheme();
+  const styles = useThemedStyles(makeStyles);
   const { settings, setLanguage } = useAppState();
 
   const choose = (language: Language) => {
@@ -62,11 +63,12 @@ export default function LanguageScreen() {
   );
 }
 
-const styles = StyleSheet.create({
-  logo: { alignItems: 'center', marginTop: spacing.xl },
-  heading: { gap: spacing.sm },
-  title: { fontSize: fontSize.title, lineHeight: lineHeight(fontSize.title), fontWeight: '800', textAlign: 'center' },
-  subtitle: { fontSize: fontSize.bodyLarge, lineHeight: lineHeight(fontSize.bodyLarge), textAlign: 'center' },
-  choices: { gap: spacing.md },
-  note: { fontSize: fontSize.small, lineHeight: lineHeight(fontSize.small), textAlign: 'center' },
-});
+const makeStyles = (t: TypeScale) =>
+  StyleSheet.create({
+    logo: { alignItems: 'center', marginTop: spacing.xl },
+    heading: { gap: spacing.sm },
+    title: { ...t.title, fontWeight: '800', textAlign: 'center' },
+    subtitle: { ...t.bodyLarge, textAlign: 'center' },
+    choices: { gap: spacing.md },
+    note: { ...t.caption, textAlign: 'center' },
+  });

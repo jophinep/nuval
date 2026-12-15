@@ -7,10 +7,16 @@ import type { IconName } from '../components/Icon';
 import { Screen } from '../components/Screen';
 import type { StringKey } from '../i18n/strings';
 import { useStrings } from '../hooks/useStrings';
-import { useTheme } from '../hooks/useTheme';
+import { useTheme, useThemedStyles } from '../hooks/useTheme';
 import { useAppState } from '../state/AppState';
 import type { ThemePreference } from '../theme/palette';
-import { fontSize, lineHeight, spacing } from '../theme/tokens';
+import { spacing, typeScale, type TextSize, type TypeScale } from '../theme/tokens';
+
+const TEXT_SIZE_OPTIONS: { value: TextSize; label: StringKey }[] = [
+  { value: 'small', label: 'textSmall' },
+  { value: 'medium', label: 'textMedium' },
+  { value: 'large', label: 'textLarge' },
+];
 
 const THEME_OPTIONS: { value: ThemePreference; label: StringKey; icon: IconName }[] = [
   { value: 'light', label: 'themeLight', icon: 'sun' },
@@ -21,8 +27,9 @@ const THEME_OPTIONS: { value: ThemePreference; label: StringKey; icon: IconName 
 export default function SettingsScreen() {
   const router = useRouter();
   const { colors } = useTheme();
+  const styles = useThemedStyles(makeStyles);
   const { t } = useStrings();
-  const { settings, setLanguage, setThemePreference } = useAppState();
+  const { settings, setLanguage, setThemePreference, setTextSize } = useAppState();
 
   const goBack = () => (router.canGoBack() ? router.back() : router.replace('/'));
 
@@ -63,6 +70,26 @@ export default function SettingsScreen() {
 
       <View style={styles.section}>
         <Text accessibilityRole="header" style={[styles.sectionTitle, { color: colors.text }]}>
+          {t('textSize')}
+        </Text>
+        <View accessibilityRole="radiogroup" style={styles.choices}>
+          {TEXT_SIZE_OPTIONS.map((option) => (
+            <ChoiceButton
+              key={option.value}
+              testID={`settings-text-${option.value}`}
+              label={t(option.label)}
+              labelSize={typeScale(option.value).bodyLarge}
+              icon="textSize"
+              selected={settings.textSize === option.value}
+              selectedLabel={t('selected')}
+              onPress={() => setTextSize(option.value)}
+            />
+          ))}
+        </View>
+      </View>
+
+      <View style={styles.section}>
+        <Text accessibilityRole="header" style={[styles.sectionTitle, { color: colors.text }]}>
           {t('appearance')}
         </Text>
         <View accessibilityRole="radiogroup" style={styles.choices}>
@@ -83,10 +110,11 @@ export default function SettingsScreen() {
   );
 }
 
-const styles = StyleSheet.create({
-  topBar: { flexDirection: 'row' },
-  title: { fontSize: fontSize.hero, lineHeight: lineHeight(fontSize.hero), fontWeight: '800' },
-  section: { gap: spacing.md },
-  sectionTitle: { fontSize: fontSize.title, lineHeight: lineHeight(fontSize.title), fontWeight: '700' },
-  choices: { gap: spacing.md },
-});
+const makeStyles = (t: TypeScale) =>
+  StyleSheet.create({
+    topBar: { flexDirection: 'row' },
+    title: { ...t.hero, fontWeight: '800' },
+    section: { gap: spacing.md },
+    sectionTitle: { ...t.title, fontWeight: '700' },
+    choices: { gap: spacing.md },
+  });

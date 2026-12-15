@@ -2,6 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 import { LANGUAGES, type Language } from '../content/types';
 import { THEME_PREFERENCES, type ThemePreference } from '../theme/palette';
+import { DEFAULT_TEXT_SIZE, TEXT_SIZES, type TextSize } from '../theme/tokens';
 
 export const SETTINGS_KEY = 'nuval.settings.v1';
 export const PROGRESS_KEY = 'nuval.progress.v1';
@@ -10,12 +11,13 @@ export interface Settings {
   /** null until the learner picks a language on first launch. */
   language: Language | null;
   theme: ThemePreference;
+  textSize: TextSize;
 }
 
 /** Lesson id -> ISO date when the lesson was first completed. */
 export type Progress = Record<string, string>;
 
-export const DEFAULT_SETTINGS: Settings = { language: null, theme: 'system' };
+export const DEFAULT_SETTINGS: Settings = { language: null, theme: 'system', textSize: DEFAULT_TEXT_SIZE };
 
 function parseObject(raw: string | null): Record<string, unknown> | null {
   if (!raw) return null;
@@ -39,7 +41,10 @@ export function parseSettings(raw: string | null): Settings {
   const theme = THEME_PREFERENCES.includes(value.theme as ThemePreference)
     ? (value.theme as ThemePreference)
     : DEFAULT_SETTINGS.theme;
-  return { language, theme };
+  const textSize = TEXT_SIZES.includes(value.textSize as TextSize)
+    ? (value.textSize as TextSize)
+    : DEFAULT_SETTINGS.textSize;
+  return { language, theme, textSize };
 }
 
 export function parseProgress(raw: string | null): Progress {
